@@ -124,6 +124,12 @@ const aiTopics = [
   ["encoding-categories-for-machine-learning", "Encoding Categories for Machine Learning"],
   ["missing-values-and-imputation", "Missing Values and Imputation"],
   ["pipelines-for-consistent-preprocessing", "Pipelines for Consistent Preprocessing"],
+  ["polynomial-features-and-interactions", "Polynomial Features and Interactions"],
+  ["logistic-regression-for-binary-outcomes", "Logistic Regression for Binary Outcomes"],
+  ["multiclass-and-multilabel-predictions", "Multiclass and Multilabel Predictions"],
+  ["support-vector-machines-and-margins", "Support Vector Machines and Margins"],
+  ["kernel-methods-and-nonlinear-boundaries", "Kernel Methods and Nonlinear Boundaries"],
+  ["naive-bayes-for-document-classification", "Naive Bayes for Document Classification"],
 ] as const;
 
 const theoryTopics = [
@@ -237,6 +243,12 @@ const theoryTopics = [
   ["the-alphabetic-principle-in-early-reading", "The Alphabetic Principle in Early Reading"],
   ["morphological-awareness-in-word-reading", "Morphological Awareness in Word Reading"],
   ["oral-reading-fluency-and-phrasing", "Oral Reading Fluency and Phrasing"],
+  ["recognizing-informational-text-structures", "Recognizing Informational Text Structures"],
+  ["monitoring-comprehension-while-reading", "Monitoring Comprehension While Reading"],
+  ["building-word-knowledge-through-repeated-encounters", "Building Word Knowledge Through Repeated Encounters"],
+  ["sentence-combining-for-young-writers", "Sentence Combining for Young Writers"],
+  ["planning-and-revising-a-first-draft", "Planning and Revising a First Draft"],
+  ["teacher-think-alouds-during-reading", "Teacher Think-Alouds During Reading"],
 ] as const;
 
 const explicitLaunchLevels: Record<string, AcademyLevel> = {

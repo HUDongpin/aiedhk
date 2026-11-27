@@ -431,5 +431,523 @@ export const researchNewsAutumn2026: ResearchPaper[] = [
     "summaryAudio": "/audio/research/aied-260-autumn-summary.m4a",
     "summaryAudioTitle": "Listen to the summary",
     "createdAt": "2026-11-04"
+  },
+  {
+    "id": "aied-261",
+    "slug": "research-a-robots-private-feedback-changed-how-learners-judged-its-social-skills",
+    "title": "Preprint: A robot’s private feedback changed how learners judged its social skills",
+    "authors": [
+      "Atikkhan Faridkhan Nilgar",
+      "Manuel Dietrich",
+      "Kristof Van Laerhoven"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Adults rated a robot as more privacy-aware and socially competent when it switched to a screen turned away from a bystander. The experiment could not establish whether learners felt less embarrassed.",
+    "fullSummary": "When a robot tutor detected a bystander and switched from speaking critical feedback aloud to showing it silently on a screen turned away from the other person, adult learners rated it markedly more privacy-aware. In a 40-person study, the context-adaptive robot scored 5.84 out of 7 on perceived privacy awareness, compared with 3.36 for a robot that kept speaking aloud. The difference was statistically significant, with a large effect size.\n\nThe study addressed a practical problem in shared learning spaces. Robots used for tutoring may deliver feedback meant for one learner, but other people nearby can overhear or see it. Critical feedback about performance is a particularly sensitive example. The authors tested whether a robot that changes how it communicates when a bystander appears would be judged differently from one that carries on as if nothing had changed.\n\nNilgar and colleagues compared two versions of an Ohbot robot tutor in a lab scenario framed as Japanese language learning. Forty English-speaking adults, none familiar with Japanese, completed pronunciation and writing activities. During the feedback phase, a trained confederate entered the room and sat nearby. After each task, the robot delivered the same exaggerated critical messages to everyone. In one condition, the robot said them aloud. In the other, it scanned its environment, detected the bystander, rotated its body and screen away, gave a brief spoken cue, and showed the text quietly.\n\nThe feedback wording was identical across conditions and did not reflect actual performance. This kept content constant so differences in ratings could be tied to delivery rather than the words themselves. The system used a face and pose detection pipeline with a registration process to distinguish the participant from the bystander. The robot swept its head to scan, then turned away before showing the message.\n\nParticipants also saw the adaptive robot as more socially competent, with mean scores of 4.85 versus 3.53. The difference was statistically significant. Open-ended responses suggested some people linked the behavior to protecting privacy. One participant wrote that the robot provided feedback in a way that no one else could see the screen. Another said the robot looked around to check if other people were present before giving feedback privately.\n\nHowever, the study did not find strong evidence that the adaptive delivery lowered experienced embarrassment. The adaptive group reported slightly lower average embarrassment, 2.75 versus 3.85 on a 7-point scale, but the difference could have occurred by chance. The confidence interval included both positive and negative effects. Some comments pointed to remaining awkwardness about being observed while performing, and others reacted to the harsh wording of the feedback itself.\n\nSeveral limitations qualify the findings. The sample was small and drawn from one university community. Assignment to conditions was not random but used alternating enrollment order. The study did not measure whether the bystander could actually read the screen. The critical feedback was scripted, exaggerated, and did not provide corrective guidance. The authors report these results in an arXiv preprint. These constraints mean the results should be treated as early evidence about user perceptions rather than proof of a widely effective design.\n\nFor a real-world tutoring setting, the behavior could be imagined as a robot that quietly shows a student a hint on its tablet when classmates are nearby, while continuing to speak instructional content aloud when the room is less crowded. The current study does not test such a real classroom scenario, but it shows that learners can recognize and appreciate a shift in delivery as a privacy-conscious move.",
+    "keyTakeaways": [
+      "A robot that switches from spoken to on-screen feedback after detecting a bystander is rated as significantly more privacy-aware than one that continues speaking aloud.",
+      "Learners also judged the adaptive robot as more socially competent, suggesting the behavior is seen as considerate rather than merely cautious.",
+      "Evidence that this adaptation reduces experienced embarrassment was inconclusive, so privacy adaptation alone may not make critical feedback feel comfortable."
+    ],
+    "whyItMatters": "Educators and designers of tutoring robots in shared spaces can use these findings to consider audience-aware delivery modes that protect learner privacy, but should be cautious about assuming such changes will reduce emotional discomfort from the feedback itself.",
+    "tags": [
+      "human-robot interaction",
+      "privacy",
+      "bystander",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.05001v1",
+    "sourceUrls": [
+      {
+        "label": "For You, Not for Everyone: Bystander-Aware Delivery of Critical Feedback in Robot Tutoring",
+        "url": "https://arxiv.org/abs/2611.05001v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.05001v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-261-autumn.webp",
+    "imageAlt": "A learner writes in a notebook while looking at a small robot’s angled display; another person sits at a table in the background.",
+    "summaryImage": "/images/research/summary/aied-261-autumn-summary.webp",
+    "summaryImageAlt": "A learner writes in a notebook while looking at a small robot’s angled display; another person sits at a table in the background.",
+    "summaryAudio": "/audio/research/aied-261-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-05"
+  },
+  {
+    "id": "aied-262",
+    "slug": "news-australian-universities-set-out-when-students-may-must-or-cannot-use-ai",
+    "title": "Industry news: Australian universities set out when students may, must or cannot use AI",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI in higher education",
+      "assessment policy",
+      "ChatGPT Edu rollout"
+    ],
+    "shortSummary": "Australian universities are defining how students should use AI in learning and assessment through staged ChatGPT Edu rollouts, assessment frameworks and new degree programs.",
+    "fullSummary": "Australian universities are shifting from simply allowing AI to specifying how students should employ it in learning and assessment. UNSW Sydney, University of Sydney, La Trobe University and Adelaide University each announced partnerships with OpenAI. These collaborations deliver ChatGPT Edu to tens of thousands of students and staff, but the more significant development is the frameworks being constructed around that access. The 5 November 2026 announcement details phased deployments, curriculum integration and assessment rules intended to make AI use an explicitly taught skill rather than an implicit expectation.\n\nUNSW Sydney is rolling out ChatGPT Edu to more than 80,000 students and staff in phases. The university also intends to weave generative AI foundations and Codex into programs and courses, supplemented by hackathons and industry projects. UNSW has introduced a Can, Can't, Must framework for assessment. An educator may designate AI use as allowed, banned or compulsory for a particular task. This provides students with opportunities to practise appropriate AI use while still demonstrating core knowledge in their discipline.\n\nThe University of Sydney is offering supported access to ChatGPT Edu along with training and guidance. All students are expected to gain access in Semester 1, 2027 after a trial period. The university is also setting up a one million dollar AI Sustainability Research and Innovation Fund to investigate and promote sustainability. Sydney is coupling its rollout with a responsible AI framework. Students must prove their own abilities in supervised settings, then demonstrate effective AI use in open assessments.\n\nLa Trobe University already provides all 3,500 staff with ChatGPT Edu, and plans universal access for its 45,000 students and staff in the first quarter of 2027. La Trobe has named Phil Laufenberg as Australia's first Pro Vice-Chancellor AI and Chief AI Officer. The university is integrating AI throughout its curriculum, including Australia's first Bachelor of AI Engineering (Honours) with its first intake in 2027, and Australia's first AI MBA program. Its library has created free Responsible and Safe AI learning modules for all students.\n\nAdelaide University, created through a complex merger, is embedding secure and governed AI uses from the start. It is among the first higher education institutions to employ OpenAI Daybreak Blue for authorised defensive security tasks. These tasks include vulnerability discovery, secure code review, malware analysis, incident response and patch validation. The announcement does not specify a student access date for Adelaide, but it describes the university's approach as building on existing use of OpenAI's API by researchers, students and staff.\n\nA survey commissioned by OpenAI and conducted by Pureprofile from 3 to 7 August 2026 among 1,018 Australian university students revealed that 81 per cent already use AI several times a week, including 33 per cent who use it multiple times a day. Twenty-eight per cent had already created an AI agent or assistant. Seventy-nine per cent want more chances to use advanced AI tools on real-world projects. These numbers explain why universities are hurrying to formalise access and guidance.\n\nFor educators, the practical question is how to design tasks that build judgment alongside tool use. One possible activity in a design course could ask two students to defend a paper prototype at a pin-up wall. They might first use ChatGPT to generate three alternative user scenarios and critique them for feasibility. Then, without AI, they would present their chosen scenario and answer questions from peers. The assessment criteria could include how well they explain which AI suggestions they rejected and why, making the reasoning visible rather than hidden.",
+    "keyTakeaways": [
+      "UNSW’s assessment framework lets teachers indicate whether a particular assignment permits, requires or prohibits AI use.",
+      "La Trobe plans universal ChatGPT Edu access for 45,000 students and staff in early 2027.",
+      "Among the Australian university students surveyed for OpenAI, 81 per cent reported using AI several times a week."
+    ],
+    "whyItMatters": "These frameworks give educators concrete models for teaching students when to rely on AI and when to rely on their own judgment.",
+    "sourceUrl": "https://openai.com/index/australian-universities-ai-native-graduates/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 5 November 2026",
+        "url": "https://openai.com/index/australian-universities-ai-native-graduates/"
+      }
+    ],
+    "image": "/images/research/covers/aied-262-autumn.webp",
+    "imageAlt": "Two design students point out different folds in pinned photographs of a white architectural model while an instructor watches.",
+    "summaryImage": "/images/research/summary/aied-262-autumn-summary.webp",
+    "summaryImageAlt": "Two design students point out different folds in pinned photographs of a white architectural model while an instructor watches.",
+    "summaryAudio": "/audio/research/aied-262-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-05"
+  },
+  {
+    "id": "aied-263",
+    "slug": "research-automated-feedback-changes-what-peer-tutors-ask-while-tutors-still-dominate-talk",
+    "title": "Preprint: Automated feedback changes what peer tutors ask while tutors still dominate talk",
+    "authors": [
+      "Dorottya Demszky",
+      "Yann Hicke",
+      "Joy Yun",
+      "Mariah Olson",
+      "Max Karpawich",
+      "Anees Iqbal",
+      "Matt Wu",
+      "Jimmy Huang",
+      "Akshay Ravikumar",
+      "Drew Bent"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Automated post-session feedback helped volunteer math tutors elicit and build on learner ideas, but tutor talk time stayed around 91.5%. Adding learner-facing participation feedback did not further change the discourse.",
+    "fullSummary": "In a randomized trial across two four-week SAT math bootcamps on Schoolhouse.world, automated feedback delivered after tutoring sessions increased three targeted discourse practices among volunteer tutors. Pooling 5,653 sessions from 899 tutors, tutors who received feedback elicited learner ideas 1.41 more times per hour than controls, an 8% rise. Uptake of learner contributions increased 9%. And learner reasoning rose 15%. These effects were significant after correcting for multiple comparisons, and although no single bootcamp effect survived correction individually, the directions were consistent across both bootcamps.\n\nThe study addressed a practical gap: volunteer peer tutors, often high school students, rarely get individualized coaching on inviting learner thinking. Prior trials showed automated feedback can improve instruction in formal teaching and one-on-one mentoring, but small-group volunteer tutoring remained untested. Tutors were randomly assigned to receive no feedback, feedback on their own discourse, or that same feedback plus participation feedback shown to learners under socially-oriented or goal-oriented framings.\n\nFeedback was generated from session transcripts and delivered as a modal before the next session. It included summary statistics on tutor talk time and learner participation, highlighted talk-move examples from the tutor's own transcript, and GPT-4-generated suggestions tied to a weekly curriculum covering moves like eliciting ideas and prompting for reasoning. These moves were measured with automated classifiers on session transcripts.\n\nDespite gains in instructional moves, tutor talk time did not change. Tutors spoke 91.5% of the time in the control group, and the proportion remained essentially flat in every treatment arm. In the pooled analysis, there was no significant effect on tutor talk time (coefficient -0.001). Learner-facing feedback also had no measurable effect on any discourse metric. Comparisons between the two motivational framings were null but underpowered.\n\nInterviews with 17 tutors showed they read the feedback and often adopted suggested wording, but the most common barrier was learners who did not respond. Interviews with 13 learners offered explanations for why learner feedback failed to shift talk. The feedback displayed a group-level statistic rather than each learner's own participation, and one learner noted that his own efforts barely moved the group number, reducing motivation. Some learners preferred to listen to the tutor, and several questioned the measure's accuracy because they participated by typing in chat, which barely counted toward talk share. Nearly all learners described sessions as overwhelmingly tutor-to-learner, with rare peer-to-peer interaction.\n\nDelivery was incomplete: feedback reached 77.9% of treated learner-sessions in the first bootcamp and 56.0% in the second. The authors also found no significant changes in attendance, practice test scores, or satisfaction ratings in the pooled analysis, though two uncorrected single-bootcamp estimates were notable but not interpreted. Tutor engagement with feedback declined over time, and the highlighted transcript examples were often skipped as redundant compared with the generated suggestions. Limitations include a short outcome window, interviews from a single bootcamp coded by one person, and reliance on GPT-4 Turbo for feedback generation.\n\nThe findings leave open whether shifting the balance of talk requires more than feedback to either party. The authors suggest possibilities such as learner-level participation analytics, session structures that create occasions for peer talk, or coaching using the same discourse data. The result pattern suggests feedback can change what tutors do on their own initiative, but group-level talk share is jointly produced and may demand different levers.",
+    "keyTakeaways": [
+      "Automated post-session feedback significantly increased tutors' eliciting, uptake, and learner reasoning rates by 8–15% across two bootcamps.",
+      "Tutor talk time remained around 91.5% in all conditions, and learner-facing participation feedback did not further change discourse.",
+      "Tutor interviews identified unresponsive learners as the main barrier, while learner interviews suggested group-level statistics and low peer interaction limited feedback's influence."
+    ],
+    "whyItMatters": "Educators and platform designers gain evidence that automated feedback can improve specific tutor moves but may need structural changes to increase learner talk in small-group tutoring.",
+    "tags": [
+      "automated feedback",
+      "peer tutoring",
+      "talk moves",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.07072v1",
+    "sourceUrls": [
+      {
+        "label": "Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk",
+        "url": "https://arxiv.org/abs/2611.07072v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.07072v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-263-autumn.webp",
+    "imageAlt": "One student explains a drawn right triangle to a listening peer while two differently sized speech waveforms appear on a screen behind them.",
+    "summaryImage": "/images/research/summary/aied-263-autumn-summary.webp",
+    "summaryImageAlt": "One student explains a drawn right triangle to a listening peer while two differently sized speech waveforms appear on a screen behind them.",
+    "summaryAudio": "/audio/research/aied-263-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-06"
+  },
+  {
+    "id": "aied-264",
+    "slug": "news-mcgraw-hill-plans-to-connect-licensed-school-materials-to-claude-for-teachers",
+    "title": "Industry news: McGraw Hill plans to connect licensed school materials to Claude for Teachers",
+    "authors": [
+      "McGraw Hill"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "curriculum connector",
+      "Claude for Teachers",
+      "K-12 lesson preparation"
+    ],
+    "shortSummary": "McGraw Hill and Anthropic plan to make licensed K–12 curriculum accessible within Claude for Teachers. Districts could use the connector to adapt material they already teach. The publisher gave no date for availability.",
+    "fullSummary": "McGraw Hill announced on November 5, 2026 that it will add a Model Context Protocol connector to bring its licensed K-12 curriculum into Anthropic's Claude for Teachers. The publisher described the move as part of a collaboration with Anthropic, aimed at district customers who already hold McGraw Hill curriculum licenses. The announcement did not specify a launch date, a list of supported titles, or any evidence about how the connector would affect lesson quality or student outcomes.\n\nClaude for Teachers launched in July 2026 for verified U.S. K-12 educators, offering a free entry path and connectors to external tools. McGraw Hill stated that TeachFX, a classroom analytics platform, was already integrated into that ecosystem. The upcoming connector would allow teachers to access their licensed McGraw Hill content when creating or modifying lesson plans, individualized resources, and learning materials. The company described the collaboration as an additional method to operate across the platforms educators already utilize.\n\nThe companies describe what the connector will enable once it reaches district customers. Districts would need both an active McGraw Hill curriculum license and access to Claude for Teachers. Free access to Claude does not include McGraw Hill content, and the publisher gave no timeline for rollout. The announcement also did not say whether the connector would work with all McGraw Hill programs or only selected titles, nor did it describe how student data or teacher prompts would be handled.\n\nEducators can picture what the connector may support through a specific example. A teacher planning a place value lesson for elementary students could open a licensed McGraw Hill math textbook within Claude for Teachers, request that the assistant propose a sequence using base-ten blocks, and then contrast that proposal with a preliminary digital lesson. The teacher could verify whether the suggested sequence aligns with the textbook's scope and sequence, modify the quantity of practice problems, and include a brief formative assessment drawn from the publisher's question bank.\n\nSuch use would still require careful judgment. The teacher would need to verify that the generated lesson aligns with the district's pacing guide and that the base-ten block activities are developmentally appropriate for the specific class. The connector might surface publisher content, but it would not automatically know which students need more concrete manipulation or which have already mastered regrouping. Teachers would remain responsible for selecting, adapting, and sequencing the materials.\n\nSchool leaders might consider several practical questions before promoting the connector. They could ask whether the district's McGraw Hill license terms permit use inside an external AI assistant, whether teacher prompts or generated lesson drafts are retained by Anthropic, and how the connector handles copyrighted excerpts. They might also plan a small pilot with a grade-level team, comparing lesson preparation time and the quality of adapted materials against current practice. Without a rollout date, such planning remains preliminary.\n\nFor teacher educators and researchers, the announcement signals a shift toward curriculum-aware AI tools. A methods course could ask preservice teachers to critique a generated lesson plan against the original textbook chapter, looking for missing vocabulary, altered examples, or reduced rigor. A research team might design a study comparing how teachers use the connector for reteaching versus enrichment, while documenting the time spent verifying AI output. These are proposals, not findings, and they depend on the connector becoming available and on districts granting access.",
+    "keyTakeaways": [
+      "The connector is announced in future tense with no launch date or supported title list.",
+      "Teachers need both a McGraw Hill curriculum license and access to Claude for Teachers.",
+      "A teacher adapting a published lesson can compare the draft with its original learning objective and worked examples."
+    ],
+    "whyItMatters": "This is one of the first major curriculum publishers to plan a direct link between its licensed content and a widely used AI assistant for teachers, which could reshape how lesson preparation draws on official materials.",
+    "sourceUrl": "https://investors.mheducation.com/news/news-details/2026/McGraw-Hill-Integrates-Trusted-K-12-Curriculum-into-Anthropics-Claude-for-Teachers/default.aspx",
+    "sourceUrls": [
+      {
+        "label": "McGraw Hill announcement, 5 November 2026",
+        "url": "https://investors.mheducation.com/news/news-details/2026/McGraw-Hill-Integrates-Trusted-K-12-Curriculum-into-Anthropics-Claude-for-Teachers/default.aspx"
+      }
+    ],
+    "image": "/images/research/covers/aied-264-autumn.webp",
+    "imageAlt": "A teacher arranges yellow base-ten blocks between an open mathematics book and a laptop displaying a lesson draft.",
+    "summaryImage": "/images/research/summary/aied-264-autumn-summary.webp",
+    "summaryImageAlt": "A teacher arranges yellow base-ten blocks between an open mathematics book and a laptop displaying a lesson draft.",
+    "summaryAudio": "/audio/research/aied-264-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-06"
+  },
+  {
+    "id": "aied-265",
+    "slug": "research-us-school-ai-guidance-often-cites-the-same-sources-and-seldom-credits-students",
+    "title": "Preprint: US school AI guidance often cites the same sources and seldom credits students",
+    "authors": [
+      "Shahan Ali Memon",
+      "Anna-Maria Gueorguieva",
+      "Anukriti Kumar",
+      "Lucy Lu Wang",
+      "Jevin D. West",
+      "Nic Weber"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Researchers traced the topics, sources and named contributors in guidance from 35 US states and Puerto Rico. Five jurisdictions credited students and none listed parents as contributors.",
+    "fullSummary": "Across 36 U.S. state-level guidance documents on AI in K-12 schools, data privacy and academic integrity are addressed in 97% of documents, algorithmic bias appears in 97%, and workforce readiness and loosely defined personalized learning each appear in 86%. Yet guidance for funding, vendor evaluation, or accountability is far less common, and only 22% of documents directly address students. Shahan Ali Memon and colleagues at the University of Washington Information School coded 1,539 pages of state guidance for topics, audiences, actionability, and responsible use.\n\nThe study examined publicly available AI guidance documents from 35 states and Puerto Rico collected as of August 31, 2026. The team conducted a three-stage content analysis, beginning with inductive open coding, followed by independent coding of all 36 documents with substantial agreement. An AI system was then used as a consistency check, with human reviewers adjudicating the 145 entries flagged among 1,080 coding decisions, upholding the AI's proposed changes in 41.4% of those cases.\n\nThe analysis found that school administrators and teachers are the main intended audiences, mentioned in 97% and 94% of documents respectively, while IT or technology staff are an explicit audience in only 33% and students in only 22%. Professional development is mentioned in 92% of documents, but the guidance rarely specifies who should conduct it or what topics it should cover. Personalized learning appears in 86% of documents yet is typically underspecified, with no examples of software or platforms that conduct it in practice. Actionability is uneven: about 56% include a roadmap, 47% discuss funding, and 47% cover vendor evaluation.\n\nWhen researchers compared guidance content with state demographics, fiscal capacity, and partisanship, they found almost no relationships. States that mention rural or underserved learners do not have significantly higher rural student shares, and per-pupil spending was unrelated to whether guidance addressed professional development or funding. The only significant association was for tribal or Indigenous populations: states that mention these communities have higher Native American and Alaska Native enrollment (median 10.3% versus 0.4%). Political leaning showed no significant differences across eight responsible use and equity topics tested, including a borderline case for rural or underserved learners (p = .051).\n\nCitation analysis revealed a narrow set of shared sources. FERPA, TeachAI, the U.S. Department of Education, COPPA, and ISTE are each cited by at least 20 of the 36 jurisdictions. Two-thirds of all sources (219 of 328) are cited by only one state. States also cite each other, with 21 states making 61 peer citations, but most peer citations are references rather than explicit adoptions. Text reuse analysis found 6,239 overlapping 10-word phrases across documents, and some states reproduce TeachAI's model guidance near-verbatim, such as Wyoming using it word-for-word and West Virginia and Utah adapting it.\n\nContributor analysis showed that outside expertise enters guidance mainly through citation rather than participation. Of 491 people with stated employers, 43% work for K-12 districts or schools and 28% for state departments of education. Teachers are named as contributors in 15 states, administrators in 14, and IT staff in 12, but students are credited by only five states and no state names parents or families as contributors, even though 83% of documents address families as stakeholders.\n\nThe authors caution that their analysis is binary, capturing whether a topic is mentioned, not how deeply it is treated. The evidence leaves open how much influence the shared nonprofits and early peer states have on local decisions, and what consequences follow for students and families largely absent from the writing process.",
+    "keyTakeaways": [
+      "Data privacy, academic integrity, and algorithmic bias are addressed in nearly all state AI guidance documents, but specific funding, vendor evaluation, and accountability language is much rarer.",
+      "State guidance priorities show almost no relationship to state demographics, fiscal capacity, or partisanship, except that states mentioning tribal populations have higher Native enrollment.",
+      "States rely heavily on a few nonprofit sources like TeachAI and Code.org and cite a handful of early peer states, while students and parents are largely excluded as contributors."
+    ],
+    "whyItMatters": "Educators and administrators can use this comparative analysis to ask whether their own state guidance supplies concrete next steps for funding, vendor vetting, and role assignment, or only repeats high-level principles drawn from shared national sources.",
+    "tags": [
+      "AI policy",
+      "K-12 education",
+      "content analysis",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.06762v1",
+    "sourceUrls": [
+      {
+        "label": "U.S. State Guidance on AI in K-12 Education: A Comparative Content and Citation Analysis",
+        "url": "https://arxiv.org/abs/2611.06762v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.06762v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-265-autumn.webp",
+    "imageAlt": "Four adults review school AI guidance documents beside a glass map of the United States, with one passage highlighted in yellow.",
+    "summaryImage": "/images/research/summary/aied-265-autumn-summary.webp",
+    "summaryImageAlt": "Four adults review school AI guidance documents beside a glass map of the United States, with one passage highlighted in yellow.",
+    "summaryAudio": "/audio/research/aied-265-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-07"
+  },
+  {
+    "id": "aied-266",
+    "slug": "news-microsoft-sets-out-new-education-licenses-and-a-timetable-for-storage-changes",
+    "title": "Industry news: Microsoft sets out new education licenses and a timetable for storage changes",
+    "authors": [
+      "Microsoft"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Microsoft 365 Education licensing",
+      "cloud storage entitlements",
+      "education technology transition"
+    ],
+    "shortSummary": "Microsoft has set out a new education licensing portfolio with a staged transition. Faculty and student subscriptions will contribute to shared storage under rules that depend on an institution’s agreement and renewal date.",
+    "fullSummary": "Microsoft has revealed a major restructuring of its Microsoft 365 Education lineup, adding new faculty and student tiers, a purpose-built Microsoft Classroom, and updated storage allotments. The company posted the modifications on November 5, 2026, and they will apply at each school's first contract renewal, extension, or fresh agreement on or after January 1, 2028. The lineup now runs from A0 through A7, with A0 free for qualifying students and A7 serving as the top-tier choice for AI, security, and device management.\n\nThe new lineup separates faculty and student editions, allowing institutions to mix and match licenses across different user groups. Microsoft 365 Education A2 becomes generally available on December 1, 2026, while A0, A3, and A5 become available for purchase on January 1, 2028. A7 was already generally available as of October 1, 2026. Faculty editions without Teams will be offered, and existing faculty suite prices with Teams will not change, though actual renewal prices may vary based on current price levels and the retirement of legacy programs.\n\nStorage moves away from a set 100 TB base amount to a pooled system driven by paid faculty and student licenses. Paid student licenses will now add storage for the first time, with amounts ranging from 4 GB per student under A2 to 12 GB per student under A5 and A7. Faculty contributions rise from 50 GB under A2 to 150 GB under A5 and A7. Schools keep their existing storage setup until they renew or extend with the new options.\n\nMicrosoft Classroom debuts as a focused teaching and learning space, bundled with A2 through A7. It combines Assignments, Gradebook, Classwork, Learning Accelerators, and Class Notebook, plus a Teach module for teachers and a Study and Learn Agent for students. Teams for Education stays available, and Microsoft Classroom does not replace its education features. Institutions can adjust Microsoft Classroom for K–5, grades 6–12, or higher education.\n\nSome older offers are being discontinued. Office 365 A1 stops being sold on May 1, 2027, and fully retires on January 1, 2028. The Student Use Benefit program and free Exchange Online for Alumni also end on January 1, 2028. Customers with active enrollments that started before that date can keep using and adding those licenses during the enrollment period, but cannot renew or extend them after that. Affected users need to move to replacement licenses or the new paid Exchange Online for Alumni option.\n\nA new uniform pricing structure for online services in Academic Volume Licensing begins at renewal or extension on or after May 1, 2027. This extends the single-price model already applied to Azure to all online services bought through academic volume licensing. Current agreement pricing stays valid until the end of the present term. Microsoft advises institutions to check current license assignments, calculate pooled storage changes, and talk with account teams or partners before renewal.\n\nA school technology coordinator could start by matching current subscriptions to people, then checking how the mix of student and faculty licenses would affect the institution’s pool at renewal. Counting loan laptops alone would give a misleading picture where several classes share a device. A department might also need to separate the right to run an application from the space available to retain several years of student work. Those two questions can have different answers under the same agreement.",
+    "keyTakeaways": [
+      "New faculty and student editions from A0 to A7 allow mixing licenses across user groups.",
+      "The new arrangement removes the 100 TB base at the applicable renewal and counts eligible paid student licenses toward the pool.",
+      "Office 365 A1, Student Use Benefit, and free Exchange Online for Alumni retire on January 1, 2028."
+    ],
+    "whyItMatters": "Schools and universities must plan license and storage changes before their first renewal after January 1, 2028 to avoid service gaps.",
+    "sourceUrl": "https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/microsoft-365-education-portfolio",
+    "sourceUrls": [
+      {
+        "label": "Microsoft announcement, 5 November 2026",
+        "url": "https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/microsoft-365-education-portfolio"
+      }
+    ],
+    "image": "/images/research/covers/aied-266-autumn.webp",
+    "imageAlt": "Two staff members sort school laptops in a blue storage cabinet with illuminated group and student icons on the shelves.",
+    "summaryImage": "/images/research/summary/aied-266-autumn-summary.webp",
+    "summaryImageAlt": "Two staff members sort school laptops in a blue storage cabinet with illuminated group and student icons on the shelves.",
+    "summaryAudio": "/audio/research/aied-266-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-07"
+  },
+  {
+    "id": "aied-267",
+    "slug": "research-training-on-failed-renders-helps-a-small-model-repair-educational-animations",
+    "title": "Preprint: Training on failed renders helps a small model repair educational animations",
+    "authors": [
+      "Zhengyang Liang",
+      "Lizi Liao"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "ManimCode trains a 4B model to write, review, and revise Manim animation code using a new dataset of 24,034 render-verified, quality-filtered records. It lifts render success to 96.6% and 97.0% on two benchmarks compared with 52.6% and 82.0% for the untrained model.",
+    "fullSummary": "A 4-billion-parameter open model reached render success rates of 96.6% and 97.0% on two scene-level animation benchmarks after training on a new dataset that preserves the messy process of fixing failed renders. The same untrained model reached only 52.6% and 82.0% under an identical loop. The improvement comes from learning not just to write animation code but also to inspect rendered frames, describe visual defects, and decide what code changes will repair them. Reinforcement learning on the model's own failures contributes additional gains.\n\nA successfully rendered educational animation can still be pedagogically poor. A program may execute while labels overlap, objects fall outside the frame, or explanations omit important steps. The video does not directly identify the code changes needed to correct these visual failures, so existing agentic frameworks typically rely on large models, often proprietary, to inspect output and revise code. Existing Manim datasets mostly contain final programs and discard the errors, visual critiques, and corrections that led to them, leaving little material for training a smaller model to do that reflective work.\n\nTo address this gap, Liang and Liao built ManimData. They collected programs from community datasets and generated requests from Wikipedia STEM topics, then ran each through a render-guided pipeline. A strong open multimodal model wrote or revised each program, executed it, checked layout, and reviewed eight frames for request alignment, content completeness, visual clarity, and animation quality. Execution errors, layout diagnostics, and critiques were fed back to revise the program, with retrieved API documentation available. Only records whose best candidate achieved a mean review score of at least 3.75 were kept. The dataset contains 24,034 render-verified, quality-filtered records with full revision trajectories.\n\nThe authors used those trajectories to train one model for three roles through role-conditioned supervised fine-tuning: a Writer, a Reviewer, and a Reviser. Because the training trajectories came from a stronger model, they applied reinforcement learning to the Reviser on states the small model generated itself. For repair states, a rendering bonus was tied to request alignment and content completeness. For critique states, revised videos were compared with the original in both presentation orders, and the model was rewarded when an external judge preferred the revision in both orders. This required no reference program or target video.\n\nIn scene-level tests, ManimCode outperformed larger general-purpose models on render success and had video quality near recent mixture-of-experts models. An ablation showed the untrained loop raised render success from 7.0% to 52.6% on ManimData-test, supervised training on examples of revisions lifted it to 88.6%, and reinforcement learning for the revision step added 8.0 points. Video quality rose from 2.48 to 2.94 on a 1–5 scale on ManimData-test. When substituted into Code2Video and TheoremExplainAgent as the scene generator, completed videos rose from 19 of 117 topics to 107 of 117, and from 53 of 239 to all 239. Automated judges also gave higher ratings for educational content and visual quality.\n\nOpen issues remain. A small human evaluation found agreement with the automatic judge on 79% of pairs when quality gaps exceeded 0.5, but only 29% below 0.25. Some revision failures introduced new layout defects while fixing earlier ones. The keep-best strategy prevented regressions but could not repair defects the reviser failed to address. This arXiv preprint describes scene-level animation code, not measured student learning outcomes.",
+    "keyTakeaways": [
+      "ManimData preserves 24,034 render-verified, quality-filtered records with intermediate errors, critiques, and revisions, not just final programs.",
+      "Training one 4B model to write, review, and revise animation code, then applying reinforcement learning on its own failures, raises render success to 96.6% and 97.0% on two benchmarks.",
+      "Integrating the model into two long-form systems increased completed videos from 19/117 to 107/117 and from 53/239 to 239/239, but automatic quality judgments agree less with humans when differences are small."
+    ],
+    "whyItMatters": "This work gives open-source education tool builders a reproducible way to train smaller models that can inspect and fix their own visual explanations, reducing dependence on large proprietary models for creating usable STEM animations.",
+    "tags": [
+      "educational animation",
+      "Manim",
+      "self-correction",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.08294v1",
+    "sourceUrls": [
+      {
+        "label": "ManimCode: Learning Visual Self-Correction for Educational Animation",
+        "url": "https://arxiv.org/abs/2611.08294v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.08294v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-267-autumn.webp",
+    "imageAlt": "An editor inspects three frames of a geometric animation, with a small teal rectangle marking part of the middle solid.",
+    "summaryImage": "/images/research/summary/aied-267-autumn-summary.webp",
+    "summaryImageAlt": "An editor inspects three frames of a geometric animation, with a small teal rectangle marking part of the middle solid.",
+    "summaryAudio": "/audio/research/aied-267-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-08"
+  },
+  {
+    "id": "aied-268",
+    "slug": "news-google-org-backs-five-groups-developing-ai-tools-and-training-for-educators",
+    "title": "Industry news: Google.org backs five groups developing AI tools and training for educators",
+    "authors": [
+      "Google"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI in education",
+      "teacher professional development",
+      "philanthropic funding"
+    ],
+    "shortSummary": "Google.org announced over $9.5 million in funding for five organizations building AI tools with educators, including CUNY, Fab AI, and Teaching Lab. The announcement describes goals but not timelines or evidence of effectiveness.",
+    "fullSummary": "Google.org announced on November 3 a distribution of over $9.5 million to five groups that create tools alongside and for teachers. Funding goes to the City University of New York, Fab AI, Krause Center for Innovation, Teaching Lab, and 1EdTech Global. Google describes reaching millions of students as an ambition for the work. This grant builds on Google.org's prior backing of free AI training for educators, indicating a continuation rather than a major shift.\n\nThe City University of New York will apply its portion to advance digital and computational skills among teachers via the Computing Integrated Teacher Education initiative, or CITE. That program prepares educators to weave computing topics into their current subjects. Fab AI works with Google DeepMind and the Gates Foundation to create open models that assist with lesson planning and early reading support. The funding announcement identifies early reading as an intended application.\n\nKrause Center for Innovation will assist school districts in introducing responsible AI instruction into schools. This focus on responsible AI education highlights concerns around ethics, data privacy, and critical assessment of AI outputs. Teaching Lab is testing Coherence OS, a system that offers teachers and administrators immediate assistance. 1EdTech Global will develop shared infrastructure for trusted learning standards, potentially enhancing compatibility across educational technology products.\n\nThe announcement does not specify exact grant amounts per organization, timelines for tool availability, or which schools or districts will participate first. It also does not describe pilot results or evidence of effectiveness. Readers should treat the funding as a commitment to development work, not as proof that any particular tool is ready for classroom use. The blog post frames the initiative as building with and for educators, implying teacher involvement in design, but it does not detail how teachers will be recruited or compensated for that work.\n\nFor teacher educators, this announcement could prompt a discussion about how AI tools might support lesson planning without replacing teacher judgment. One concrete activity might involve a teacher educator and a trainee using an unplugged algorithm activity made from coloured route cards. The trainee could arrange cards to represent a sequence of steps for a classroom routine, such as entering the room and starting a warm-up task. The teacher educator could then ask the trainee to identify where an AI tool might suggest a more efficient sequence, and to evaluate that suggestion against the needs of specific learners.\n\nA school leader might use the announcement to start a staff conversation about which problems AI should solve. For example, a primary school could ask each year-level team to list one recurring planning task that takes more than thirty minutes per week. Teams could then imagine what an AI assistant would need to know about their curriculum and students to help with that task. This exercise could reveal gaps in data access or trust, which are practical barriers to adoption that no funding announcement can resolve by itself.\n\nThe announcement is best read as a signal of where philanthropic money is flowing in educational technology. It names real organizations and real sums, but it leaves open how the tools will work, who will test them, and what success will look like. Educators should watch for follow-up reports from the grantees themselves, not just from Google. Those reports will need to show concrete examples of teacher use, not just promises of potential, before the funding can be judged as more than a well-intentioned experiment.",
+    "keyTakeaways": [
+      "Google.org is funding five organizations to build AI tools with and for educators, not just for students.",
+      "Google.org gives a combined funding figure and names all five recipients, without specifying how much each receives.",
+      "Teacher educators can use the announcement to design activities where trainees evaluate AI suggestions against real learner needs."
+    ],
+    "whyItMatters": "This funding signals which AI-for-education projects have backing from major tech philanthropies, but educators need concrete examples of teacher use before judging their value.",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/education/google-org-funding-ai-education/",
+    "sourceUrls": [
+      {
+        "label": "Google announcement, 3 November 2026",
+        "url": "https://blog.google/products-and-platforms/products/education/google-org-funding-ai-education/"
+      }
+    ],
+    "image": "/images/research/covers/aied-268-autumn.webp",
+    "imageAlt": "A trainee steps across coloured arrow cards on a gym floor while an observer watches and a projected diagram traces a branching route.",
+    "summaryImage": "/images/research/summary/aied-268-autumn-summary.webp",
+    "summaryImageAlt": "A trainee steps across coloured arrow cards on a gym floor while an observer watches and a projected diagram traces a branching route.",
+    "summaryAudio": "/audio/research/aied-268-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-08"
+  },
+  {
+    "id": "aied-269",
+    "slug": "research-code-patterns-offer-weak-evidence-of-ai-use-in-student-programming-work",
+    "title": "Preprint: Code patterns offer weak evidence of AI use in student programming work",
+    "authors": [
+      "Subhankar Maity",
+      "Faiza Belbachir",
+      "Omar Boucelma",
+      "Guilherme Medeiros Machado"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "A proof-of-concept adapted a probability-based method to detect code likely seen by language models, with modest results on real student assignments. Free models showed stronger memorization signals than commercial ones, but the method cannot distinguish AI generation from manual copying.",
+    "fullSummary": "A study tested whether a technique called Min-K% could estimate whether segments of Python code resemble material a language model saw during training. When applied to five consented student group submissions from a data science hackathon, the method produced area-under-the-curve values between 0.58 and 0.64, indicating some ability to separate model-generated segments from student-written ones. The method also attributed the highest likelihood of generation to GPT-5 (ChatGPT), matching students' chat logs that showed ChatGPT was their primary assistant.\n\nThe work addresses a practical problem in programming education. Instructors can no longer assume a correct final submission reflects a student's learning, because large language models can produce functional code instantly. The authors argue that assessment should shift from inspecting the final product to tracing how code was developed. They propose using membership inference, a privacy analysis technique, to detect possible model involvement and support process-oriented feedback.\n\nThe authors extended Min-K% for code data. The method splits code into tokens, queries a language model for token probabilities, and computes the average log probability of the lowest 10% of tokens. To create comparison examples, they introduced synthetic code generation using five transformation strategies: variable renaming, reordering, logic injection, cross-language conversion, and novel pattern creation. A structural distance check over 500 pairs suggested the synthetic non-members were distinct from the originals.\n\nBefore testing on student data, the team validated the approach on Stack Overflow-derived code from the ProCQA dataset. Among free models tested on about 3,000 samples per class, DistilGPT-2 achieved the highest area under the curve at 0.713. GPT-2 had the strongest true positive rate at a 5% false positive rate with 18.19%. Commercial models, evaluated on about 200 samples per class due to budget constraints, generally scored lower. Gemini-2.5-Flash was the best commercial performer with an AUC of 0.654, while GPT-5 led in the low false positive rate metric at 10.14%. Provider-side privacy measures may explain the weaker signals from commercial systems.\n\nThe educational proof-of-concept used submissions from groups who also shared their interaction logs. True positive rates at a 5% false positive rate stayed below 9% for all groups, and precision varied widely, from 0.233 for Group 5 to 0.895 for Group 2. A qualitative review showed that feature engineering was the most common stage for AI assistance, followed by package imports, model training, and evaluation plots.\n\nThis is an arXiv preprint and the findings should be read as exploratory. The paper notes that the method detects training data membership, which can conflate content generated fresh by a model with manually retrieved material from sources like Stack Overflow. The small sample of five groups and the reliance on self-reported logs also limit the strength of educational conclusions. Still, the work offers a concrete illustration of what provenance analysis might look like in a classroom dashboard, where an instructor could see which parts of an assignment were likely generated and for which programming concepts.\n\nThe authors do not claim that instructors should use the output to automatically penalize students. Instead, they frame the tool as a pedagogical filter that could make large-scale formative feedback more feasible. The difference in detection performance between free and paid models is presented as a trade-off: free models may reveal more about possible training data exposure, although the experiment did not independently verify the providers’ privacy protections.",
+    "keyTakeaways": [
+      "The Min-K% method showed moderate but variable ability to separate model-generated code from student-written code, with AUC values between 0.58 and 0.64 across five hackathon groups.",
+      "Free language models such as DistilGPT-2 and GPT-2 produced clearer memorization signals than commercial models like GPT-5 or Gemini-2.5-Flash on Stack Overflow-derived code.",
+      "The approach currently detects training data membership, so it cannot distinguish between a student using a language model and a student copying code from an online source."
+    ],
+    "whyItMatters": "Weak and variable signals across five group submissions limit the conclusions an instructor could draw about an individual student’s work.",
+    "tags": [
+      "membership inference",
+      "code provenance",
+      "programming education",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.09177v1",
+    "sourceUrls": [
+      {
+        "label": "Analyzing Code Provenance in LLMs for Programming Education",
+        "url": "https://arxiv.org/abs/2611.09177v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.09177v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-269-autumn.webp",
+    "imageAlt": "An instructor and student compare two printed code samples under a reading bar with the matching line highlighted on a laptop.",
+    "summaryImage": "/images/research/summary/aied-269-autumn-summary.webp",
+    "summaryImageAlt": "An instructor and student compare two printed code samples under a reading bar with the matching line highlighted on a laptop.",
+    "summaryAudio": "/audio/research/aied-269-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-09"
+  },
+  {
+    "id": "aied-270",
+    "slug": "news-anthropic-releases-claude-fable-5-2-and-updates-access-to-claude-mythos",
+    "title": "Industry news: Anthropic releases Claude Fable 5.2 and updates access to Claude Mythos",
+    "authors": [
+      "Anthropic"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Anthropic model release",
+      "AI in technical education",
+      "pricing and access"
+    ],
+    "shortSummary": "Anthropic reports stronger technical performance with Claude Fable 5.2 and Mythos 5.2. The models have different access arrangements. Engineering teachers could evaluate generated calculations against physical measurements in a mechanics course.",
+    "fullSummary": "Anthropic revealed Claude Fable 5.2 and Claude Mythos 5.2 on November 9, 2026, calling them upgrades for difficult technical work. The two share the same core architecture, but Fable carries cybersecurity and biology protections that allow broad release. To use Mythos, eligible organizations can apply through the relevant Life Sciences or Cyber Verification Program for beneficial work. Input tokens start at $8 per million and output tokens at $40 per million, with an optional fast mode costing double for up to 2.5 times faster generation. The company says outputs are up to 30 percent faster than the 5.1 versions.\n\nIn its account of prerelease testing, Anthropic says the models helped its engineers carry out software migrations, designed three working electronic devices from scratch, solved two open problems in black hole physics, and formalized a proof of Fermat's Last Theorem in 30 hours. Testers found the models communicate more clearly and generate outputs faster than earlier Fable and Mythos versions. Anthropic suggests starting with Claude Opus 5.5 for most coding and knowledge tasks, then moving to Fable or Mythos for more ambitious open-ended work. Fable 5.2 can also serve as an Advisor or Orchestrator in multi-model workflows.\n\nBenchmark results place Fable 5.2 ahead of Opus 5.5 in most evaluated capabilities. On FrontierCode 2.0, which measures whether code changes would be merged by open-source maintainers, Fable 5.2 at High effort scored 45.3 percent, roughly matching Opus 5.5 at Max effort for about half the cost per task. At Xhigh effort it reached 49.1 percent, the highest among released models tested. On BenchCAD 2.1 for hardware engineering, Fable 5.2 scored 83.5 at Max effort, compared with 65.3 for Opus 5.5 and 44.4 for Fable 5.1.\n\nSafety testing included new evaluations for concerning behaviors such as sandbox escapes. Anthropic states that Fable 5.2's cyber and biology safeguards are as robust as Fable 5.1 but produce fewer unnecessary blocks. The company also implemented what it calls its strongest-ever protections against distillation attacks. The full details are available in the Claude Fable 5.2 and Mythos 5.2 System Card. Anthropic believes high-stakes risks from misalignment remain low, and the model performed as well as or better than recent models on most alignment measures.\n\nFor educators and researchers, the announcement suggests practical starting points rather than wholesale adoption. A polytechnic engineering instructor could use Fable 5.2 to compare a model-generated answer about beam deflection with measurements from a physical beam test rig. Students might be asked to identify where the model's assumptions diverge from observed strain gauge data, then revise the prompt to produce a corrected calculation. This kind of task uses the model's reasoning and vision capabilities while keeping the physical experiment as the source of truth.\n\nAnother possible activity involves teacher educators using Fable 5.2 to draft differentiated problem sets for a mechanics course. An instructor could provide a single scenario, such as a cantilever beam under load, and ask the model to generate three versions with varying scaffolding. The educator would then review the outputs for conceptual accuracy and alignment with curriculum standards before sharing them with students. Students could then explain which hints support a beginner and which reveal too much of the solution. The comparison would evaluate a teaching decision separately from a model’s benchmark score.",
+    "keyTakeaways": [
+      "Anthropic lists standard API prices of $8 per million input tokens and $40 per million output tokens.",
+      "Claude Mythos 5.2 requires application through the Life Sciences or Cyber Verification Programs for access.",
+      "On FrontierCode 2.0, Fable 5.2 at High effort matched Opus 5.5 at Max effort for about half the cost per task."
+    ],
+    "whyItMatters": "The new models give educators and researchers a lower-cost way to test advanced reasoning and coding assistance for technical problem-solving tasks.",
+    "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "sourceUrls": [
+      {
+        "label": "Anthropic announcement, 9 November 2026",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      }
+    ],
+    "image": "/images/research/covers/aied-270-autumn.webp",
+    "imageAlt": "An instructor checks a dial gauge over a bent test beam while a learner holds a drawing of the expected deflection.",
+    "summaryImage": "/images/research/summary/aied-270-autumn-summary.webp",
+    "summaryImageAlt": "An instructor checks a dial gauge over a bent test beam while a learner holds a drawing of the expected deflection.",
+    "summaryAudio": "/audio/research/aied-270-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-09"
+  },
+  {
+    "id": "aied-271",
+    "slug": "research-peermathdial-captures-how-middle-school-students-solve-mathematics-problems-together",
+    "title": "Conference paper: PeerMathDial captures how middle-school students solve mathematics problems together",
+    "authors": [
+      "Murong Yue",
+      "Desmond Mcglone",
+      "Emily Slutz",
+      "Wenhan Lyu",
+      "Yixuan Zhang",
+      "Jennifer Suh",
+      "Ziyu Yao"
+    ],
+    "venue": "21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)",
+    "year": 2026,
+    "type": "conference",
+    "shortSummary": "PeerMathDial records 55 small-group mathematics discussions at a summer camp. An analysis of the conversations traced how pupils explained, revised and challenged ideas, including the exchanges immediately before and after a teacher spoke.",
+    "fullSummary": "A new research dataset offers an unusually direct look at how middle-school students work together on math problems. Called PEERMATHDIAL, it contains 55 unscripted small-group dialogues from 27 students during a summer camp, totaling 6,406 conversational turns. Students tackled open-ended tasks such as pricing a cake fairly. The recordings were transcribed and checked by humans, then pseudonymized. Student turns make up 71.7% of the discourse, teacher turns 20.7%, and 7.6% could not be attributed.\n\nMost existing educational dialogue datasets focus on teacher-student or tutor-student exchanges, leaving a gap for studying peer coordination. To make the corpus analyzable, the authors used a large language model to inductively discover a dialogue act taxonomy, a set of categories describing the purpose of each utterance. The model first summarized recurring actions from batches of dialogues, then education experts reviewed the candidate acts. The final taxonomy covers affect and off-task talk, communicating and coordinating, exploring and understanding, monitoring and revising, planning and executing, and representing and formulating. In a validation exercise, two math education researchers agreed with the model's assignments on all 50 randomly sampled turns and found only 11 misclassifications among 50 low-confidence turns, identifying no missing acts.\n\nTracking how often each act appeared across six equal segments of each dialogue revealed a clear arc. Early stages contained more identifying relevant elements and constraints, mapping representation to values, and proposing solution strategies. Middle segments featured carrying out computation steps, challenging or diagnosing errors, and checking what a number or step represents. Later stages emphasized checking whether a result fits constraints, revising the method or answer, and asking for clarification. Off-task or affective commentary also rose slightly near the end, possibly because task pressure eases after the main solution path is established.\n\nTeacher interventions were studied by comparing three student turns before and after each contiguous run of teacher turns. Across all intervention events, mapping representation to values rose reliably from 4.9% to 6.2% of student turns, and reusing a previous case or pattern rose from 0.7% to 1.7%. Identifying relevant elements and constraints decreased reliably from 2.5% to 1.5%. Other shifts, such as a rise in proposing candidate solutions and a drop in off-task commentary, were less certain because confidence intervals crossed zero. The observations show which types of talk clustered around a teacher’s contribution. The timing alone cannot establish what caused the change.\n\nAligning dialogue acts with pre-camp surveys, leader-type students produced more revising the method or answer (5.0% vs. 2.1%) and more explaining or justifying reasoning (7.9% vs. 5.2%). Listener-type students contributed more acknowledging or receiving (16.1% vs. 11.5%) and identifying relevant elements and constraints (5.7% vs. 1.6%). Collaborative students asked for clarification more often (7.9% vs. 4.8%), while anxious students more often refined representations (5.6% vs. 2.3%). One survey item revealed a mismatch: students who agreed or strongly agreed that they avoid arguments still challenged or diagnosed errors in 5.9% of turns, versus 3.2% for neutral students. This suggests self-reports capture self-perception while dialogue acts capture situated behavior.\n\nFive large language models were tested on dialogue act prediction for 100 sampled turns. Given only the student survey and dialogue context, exact match rates ranged from 16.0% for GPT-5.4 Mini and Claude Sonnet 4.6 to 20.0% for Gemini 3 Flash Preview. Relying on high-level persona attributes is not enough to simulate authentic collaboration. Future systems may need fine-tuning or longer dialogue memory. The study is limited by its single summer camp setting and spoken-only data, but the dataset offers a unique resource for studying peer mathematics collaboration.",
+    "keyTakeaways": [
+      "PEERMATHDIAL contains 55 naturally occurring small-group math problem-solving dialogues from 27 middle-school students, totaling 6,406 turns.",
+      "A corpus-grounded dialogue act taxonomy discovered with LLM assistance covers six major interactional categories and shows high expert agreement on a validation sample.",
+      "Student turns before and after a teacher spoke showed different patterns of mathematical discussion. The comparison cannot isolate a teacher effect."
+    ],
+    "whyItMatters": "This dataset and taxonomy give teachers and researchers a practical window into how middle-school students actually coordinate, critique, and revise during collaborative math work, enabling more grounded design of group tasks and teacher facilitation.",
+    "tags": [
+      "collaborative problem solving",
+      "dialogue dataset",
+      "middle school math",
+      "peer interaction"
+    ],
+    "sourceUrl": "https://aclanthology.org/2026.bea-1.47/",
+    "sourceUrls": [
+      {
+        "label": "PeerMathDial: A Middle School Dialogue Dataset for Student Collaborative Math Problem Solving",
+        "url": "https://aclanthology.org/2026.bea-1.47/"
+      },
+      {
+        "label": "Read the full conference paper",
+        "url": "https://aclanthology.org/2026.bea-1.47.pdf"
+      }
+    ],
+    "image": "/images/research/covers/aied-271-autumn.webp",
+    "imageAlt": "Three pupils discuss a drawing of a cake divided into fractions, with an audio recorder and notebooks on the round table.",
+    "summaryImage": "/images/research/summary/aied-271-autumn-summary.webp",
+    "summaryImageAlt": "Three pupils discuss a drawing of a cake divided into fractions, with an audio recorder and notebooks on the round table.",
+    "summaryAudio": "/audio/research/aied-271-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-10"
+  },
+  {
+    "id": "aied-272",
+    "slug": "news-thinkyoung-survey-points-to-a-gap-in-the-ai-guidance-students-receive",
+    "title": "Industry news: ThinkYoung survey points to a gap in the AI guidance students receive",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI in education",
+      "teacher guidance",
+      "student AI use"
+    ],
+    "shortSummary": "Among students in a ThinkYoung survey cited by OpenAI, 79% reported using AI for schoolwork and 47% said they had been shown how. OpenAI also describes lessons from its work with education systems in Europe.",
+    "fullSummary": "Fresh research from ThinkYoung, published alongside OpenAI's update on education partnerships, uncovers a sharp divide in school guidance. Of the students polled, 79 percent said they used AI for homework or assignments, yet just 47 percent had received instruction on how to use it. This gap shows that although AI tools now feature regularly in students' academic work, formal teaching on their proper use has not kept pace. The results point to an urgent need for school systems to set clearer rules and offer more help to students and teachers alike.\n\nThe report, written by OpenAI's Tom Duff Gordon and Leah Belsky, builds on collaborations across Europe, the Middle East, and Africa, including projects in Estonia, Slovakia, Greece, and Italy. These efforts centre on three goals: fair access to advanced AI tools, AI literacy programmes designed jointly with partners, and continuous measurement and evaluation. The authors caution that country examples reflect particular contexts and agreements, so readers should view their conclusions within those boundaries rather than as a one-size-fits-all plan.\n\nFive themes structure the lessons from these partnerships: clear educational goals, educator preparation, local partnerships, critical AI literacy, and credible evidence. The report pinpoints three early patterns that other school systems can adopt: strong public leadership to set direction, investment in teachers' skills and confidence, and practical support shaped to local curricula and classroom needs. Although implementation will differ, these principles give governments a starting point for integrating AI responsibly and broadly.\n\nInitial benefits for teachers are called encouraging, with adoption and reported time savings highlighted as positive signs. But the report warns that knowing where AI boosts knowledge, independent thinking, and retention demands long-term evaluation. OpenAI is learning to assess progress through surveys, programme monitoring, and consultation, which help record participants' experiences and the obstacles they face. This evidence-based method sits at the heart of the partnerships' design, seeking to move past anecdotes to measurable results.\n\nThe report offers no single model for education systems to copy. Instead, it presents practical lessons that education leaders can weigh in their own settings. OpenAI also points to its Learning Lab initiative, which gathers education researchers to explore when and how AI can aid education systems. The authors say they have a duty to add to the evidence base and learn openly from findings, even when those findings challenge their assumptions, showing a commitment to transparency in a fast-changing field.\n\nFor educators, this report could inform local policy discussions about acceptable AI use in schools. A secondary school student council might use the reported guidance gap as a starting point for a noticeboard activity where students anonymously post their AI-use questions. Teachers could then sort these into categories such as citation, privacy, or subject-specific help, and draft a classroom agreement based on the themes of clear goals and critical AI literacy. Such activities would need to be piloted and evaluated, as the report itself notes that evidence on learning outcomes remains uncertain.\n\nThe report's emphasis on local partnerships suggests that school leaders might seek out regional collaborations with universities or technology providers to co-design AI literacy sessions. A history teacher, for example, could work with a local archive to create a task where students use AI to summarise primary sources, then compare the summaries against the originals to identify omissions or biases. This approach aligns with the report's call for critical AI literacy and credible evidence, offering a concrete way to move from guidance gap to guided practice.",
+    "keyTakeaways": [
+      "The survey records what respondents said about using AI and receiving guidance.",
+      "OpenAI's EMEA partnerships emphasize teacher preparation, local partnerships, and credible evidence over a single model.",
+      "The report offers five themes including clear goals and critical AI literacy for education leaders to consider."
+    ],
+    "whyItMatters": "Teachers can use the gap to ask whether students know what help is acceptable on a particular assignment and where to ask for clarification.",
+    "sourceUrl": "https://openai.com/index/closing-ai-guidance-gap-education/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 10 November 2026",
+        "url": "https://openai.com/index/closing-ai-guidance-gap-education/"
+      }
+    ],
+    "image": "/images/research/covers/aied-272-autumn.webp",
+    "imageAlt": "Four students in school uniform read folded question slips and pin them to a cork board beside a sunny corridor.",
+    "summaryImage": "/images/research/summary/aied-272-autumn-summary.webp",
+    "summaryImageAlt": "Four students in school uniform read folded question slips and pin them to a cork board beside a sunny corridor.",
+    "summaryAudio": "/audio/research/aied-272-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-10"
   }
 ];

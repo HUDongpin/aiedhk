@@ -74,7 +74,7 @@ export const academyAutumn2026: AcademyLesson[] = [
     "sourceUrls": [
       {
         "label": "Palincsar and Brown — Reciprocal Teaching of Comprehension-Monitoring Activities",
-        "url": "https://eric.ed.gov/?id=ED225135"
+        "url": "https://files.eric.ed.gov/fulltext/ED225135.pdf"
       },
       {
         "label": "What Works Clearinghouse — Reciprocal Teaching intervention report",
@@ -410,5 +410,497 @@ export const academyAutumn2026: AcademyLesson[] = [
       }
     ],
     "createdAt": "2026-11-04T08:00:00.000Z"
+  },
+  {
+    "id": "academy-221",
+    "listingIdentifier": "AI Knowledge 111",
+    "slug": "polynomial-features-and-interactions",
+    "title": "Polynomial Features and Interactions",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "polynomial features",
+      "interaction terms",
+      "linear models"
+    ],
+    "image": "/images/academy/covers/academy-221-polynomial-features-and-interactions.png",
+    "imageAlt": "A student aligns two rulers along adjacent sides of a rust-coloured fabric rectangle while an instructor holds it steady on a cutting table.",
+    "summaryAudio": "/audio/academy/academy-221-polynomial-features-and-interactions-summary.m4a",
+    "summaryAudioTitle": "Listen to Polynomial Features and Interactions",
+    "shortSummary": "Polynomial features let a linear estimator model curves and products of inputs. A worked rectangle example shows how an interaction term captures area, while squared terms capture curvature, with cautions about complexity and extrapolation.",
+    "fullSummary": "A linear estimator adds up weighted inputs. That sounds too rigid to describe a rectangle, whose area is length times width. Suppose a class measures rectangles and records length L and width W in metres. Area is A = L × W square metres. Hand the estimator the inputs L, W and a new column L·W, and it can write A = 0·L + 0·W + 1·(L·W). The weights on length and width are zero and the weight on the product is one. The model stays linear in its weights, but the transformed input carries the multiplication. That new column is an interaction term, and it says the effect of length on area depends on width.\n\nA squared term is different. Give the estimator L and L² and it can fit a curve such as area against the side of a square, A = L². Here one input meets itself. There is no second variable, so the term describes curvature, not a partnership between two measurements. In a model with L and W, the columns L², L·W and W² answer three separate questions. Does area bend as length grows at fixed width? Does the pair matter jointly? Does area bend as width grows at fixed length? Mixing them up produces confident but wrong stories about which measurement drives the outcome.\n\nComplexity grows quickly. With two inputs at degree two, the transformed set is 1, L, W, L², L·W and W², six columns including the constant. Three inputs give ten columns. Ten inputs give sixty-six. Each added column is another weight to estimate, so small datasets support only modest expansions. A useful check is to count rows against columns before fitting. If a class has twenty rectangles and sixty-six columns, the fit has more freedom than evidence, and agreement with the training table tells you little about new rectangles.\n\nExtrapolation deserves equal care. A fitted curve can pass neatly through the observed lengths and widths, then swing wildly outside their range. Area remains L × W everywhere, but a flexible model has no reason to stay sensible beyond the data it saw. Ask what the model predicts for a rectangle 20 m long when the widest observed length is 8 m. A strange answer is a warning about the model, not a discovery about rectangles.\n\nIncluding a feature does not force its coefficient to help. If L·W adds nothing beyond L and W in a particular dataset, a fitted weight near zero is a reasonable outcome. A large weight is not a promise of better predictions. Regularisation can shrink weights, and correlated columns can split credit unpredictably. The honest question is whether the extra column improves performance on data the model has not seen.\n\nTry this activity. Give pairs a table of hypothetical rectangles with lengths from 2 m to 8 m and widths from 1 m to 5 m, plus computed areas. Ask them to predict area for an unseen rectangle using only L and W, then with L·W added. Students write their reasoning on a shared sheet and compare coefficients. Ask one pair to explain why the product column earned most of the weight. The written explanations make their thinking visible, and the comparison shows how a transformed input can carry a relationship that plain addition cannot.",
+    "coreIdeas": [
+      "An interaction term such as L·W lets a linear estimator represent a product, because the multiplication happens in the input transformation rather than in the weights.",
+      "A squared term such as L² captures curvature from one variable, while an interaction captures joint dependence between two variables, and the two answer different questions.",
+      "Adding polynomial or interaction columns raises model complexity and can harm extrapolation, so usefulness must be judged on unseen data rather than on the presence of a feature."
+    ],
+    "educationConnection": "In a maths or data lesson, students tabulate hypothetical rectangle lengths, widths and areas, fit simple rules with and without an L·W column, then write short explanations of the coefficients and test predictions on held-out rectangles.",
+    "relatedConcepts": [
+      "Interaction term",
+      "Polynomial regression",
+      "Overfitting and extrapolation"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Generating polynomial features",
+        "url": "https://scikit-learn.org/stable/modules/preprocessing.html#generating-polynomial-features"
+      },
+      {
+        "label": "scikit-learn — PolynomialFeatures",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html"
+      }
+    ],
+    "createdAt": "2026-11-05T08:00:00.000Z"
+  },
+  {
+    "id": "academy-222",
+    "listingIdentifier": "Educational Theory 111",
+    "slug": "recognizing-informational-text-structures",
+    "title": "Recognizing Informational Text Structures",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "text structure",
+      "reading comprehension",
+      "evidence"
+    ],
+    "image": "/images/academy/covers/academy-222-recognizing-informational-text-structures.png",
+    "imageAlt": "A teacher and pupil arrange three drawings of a river, a current and a sandbar on a sloped board beside a library window.",
+    "summaryAudio": "/audio/academy/academy-222-recognizing-informational-text-structures-summary.m4a",
+    "summaryAudioTitle": "Listen to Recognizing Informational Text Structures",
+    "shortSummary": "Use one river stretch to teach chronological sequence versus cause and effect, showing that causal claims need evidence beyond signal words.",
+    "fullSummary": "A single stretch of river can teach the difference between two informational text structures. Picture the fictional Larkspur, a modest waterway with a weir, a gravel bar and a bend where sand collects. A pupil reads a short passage about changes along this stretch. In March, engineers lowered the weir. In April, the gravel bar downstream grew by roughly two metres. In May, the water cleared. This is chronological sequence. The writer orders events in time and answers the question, what happened next? The months mark the order, but the passage does not claim that one event produced another.\n\nNow the same stretch appears in a second passage. A writer offers an explanation for the deposit. Where the water moved more slowly near the inside bend, more sand settled out. The gravel bar downstream therefore grew by roughly two metres. The word therefore signals a causal explanation, and the preceding sentence proposes a process that might account for the change. But signal words are only hints. A careful reader asks what evidence connects the slowed current to the growing bar. A causal claim needs support such as measurements taken before and after the weir change, or observations at a second bend where the weir did not change. Without that support, the writer has offered a sequence dressed as an explanation. Order in time does not prove that one event caused another, even when the two sit side by side.\n\nOne passage can hold both structures. In March, engineers lowered the weir. Sand settled along the inside bend. In April, the gravel bar grew by roughly two metres. Because the bar narrowed the channel, boats began to scrape the shallows in May. The first sentences sequence events. The final sentence makes a causal claim, and a reader should ask what evidence links the narrower channel to the scraping boats. Pupils can reconstruct structure from clues beyond signal words. They can look at verb tense, repeated nouns, the order of events, and whether the passage answers what happened next or what happened as a result. A passage that lists steps in a process but also offers a reason for one step has a mixed structure. Naming both parts is more accurate than forcing one label.\n\nIn class, give pairs a short river passage and two coloured sticky notes, one for sequence and one for cause. Pupils underline every sentence they think is causal, then write the evidence they would need to believe it. Post the notes on a board under two columns, what happened and why we think so. The visible gap between the columns shows pupils where a writer has asserted a link without showing evidence. Discuss one example aloud and let pupils revise their notes. The board becomes a record of their reasoning, and the reasoning, not the label, is the lesson. A pupil might notice that the word because appears in a sentence but the evidence is still missing. Another might ask whether the gravel bar could have grown from a spring flood rather than the weir change. These questions are the point. The river stretch stays the same, but the reader's job changes with the structure.",
+    "coreIdeas": [
+      "Pupils distinguish time order from causal explanation by asking whether a passage answers what happened next or what happened as a result.",
+      "A causal claim requires evidence such as before and after measurements or a comparison site, since signal words alone do not establish causation.",
+      "Mixed passages allow pupils to name two structures in one text rather than forcing a single label."
+    ],
+    "educationConnection": "Pairs read a short river passage, mark causal sentences with sticky notes, and post them in two board columns, what happened and why we think so, so the class can see where evidence is missing.",
+    "relatedConcepts": [
+      "Chronological sequence",
+      "Causal evidence",
+      "Signal words"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Improving Reading Comprehension in Kindergarten Through 3rd Grade",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/14"
+      },
+      {
+        "label": "Institute of Education Sciences — Providing Reading Interventions for Students in Grades 4–9",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf"
+      }
+    ],
+    "createdAt": "2026-11-05T08:00:00.000Z"
+  },
+  {
+    "id": "academy-223",
+    "listingIdentifier": "AI Knowledge 112",
+    "slug": "logistic-regression-for-binary-outcomes",
+    "title": "Logistic Regression for Binary Outcomes",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "logistic regression",
+      "probability and odds",
+      "binary classification"
+    ],
+    "image": "/images/academy/covers/academy-223-logistic-regression-for-binary-outcomes.png",
+    "imageAlt": "In a greenhouse, a learner points to an S-shaped curve and a sketch of a sprouting seed while an instructor listens beside two seed trays.",
+    "summaryAudio": "/audio/academy/academy-223-logistic-regression-for-binary-outcomes-summary.m4a",
+    "summaryAudioTitle": "Listen to Logistic Regression for Binary Outcomes",
+    "shortSummary": "Logistic regression models the probability of a yes-or-no outcome by keeping predictions between 0 and 1, and reads each coefficient as a change in log odds when other predictors are held fixed.",
+    "fullSummary": "A seed either germinates or it does not, and logistic regression is built for exactly this kind of binary outcome. Instead of predicting a label directly, it predicts a probability between 0 and 1. A linear combination of predictors can take any value from very negative to very positive, so it cannot serve as a probability. The logistic function, also called the inverse logit link, squashes that unbounded score into the 0-to-1 range. A score of 0 maps to probability 0.5, large positive scores approach 1, and large negative scores approach 0 without ever crossing either boundary.\n\nSuppose we record, for a hypothetical set of 200 seeds, whether each germinated (1) or not (0), along with a soil moisture reading in consistent units. A fitted model might report an intercept of -1.2 and a moisture coefficient of 0.8 per unit. The intercept is the log odds of germination when moisture is zero, and the coefficient means that each additional unit of moisture raises the log odds by 0.8, holding other included predictors fixed. A positive coefficient therefore points toward higher probability, though the size of that push depends on where on the curve you sit.\n\nBecause log odds are hard to read, convert to probabilities. At moisture 2, the linear score is -1.2 + 0.8 times 2 = 0.4, giving odds of about 1.49 and a predicted probability near 0.60. At moisture 3, the score is 1.2, odds about 3.32, and probability near 0.77. At moisture 0, the score is -1.2, odds about 0.30, and probability near 0.23. Students can check each conversion with the formula probability equals odds divided by one plus odds.\n\nThe coefficient describes an association within the fitted model, not a causal effect of watering. Change the set of included predictors and the coefficient can shift. A constant change in log odds is also not a constant change in probability. The same 0.8 step moves probability a lot near the middle and very little near the extremes, because the logistic curve flattens at its ends.\n\nTurning a probability into a yes-or-no decision needs a threshold. A common default is 0.5, but that is a choice, not a law. If failing to germinate is costly, a lower threshold may be sensible. The threshold should follow the purpose of the decision, and it should be reported alongside the model so readers know how labels were produced.\n\nIn class, give pairs a small table of hypothetical seeds with moisture values and labels. Ask them to compute predicted probabilities, mark them on a number line from 0 to 1, then draw a threshold and sort seeds into predicted germinators and non-germinators. Have each pair tape its number line to the wall and explain one misclassified seed. The visible lines and spoken reasoning show whether students grasp that the model outputs probability and that the cutoff is their own decision.",
+    "coreIdeas": [
+      "Explain that logistic regression predicts a probability between 0 and 1 by applying the logistic function to a linear score, so predictions never leave the valid range.",
+      "Interpret each coefficient as the change in log odds for a one-unit increase in that predictor while other included predictors stay fixed, and convert examples to probabilities for clarity.",
+      "Treat the classification threshold as a deliberate choice tied to consequences, and state clearly that coefficients describe association within the model rather than proven causes."
+    ],
+    "educationConnection": "Students compute hypothetical seed-germination probabilities, plot them on a 0-to-1 number line, choose a threshold, classify each seed, and justify one misclassification to the class.",
+    "relatedConcepts": [
+      "odds and log odds",
+      "logistic (sigmoid) function",
+      "classification threshold"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Logistic regression",
+        "url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+      },
+      {
+        "label": "scikit-learn — LogisticRegression",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html"
+      }
+    ],
+    "createdAt": "2026-11-06T08:00:00.000Z"
+  },
+  {
+    "id": "academy-224",
+    "listingIdentifier": "Educational Theory 112",
+    "slug": "monitoring-comprehension-while-reading",
+    "title": "Monitoring Comprehension While Reading",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "reading comprehension",
+      "metacognition",
+      "classroom assessment"
+    ],
+    "image": "/images/academy/covers/academy-224-monitoring-comprehension-while-reading.png",
+    "imageAlt": "In a woodland cabin, a student points between a trail map and a bird illustration on facing pages as a teacher follows his explanation.",
+    "summaryAudio": "/audio/academy/academy-224-monitoring-comprehension-while-reading-summary.m4a",
+    "summaryAudioTitle": "Listen to Monitoring Comprehension While Reading",
+    "shortSummary": "Students learn to pinpoint exactly where reading comprehension breaks down, diagnose whether the trouble is an unclear reference or an unfamiliar term, then choose and test a repair. A worked passage and teacher exercise build this skill.",
+    "fullSummary": "Comprehension monitoring is the act of noticing, moment by moment, whether what you are reading still makes sense. It is not the same as finishing a page. A reader can pronounce every word and still lose the thread. The useful skill is to catch the exact point where meaning breaks, name what went wrong, choose a repair, and check whether the repair worked. This is a teachable routine, and it can be practiced with short texts and honest confusion.\n\nConsider a short passage. “Maya packed a map and a stove. Her brother refilled the stove and put it in a side pocket. At the trailhead, Maya unfolded the other item and traced a longer route across it.” A student may know every word but hesitate over “the other item.” The reader can work backwards. The brother filled the stove. Which object in the first sentence is left, and which one can be unfolded to trace a route? Substituting “the map” into the last sentence fits both clues. The reader now has a reason for the interpretation and a quick way to test it.\n\nA different failure looks similar but needs a different repair. Suppose the text says, \"The hikers used a cairn to mark the junction.\" A student stops at \"cairn.\" Here the problem is an unfamiliar term, not a broken reference. The repair is to use context (a marker at a junction on a trail) and then check a field guide to discover that a cairn is a pile of stones. Rereading the sentence tests whether that more precise meaning fits. If the student instead rereads the previous paragraph looking for a person or object called a cairn, the repair will fail, and the confusion will persist. Matching the diagnosis to the repair is the heart of the skill.\n\nNot every pause signals a comprehension failure. A reader may slow down because a sentence is dense or because a character's motive is deliberately withheld. The test is whether the surrounding text supplies enough to resolve the question. If it does, the reader should keep going. If it does not, the reader should mark the spot and return. Monitoring is not constant doubt. It is targeted checking.\n\nTeachers can turn this into a short exercise. Give pairs a passage with one planted problem, either a vague pronoun or an unfamiliar word. Ask each pair to underline the exact sentence where meaning broke, write one of two labels (reference or vocabulary), write the repair they chose, and then write one sentence showing the result after rereading. Collect the sheets and read several aloud. The labels and repair notes show how students diagnosed the problem, not just whether they reached an answer.\n\nOver time, this routine gives readers a small set of moves they can use alone. They learn to stop at the snag, name it, fix it, and confirm the fix.",
+    "coreIdeas": [
+      "Readers should locate the precise sentence where meaning breaks rather than treating confusion as a vague, whole-page problem.",
+      "Diagnosing whether the trouble is an unclear reference or an unfamiliar term determines which repair strategy will actually work.",
+      "After applying a repair, readers should reread the surrounding text to confirm that the confusion has resolved."
+    ],
+    "educationConnection": "In a paired reading exercise, students underline the exact sentence where comprehension broke, label the problem as reference or vocabulary, record the repair they chose, and write one sentence showing the result after rereading so the teacher can see their diagnostic reasoning.",
+    "relatedConcepts": [
+      "metacognition",
+      "reading comprehension strategies",
+      "self-monitoring"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Improving Reading Comprehension in Kindergarten Through 3rd Grade",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/14"
+      },
+      {
+        "label": "Institute of Education Sciences — Improving Adolescent Literacy",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"
+      }
+    ],
+    "createdAt": "2026-11-06T08:00:00.000Z"
+  },
+  {
+    "id": "academy-225",
+    "listingIdentifier": "AI Knowledge 113",
+    "slug": "multiclass-and-multilabel-predictions",
+    "title": "Multiclass and Multilabel Predictions",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "multiclass vs multilabel",
+      "exact-match accuracy",
+      "library classification activity"
+    ],
+    "image": "/images/academy/covers/academy-225-multiclass-and-multilabel-predictions.png",
+    "imageAlt": "A librarian holds sailboat and compass subject cards as a student places a blue ocean-themed book in one shelf slot.",
+    "summaryAudio": "/audio/academy/academy-225-multiclass-and-multilabel-predictions-summary.m4a",
+    "summaryAudioTitle": "Listen to Multiclass and Multilabel Predictions",
+    "shortSummary": "Multiclass prediction assigns one label per record while multilabel prediction allows several, and this lesson uses library shelving and subject tags to show why exact-match accuracy can hide partial correctness.",
+    "fullSummary": "A school library stamps one shelf code on the spine of each book, but the same book can carry any number of subject tags. A novel might sit at J-FIC while the catalog lists it under adventure, friendship and sailing. The shelf code is a single choice from a fixed list. The tags are a set that can be empty or hold several entries. This small arrangement gives teachers, families and students a concrete way into two prediction tasks that are easy to confuse.\n\nIn multiclass prediction, each record receives exactly one label from a list of three or more. Our book has one shelf location, and the model must choose among, say, J-FIC, J-SCI and J-HIS. In multilabel prediction, each record can receive any number of binary labels at once. The model decides separately for adventure, friendship and sailing, so it may say yes to two and no to the third. A practical tool called MultiLabelBinarizer turns a list such as {adventure, sailing} into a row of ones and zeros, one column per subject. The source material describes this as multiple targets with two possible values each, zero or one.\n\nA single record looks different in each setting. In multiclass, a prediction is one shelf, such as J-SCI. In multilabel, a prediction is a set of tags, such as {adventure, sailing}. An error differs too. A wrong shelf is a single mistake, but a tag set can be partly right. Suppose the true tags are {adventure, friendship, sailing} and the model returns {adventure, sailing}. The record is not fully correct, yet two of three tags match. Missing labels are allowed, and an empty tag set is a legitimate answer for a book with no listed subjects.\n\nExact-match accuracy can mislead when it scores a tag set as correct only if it matches the true set perfectly. The book above counts as wrong. A model that predicts {adventure, sailing} for many books may look weak on exact match even though it captures useful subjects. Partial measures such as how many predicted tags are correct, or how many true tags were found, tell a fuller story. Neither measure is inherently better. Each answers a different question about the same predictions.\n\nA book could carry exactly one subject tag, making the task look like multiclass. It is still multilabel, because the format permits several tags and permits none. Treating it as multiclass would force a choice the data does not require. An unannotated tag is not the same as a confirmed negative. If the catalog simply omits a subject, we cannot assume the book is not about that subject.\n\nFor a classroom task, give pairs a set of eight invented book cards with shelf codes and subject tags. Ask each pair to write predictions for four cards, then swap with another pair. The receiving pair marks every tag as found, missed or extra, and writes one sentence explaining whether exact match is a fair score here. Post the sentences on a board so the reasoning behind each judgment is visible. A short dialogue helps. \"You called it wrong.\" \"It missed friendship but found adventure and sailing. Let us show both scores and decide which one matters for our shelf.\"",
+    "coreIdeas": [
+      "Distinguish one-label multiclass prediction from multilabel prediction, where each record can carry several binary tags or none.",
+      "Score multilabel predictions with both exact-match accuracy and partial measures so that partly correct tag sets are visible.",
+      "Convert intuitive lists of tags into binary indicator rows so students can inspect each label decision separately."
+    ],
+    "educationConnection": "Pairs of students predict shelf codes and subject tags for eight invented book cards, then swap and mark each tag as found, missed or extra before writing a sentence on whether exact match is a fair score.",
+    "relatedConcepts": [
+      "Binary relevance",
+      "Classifier chains",
+      "Precision and recall"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Multiclass and multioutput algorithms",
+        "url": "https://scikit-learn.org/stable/modules/multiclass.html"
+      },
+      {
+        "label": "scikit-learn — MultiLabelBinarizer",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html"
+      }
+    ],
+    "createdAt": "2026-11-07T08:00:00.000Z"
+  },
+  {
+    "id": "academy-226",
+    "listingIdentifier": "Educational Theory 113",
+    "slug": "building-word-knowledge-through-repeated-encounters",
+    "title": "Building Word Knowledge Through Repeated Encounters",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "vocabulary depth",
+      "repeated encounters",
+      "classroom talk"
+    ],
+    "image": "/images/academy/covers/academy-226-building-word-knowledge-through-repeated-encounters.png",
+    "imageAlt": "A pupil points to arrows in a river drawing and in a lightbulb circuit diagram on facing pages while a teacher looks on.",
+    "summaryAudio": "/audio/academy/academy-226-building-word-knowledge-through-repeated-encounters-summary.m4a",
+    "summaryAudioTitle": "Listen to Building Word Knowledge Through Repeated Encounters",
+    "shortSummary": "This lesson explains how repeated encounters across varied contexts build word knowledge, distinguishing recognition from interpretation and active use, and offers a classroom routine that surfaces students' reasoning about words.",
+    "fullSummary": "The sentence on the classroom noticeboard reads, “Our current timetable ends on Friday.” A reader knows the word current from a story about a swimmer swept downstream. That knowledge offers a starting point, but water makes little sense in a notice about school buses. How can a teacher help the reader discover another meaning and keep both available for the next encounter?\n\nConsider a hypothetical student, Maya, who reads the word current in a science passage about electricity. She recognizes the letters and says it means something like water moving. That is recognition, a first foothold. In a later history paragraph about currents of trade, she pauses. Now she must interpret, weighing the sentence to decide whether the word means flow, a trend, or electricity. Interpretation asks her to fit the word to context. Active use comes later, when she writes, the current of opinion shifted after the vote, and can explain why flow fits here.\n\nOn the timetable, a pupil suggests substituting the words “in effect now.” The notice still makes sense, and its reference to Friday explains why the date matters. A classmate suggests “a flow of water.” The resulting phrase is awkward, and nothing on the notice gives a river a role. That substitution test reveals more than reciting two definitions, because the pupil must say which details allow a particular sense and which details rule another one out.\n\nGive each pair a short paragraph and ask them to complete a sentence about it. The word current here means blank because the sentence says blank. In one classroom, a student might say, it means flow because the paragraph describes water moving through a channel. A partner might reply, in the next sentence it means a trend because people are changing their minds. The teacher listens for evidence and notes which senses students connect. The frame is short, but it reveals whether a student is guessing or checking the sentence.\n\nReturn to the word several days later. One pupil receives a map with an arrow showing the direction of a coastal current. Another receives a diagram of a circuit and a sentence describing electric current. A third receives a notice about the current train schedule. Have the three pupils exchange cards. Each explains which part of the previous pupil’s description can be carried over and which part needs a different explanation.\n\nAsk a pupil to write two sentences that use different senses of the word while referring to the same river. “The current moved the branch downstream” and “The current map shows a new crossing” both work. If a classmate can identify each sense from the sentences alone, the author has supplied enough context for someone else to use the word with confidence.",
+    "coreIdeas": [
+      "Plan several spaced encounters with a target word across reading, discussion and writing rather than a single definition lesson.",
+      "Ask students to state which sense of a word fits a sentence and cite the words that support their choice.",
+      "Treat a familiar word used in an unfamiliar sense as a teaching opportunity rather than a student error."
+    ],
+    "educationConnection": "During a unit on water systems, students meet the word current in a science article, then in a news headline about public opinion, and finally write one sentence using each sense with a partner who checks the evidence.",
+    "relatedConcepts": [
+      "Polysemy",
+      "Spaced retrieval practice",
+      "Academic vocabulary"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Improving Adolescent Literacy",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"
+      },
+      {
+        "label": "Institute of Education Sciences — Providing Reading Interventions for Students in Grades 4–9",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf"
+      }
+    ],
+    "createdAt": "2026-11-07T08:00:00.000Z"
+  },
+  {
+    "id": "academy-227",
+    "listingIdentifier": "AI Knowledge 114",
+    "slug": "support-vector-machines-and-margins",
+    "title": "Support Vector Machines and Margins",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "support-vector-machines",
+      "margin-and-regularization",
+      "classroom-reasoning"
+    ],
+    "image": "/images/academy/covers/academy-227-support-vector-machines-and-margins.png",
+    "imageAlt": "A learner shifts a cord between red and blue floor cards while an instructor gestures toward a matching diagram of a separating line and margins.",
+    "summaryAudio": "/audio/academy/academy-227-support-vector-machines-and-margins-summary.m4a",
+    "summaryAudioTitle": "Listen to Support Vector Machines and Margins",
+    "shortSummary": "A gentle tour of margins, support vectors and the soft-margin cost C in a two-feature SVM, with a worked example, a counterexample about outliers and scaling, and a classroom activity that makes student reasoning visible.",
+    "fullSummary": "Two sets of coloured points lie on opposite sides of a ruler. Slide the ruler slightly and the colours may still remain separate. To choose a line when several would classify the training points correctly, a hard-margin linear support vector machine looks for the widest clear strip between the two classes. The decision line runs along the middle of the strip. Points touching its edges constrain where it can sit. They are support vectors. A distant point can move a little without affecting the fitted line. Moving one of the constraining points can change the solution, though the effect depends on which other points still constrain it.\n\nReal data rarely separates cleanly. The soft-margin version allows some points to sit inside the margin or on the wrong side, paying a penalty. The parameter C sets the price. A large C makes the model work hard to classify every training point correctly, so it may accept a narrower margin or tilt the boundary toward an odd observation. A small C tolerates more violations and puts more emphasis on a wide margin. Neither setting is correct in general. C is a tuning choice, examined with held-out data.\n\nOutlying observations deserve attention. One mislabelled point far across the boundary can pull a high-C line toward it, and the classifier may then misplace ordinary new points. Scaling matters too. If study minutes run to 300 and practice score to 10, the distance calculation is dominated by the larger feature. Using scales fitted to the training data can reduce the influence of arbitrary units. The choice still needs a reason connected to what each measurement means.\n\nNow consider a new point close to the decision boundary. Its predicted label is decided by a small distance, so a modest measurement error or a slightly different fitted line could flip the answer. Inspecting such points, perhaps by checking the raw data or collecting a second measurement, is sensible. The distance to the boundary is a useful signal of uncertainty, though it is not a probability.\n\nTry drawing a line through a second diagram. If the two groups form concentric rings, no straight line separates them, and a linear SVM will fail. Support vector machines are not all linear. Kernel functions let the method learn curved boundaries, so the margin picture above describes the linear case only.\n\nGive pairs a printed grid with about twelve labelled points and a ruler. Ask them to draw the separating line they believe leaves the widest equal gap, then mark which points touch the gap edges. Pairs swap sheets and challenge each other. One partner notes, \"we moved the line up because this point was closer.\" The teacher then adds one far outlier and asks pairs to redraw. Comparing sheets makes the effect of margin and outliers visible.",
+    "coreIdeas": [
+      "For linearly separable data, the hard-margin solution maximizes the gap to the closest training observations.",
+      "In a soft-margin model, increasing C gives violations a greater cost relative to the width of the margin.",
+      "The units of the input features affect the distances used to determine the separating line."
+    ],
+    "educationConnection": "Pairs draw a maximum-margin line on a printed labelled grid with a ruler, mark the support vectors, then redraw after the teacher adds one far outlier and compare sheets to discuss how C and outliers shift the boundary.",
+    "relatedConcepts": [
+      "decision boundary",
+      "regularization parameter C",
+      "feature scaling"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Support vector classification",
+        "url": "https://scikit-learn.org/stable/modules/svm.html#classification"
+      },
+      {
+        "label": "scikit-learn — SVM: Maximum margin separating hyperplane",
+        "url": "https://scikit-learn.org/stable/auto_examples/svm/plot_separating_hyperplane.html"
+      }
+    ],
+    "createdAt": "2026-11-08T08:00:00.000Z"
+  },
+  {
+    "id": "academy-228",
+    "listingIdentifier": "Educational Theory 114",
+    "slug": "sentence-combining-for-young-writers",
+    "title": "Sentence Combining for Young Writers",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "sentence-combining",
+      "writing-instruction",
+      "grammar-meaning"
+    ],
+    "image": "/images/academy/covers/academy-228-sentence-combining-for-young-writers.png",
+    "imageAlt": "A writer slides two handwritten strips together beneath a drawing of a desk lamp while her instructor points a pencil at their join.",
+    "summaryAudio": "/audio/academy/academy-228-sentence-combining-for-young-writers-summary.m4a",
+    "summaryAudioTitle": "Listen to Sentence Combining for Young Writers",
+    "shortSummary": "Sentence combining asks young writers to join short statements and then check whether the new sentence keeps every intended relationship, since longer is not automatically better.",
+    "fullSummary": "The lamp buzzed. The lamp sat on the desk. A young writer can join these two statements in more than one way, and each version says something slightly different. The exercise is not about making sentences longer. It is about deciding which detail deserves the reader's attention and then checking that the choice survived the join.\n\nOne version is \"The lamp that sat on the desk buzzed.\" Here the desk detail becomes a relative clause, a describing phrase attached to the noun. The buzz is the main event, and the desk is background. Another version is \"The lamp sat on the desk and buzzed.\" Both actions carry equal weight, as if the lamp did two things in sequence. Neither is wrong. The first foregrounds the noise. The second foregrounds a small scene with two events. The writer chooses based on what the reader most needs to notice first.\n\nPunctuation and referents matter too. A pronoun such as \"it\" must point clearly to one noun. In \"The lamp sat on the desk, and it buzzed,\" the \"it\" could, in principle, refer to the desk. Readers usually resolve this from context, but the writer should not rely on luck. Swapping \"it\" for \"the lamp\" removes the ambiguity at the cost of repetition. That is a real trade-off, not a failure, and naming it helps students see why revision takes more than one pass.\n\nA sentence can grow without gaining meaning. \"The lamp, which was on the desk, which was near the window, which faced the street, buzzed\" is grammatical but exhausting. Each added clause pushes the buzz further from the reader. Combining is a tool for showing relationships, not for reducing sentence count. Two clear sentences can beat one tangled one, and students should hear that stated plainly.\n\nGive pairs three short statements about one object, such as a kettle that whistled, stood on a stove, and belonged to a neighbor. Ask each pair to write two combined versions and label what each emphasizes. Pairs then swap with another pair, who answer three questions. Does the new sentence keep every fact? Does any pronoun have more than one possible referent? Which detail feels most important, and does that match the writer's label? Disagreement is the point, because it shows that combining involves choices a reader can inspect.\n\nTeachers can model the reflection step aloud, thinking through a join and then revising it after noticing a fuzzy referent. Families can play the same game at dinner with three facts about the day. The habit to build is simple. Combine, then reread as a stranger would. Ask whether every intended relationship survived and whether the emphasis landed where you meant it. Short statements are the raw material. Clear relationships are the goal.",
+    "coreIdeas": [
+      "Ask students to combine the same short statements two ways and state what each version emphasizes.",
+      "Have readers check every combined sentence for lost facts and ambiguous pronouns before praising its length.",
+      "Model aloud how you revise a join after noticing that a detail has become unclear."
+    ],
+    "educationConnection": "Pairs write two combined versions of three short statements, label the emphasis in each, then exchange papers so another pair checks for preserved facts and clear referents.",
+    "relatedConcepts": [
+      "Relative clauses",
+      "Pronoun reference",
+      "Sentence fluency"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Teaching Elementary School Students to Be Effective Writers",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17"
+      },
+      {
+        "label": "Institute of Education Sciences — Teaching Secondary Students to Write Effectively",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+      }
+    ],
+    "createdAt": "2026-11-08T08:00:00.000Z"
+  },
+  {
+    "id": "academy-229",
+    "listingIdentifier": "AI Knowledge 115",
+    "slug": "kernel-methods-and-nonlinear-boundaries",
+    "title": "Kernel Methods and Nonlinear Boundaries",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "kernel methods",
+      "RBF gamma",
+      "SVM C parameter"
+    ],
+    "image": "/images/academy/covers/academy-229-kernel-methods-and-nonlinear-boundaries.png",
+    "imageAlt": "At a glass board, a student draws a circle around a triangle while an instructor gestures toward a second diagram with a straight boundary.",
+    "summaryAudio": "/audio/academy/academy-229-kernel-methods-and-nonlinear-boundaries-summary.m4a",
+    "summaryAudioTitle": "Listen to Kernel Methods and Nonlinear Boundaries",
+    "shortSummary": "A ring of points surrounds a cluster, and no straight line separates them. Kernel methods measure similarity instead of plotting giant coordinates, while gamma and C set the reach of each example and the tolerance for mistakes.",
+    "fullSummary": "Place a small cluster of points at the center of a blank pair of axes. Around that cluster, arrange another set of points in a ring, the way a bracelet might lie around a coin. No straight line drawn on those original axes can separate the two groups. A line that keeps the center cluster on one side will slice through the ring, leaving some ring points stranded with the center. Tilting the ruler does not help. The two sets are not linearly separable.\n\nKernel methods change the question. Instead of asking where to draw a line, they ask how similar each point is to every other point. The radial basis function kernel takes two points and returns a number between zero and one that measures their closeness. It uses the formula exp(-gamma times the squared distance between the points). With gamma set to 0.5, two points one unit apart have a similarity of exp(-0.5), roughly 0.61. Two points two units apart have a similarity of exp(-2), roughly 0.14. Similarity fades smoothly as distance grows, but it never reaches zero. The classifier builds a score from these similarity values, weighted by the training examples, and compares that score with a threshold.\n\nGamma controls how far one example's influence reaches. A small gamma makes similarity fade slowly, so each point's influence stretches far and the boundary stays smooth. A large gamma makes similarity drop sharply, so each point matters mainly to its close neighbors and the boundary can bend tightly around local clusters. In the center-and-ring example, a moderate gamma lets the ring's examples collectively outvote the center's examples at outer locations, while the center cluster wins near the middle.\n\nC is a separate dial. It trades tolerance for training mistakes against simplicity of the boundary. A low C accepts some misclassified training points in exchange for a smoother, more regular surface. A high C pushes toward classifying every training point correctly, which can produce a wiggly boundary that follows individual points. Gamma and C interact, so tuning one while ignoring the other gives a misleading picture. A smooth setting can be made more complex by raising C, and a very large C may stop changing the solution once the influential examples, called support vectors, settle.\n\nSuppose one stray center point sits just inside the ring's band. A high C may bend the boundary to capture that point, while a low C may leave it misclassified. Neither choice is automatically right. The decision depends on whether the stray point reflects the pattern or is noise.\n\nIn class, give pairs a printed grid with a center cluster and a ring, plus two colored pencils labeled small gamma and large gamma. Ask them to sketch where each setting would place the boundary and to write one sentence explaining the difference. Collect the sketches and read several aloud. The visible reasoning shows whether students connect gamma to reach and C to tolerance, and where their intuitions need another example.",
+    "coreIdeas": [
+      "A center cluster surrounded by a ring cannot be separated by any straight line on the original axes, which motivates similarity-based methods.",
+      "The RBF kernel computes exp(-gamma times squared distance), so gamma sets how quickly one example's similarity influence fades with distance.",
+      "C trades tolerance for training mistakes against boundary simplicity, and it must be reasoned about alongside gamma rather than in isolation."
+    ],
+    "educationConnection": "Students sketch boundaries for small and large gamma on a printed center-and-ring grid, then write one sentence per sketch explaining the reach of influence, making their reasoning visible for discussion.",
+    "relatedConcepts": [
+      "support vector machine",
+      "radial basis function kernel",
+      "decision boundary"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Kernel functions",
+        "url": "https://scikit-learn.org/stable/modules/svm.html#kernel-functions"
+      },
+      {
+        "label": "scikit-learn — RBF SVM parameters",
+        "url": "https://scikit-learn.org/stable/auto_examples/svm/plot_rbf_parameters.html"
+      }
+    ],
+    "createdAt": "2026-11-09T08:00:00.000Z"
+  },
+  {
+    "id": "academy-230",
+    "listingIdentifier": "Educational Theory 115",
+    "slug": "planning-and-revising-a-first-draft",
+    "title": "Planning and Revising a First Draft",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "writing process",
+      "revision",
+      "museum labels"
+    ],
+    "image": "/images/academy/covers/academy-230-planning-and-revising-a-first-draft.png",
+    "imageAlt": "A museum educator points to a terracotta oil lamp while a student compares its raised leaf design with two exhibit-label sketches.",
+    "summaryAudio": "/audio/academy/academy-230-planning-and-revising-a-first-draft-summary.m4a",
+    "summaryAudioTitle": "Listen to Planning and Revising a First Draft",
+    "shortSummary": "This lesson shows teachers and families how to plan, draft, and revise a museum label for younger visitors, with a before-and-after example that separates revision of order and explanation from proofreading.",
+    "fullSummary": "A museum label for younger visitors has one purpose. It should help a child notice one specific thing and understand why it matters within seconds of reading. Planning begins with that purpose and an imagined reader. A useful sketch has four moves. Name the object plainly. Point to one detail a child can actually see. Explain that detail in everyday words. Close with a comparison or question that ties the object to something familiar. Only then does drafting start.\n\nImagine a small Roman oil lamp in a case. A figure of a fighter is visible on top, and the curator’s notes describe its date and use. A first draft might read, \"Terracotta oil lamp, 1st century CE. The discus is decorated with a gladiator motif. Fuel was poured through the infundibulum.\" The facts are accurate, yet a young reader meets three unfamiliar terms and finds no reason to care. The order also buries the liveliest idea, that this small bowl of light traveled with people across an empire.\n\nOne pupil tries a different opening. \"This clay lamp burned olive oil. Look for the tiny fighter carved on top. Look at its raised outline. Where does it leave room for the opening for oil? Imagine carrying this lamp into a dark room and lighting it.\" The revision changes order, vocabulary, and explanation. Technical terms give way to descriptions a child can picture, and the closing sentence invites the reader to act out the scene. The dates and units stay accurate.\n\nRevision is not proofreading. Revision asks whether the order of ideas serves the reader and whether each explanation is clear enough. Proofreading fixes surface errors such as spelling, punctuation, and a mistyped date. A label can be perfectly proofread and still fail a child, because the problem sits in structure rather than mechanics. Teach the two as separate passes, with the structural pass first. If a draft already opens with a concrete detail and uses plain words, revision may be small, yet proofreading still protects accuracy.\n\nPairs can make the structural pass concrete by writing one label draft, then reading it aloud to a partner role-playing a seven-year-old. The listener names the sentence they pictured most clearly and the point where they got lost. Writers record those responses in two columns, then rewrite only the order and explanations, leaving spelling for a later pass. Comparing drafts side by side shows students that revision is a decision about readers, not a hunt for mistakes.\n\nFamilies can run the same routine at home with a favorite object and a curious younger sibling. Ask the child to retell the label in their own words, and treat any gap in that retelling as a clue about what to reorder or explain. The goal is a label a child can understand and enjoy, built through planning, drafting, and deliberate revision.",
+    "coreIdeas": [
+      "Plan a label around one visible detail and one plain explanation before drafting any sentences.",
+      "Revise order and explanation first, then proofread spelling, punctuation, and dates as a separate pass.",
+      "Use a younger listener's retelling or confusion as evidence for what to change in the next draft."
+    ],
+    "educationConnection": "Pairs draft a museum label, read it aloud to a partner role-playing a younger visitor, record which sentence was clearest and where confusion began, then rewrite only the order and explanations before a final proofreading pass.",
+    "relatedConcepts": [
+      "audience awareness",
+      "writing process",
+      "explanatory writing"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Teaching Elementary School Students to Be Effective Writers",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17"
+      },
+      {
+        "label": "Institute of Education Sciences — Teaching Secondary Students to Write Effectively",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+      }
+    ],
+    "createdAt": "2026-11-09T08:00:00.000Z"
+  },
+  {
+    "id": "academy-231",
+    "listingIdentifier": "AI Knowledge 116",
+    "slug": "naive-bayes-for-document-classification",
+    "title": "Naive Bayes for Document Classification",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "naive-bayes",
+      "text-classification",
+      "probability-smoothing"
+    ],
+    "image": "/images/academy/covers/academy-231-naive-bayes-for-document-classification.png",
+    "imageAlt": "At a radio desk, two adults consider a photo of a football on a frosty pitch beside trays marked with a ball and a cloud.",
+    "summaryAudio": "/audio/academy/academy-231-naive-bayes-for-document-classification-summary.m4a",
+    "summaryAudioTitle": "Listen to Naive Bayes for Document Classification",
+    "shortSummary": "Naive Bayes classifies short notes by multiplying a topic's prior probability by each word's conditional probability. Smoothing keeps unseen vocabulary words from zeroing the score, while the independence assumption remains a deliberate simplification worth examining.",
+    "fullSummary": "A school noticeboard carries two kinds of short notes. Sports notes say things like \"match moved to field two, bring boots.\" Weather notes say \"frost expected, cover the seedlings.\" A Naive Bayes classifier learns to sort new notes into such categories by counting words. It begins with a prior, the share of training notes in each category. If 60 of 100 notes were sports notes, the prior for sports is 0.6. That prior is then multiplied by conditional word evidence, the probability of each word given the category.\n\nSuppose \"field\" appears 30 times among the 600 total word tokens in sports notes, but only 6 times among the 400 tokens in weather notes. Its conditional probabilities are 30/600 = 0.05 and 6/400 = 0.015. The bag-of-words representation ignores order and grammar, keeping only counts. For a new note, the classifier multiplies the prior by the conditional probability of every word, often using logarithms to avoid tiny numbers. A note reading \"field frost\" scores 0.6 × 0.05 × P(frost | sports) for sports and 0.4 × 0.015 × P(frost | weather) for weather. The higher product wins.\n\nThe interpretation is comparative. The score is not a calibrated certainty but a ranking device built from relative frequencies. The naive part is the conditional independence approximation. The model treats each word as if drawn independently once the category is known. Real notes cluster words, so \"field\" and \"boots\" travel together. Independence is an approximation, not a claim that words are uncorrelated overall. Two words can be strongly associated across the whole corpus and still be treated as separate evidence within each category.\n\nSmoothing handles words absent from a category's training notes. Without it, one unseen vocabulary word gives a conditional probability of zero and erases the whole product. Additive smoothing adds a small count α to every word, then divides by the category's total word count plus α times the vocabulary size. With α = 1, called Laplace smoothing, a word seen zero times in sports notes with 600 total tokens and a 500-word vocabulary gets 1/(600+500) = 1/1100 ≈ 0.00091. Smoothing softens ignorance but does not create knowledge.\n\nA mixed-topic sentence makes the limits visible. \"Frost delayed the match, so bring boots\" contains weather words and sports words. The classifier adds evidence from both and returns whichever category accumulates more. It cannot express \"weather caused a sports cancellation\" because the bag of words discards that structure. Nor can it weigh the word \"delayed\" differently from \"frost.\" Each token contributes its own factor, so a repeated word also counts twice.\n\nIn a language or computing lesson, pairs tally word counts from eight composed sports and weather notes, compute smoothed probabilities with α = 1, and score a mixed note on a poster for class comparison. Have each pair write the multiplication on a poster and mark which word contributed most. Comparing posters lets students see how different smoothing choices or counting errors change the ranking, and disagreement about the mixed note opens a precise discussion of what the independence assumption ignores.",
+    "coreIdeas": [
+      "Teach students to compute a prior from category frequencies and multiply it by smoothed conditional word probabilities to rank categories.",
+      "Use a mixed-topic note to show that bag-of-words scoring adds evidence without representing cause or sentence structure.",
+      "Have students apply Laplace smoothing by hand so they see how an unseen vocabulary word avoids a zero probability."
+    ],
+    "educationConnection": "In a language or computing lesson, pairs tally word counts from eight composed sports and weather notes, compute smoothed probabilities with α = 1, and score a mixed note on a poster for class comparison.",
+    "relatedConcepts": [
+      "Prior and conditional probability",
+      "Bag-of-words representation",
+      "Additive (Laplace) smoothing"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Multinomial Naive Bayes",
+        "url": "https://scikit-learn.org/stable/modules/naive_bayes.html#multinomial-naive-bayes"
+      },
+      {
+        "label": "scikit-learn — MultinomialNB",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html"
+      }
+    ],
+    "createdAt": "2026-11-10T08:00:00.000Z"
+  },
+  {
+    "id": "academy-232",
+    "listingIdentifier": "Educational Theory 116",
+    "slug": "teacher-think-alouds-during-reading",
+    "title": "Teacher Think-Alouds During Reading",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "reading comprehension",
+      "teacher modeling",
+      "metacognition"
+    ],
+    "image": "/images/academy/covers/academy-232-teacher-think-alouds-during-reading.png",
+    "imageAlt": "A teacher points to icicles on a fountain in an open picture book as a child holding the page looks up to respond.",
+    "summaryAudio": "/audio/academy/academy-232-teacher-think-alouds-during-reading-summary.m4a",
+    "summaryAudioTitle": "Listen to Teacher Think-Alouds During Reading",
+    "shortSummary": "A teacher think-aloud narrates one specific reading decision so pupils hear how an inference is made. The lesson shows a worked example, a boundary case, and a gradual handover of one decision to a pupil on fresh text.",
+    "fullSummary": "A teacher think-aloud is a brief pause during reading in which the adult narrates one specific decision about meaning. The reader names the question, weighs the evidence, and states a conclusion. This differs from continuous commentary, which reports every passing thought and can bury the reasoning it hopes to reveal. A think-aloud is selective and tied to a single checkable claim.\n\nThe teacher reads a sentence about a cold afternoon. \"Mira pulled her coat tight and hurried past the fountain, where the water had stopped and the pigeons stood in a huddle.\" She pauses. \"I want to know what season this is. The coat suggests cold. The stopped water and the huddled pigeons also suggest cold. I think it is winter, and the coat is my strongest clue.\" The adult names the question, lists two clues, ranks them, and states a conclusion. That is one decision, not a tour of every image.\n\nImagine a different stream of talk. \"Mira, interesting name, coat, I once lost a coat, fountains are pretty, pigeons are everywhere.\" That is commentary. It models distraction rather than inference. A useful test is whether the narration ends with a checkable claim about the text that another reader could confirm or dispute. If nothing can be checked, the think-aloud has drifted.\n\nNext, hand over one decision. Give pupils a fresh passage and ask them to narrate only the step of linking two sentences. Try this passage. \"The path was muddy. Tomas walked home the long way, along the paved road.\" A pupil explains, \"I asked why he took the long way. The mud explains it, because the paved road avoids the mud.\" The teacher listens, then asks a second pupil to say whether that link holds. The reasoning becomes visible in speech, which lets you notice a wrong turn early.\n\nLet a second pair of pupils listen for the clue that supports the explanation. Read a short text aloud, then write three columns on the board for the question, the clue and the conclusion. Model one filled row from your own reading. Then give pairs a fresh paragraph and one narrow question, such as what a pronoun refers to or why a character acted. Pairs fill one row and read it aloud. Collect two or three rows and discuss which clues were strongest. Keep the question narrow so the row stays honest.\n\nGradual release works best in small steps. Model the decision once, guide a shared attempt, then let pupils attempt it alone on new text. Expect uneven results. Some pupils will narrate confidently but point to weak clues, and that is useful information for the next lesson. The aim is a habit of asking what the words support, not a performance of fluent reading. Over time, pupils can carry the question, the clues and the conclusion silently, and their spoken rows become shorter.",
+    "coreIdeas": [
+      "Model one narrow reading decision at a time, naming the question, the clues and the conclusion so pupils can copy the shape.",
+      "Keep think-alouds selective and checkable, since continuous commentary models distraction rather than inference.",
+      "Hand over a single decision on fresh text, then let pupils narrate their reasoning aloud so you can see where it goes wrong."
+    ],
+    "educationConnection": "In a guided reading group, read a short paragraph aloud, fill one board row labelled question, clue and conclusion, then ask pairs to complete one row for a fresh paragraph and read it aloud for discussion.",
+    "relatedConcepts": [
+      "Metacognition",
+      "Inference",
+      "Gradual release of responsibility"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Improving Reading Comprehension in Kindergarten Through 3rd Grade",
+        "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/14"
+      },
+      {
+        "label": "Institute of Education Sciences — Improving Adolescent Literacy",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/adlit_pg_082608.pdf"
+      }
+    ],
+    "createdAt": "2026-11-10T08:00:00.000Z"
   }
 ];

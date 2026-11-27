@@ -15,8 +15,11 @@ export default function ResearchCard({ paper, locale, dictionary, featured = fal
   const stableNumber = numericId ? String(Number.parseInt(numericId, 10)).padStart(2, "0") : paper.id;
   const listingIdentifier = `${dictionary.paperTypes[paper.type]} ${stableNumber}`;
 
+  const inlineIdentifier = locale === "ar" ? "" : featured
+    ? "lg:static lg:bg-transparent lg:p-0 lg:shadow-none"
+    : "md:static md:bg-transparent md:p-0 md:shadow-none";
   return (
-    <article className="group overflow-hidden rounded-4xl border border-slate-200 bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
+    <article className="group relative overflow-hidden rounded-4xl border border-slate-200 bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
       <Link
         href={`/${locale}/news/${paper.slug}`}
         className={
@@ -42,7 +45,7 @@ export default function ResearchCard({ paper, locale, dictionary, featured = fal
                 {paper.type === "policy-ethics" ? formatDate(paper.createdAt, locale) : paper.year}
               </span>
             </div>
-            <span dir={locale === "ar" ? "rtl" : "ltr"} className="order-first shrink-0 self-end text-right text-[0.68rem] leading-5 text-aied-blue lg:order-none lg:self-start" aria-label={`Article identifier ${listingIdentifier}`}>
+            <span dir={locale === "ar" ? "rtl" : "ltr"} className={`absolute right-4 top-4 z-10 order-first max-w-[calc(100%-2rem)] shrink-0 self-end rounded-full bg-white px-3 py-1 text-right text-[0.68rem] leading-5 text-aied-blue shadow-sm lg:order-none lg:self-start ${inlineIdentifier}`} aria-label={`Article identifier ${listingIdentifier}`}>
               {listingIdentifier}
             </span>
           </div>

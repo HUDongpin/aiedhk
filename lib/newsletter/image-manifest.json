@@ -1863,6 +1863,150 @@
       "height": 450,
       "bytes": 72667
     },
+    "academy:academy-233": {
+      "sourcePath": "/images/academy/covers/academy-233-bag-of-words-and-term-weighting.png",
+      "sourceSha256": "04de5cfdd7c564ad1121b9f33ef7b3c5bc6c4c2292f9763150d64e4a9e2d5e10",
+      "path": "/images/newsletter/academy-academy-233-92553183de2c9a5d7557782c75c9a889251b8e51dc092258162d2418191a691f.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 61429
+    },
+    "academy:academy-234": {
+      "sourcePath": "/images/academy/covers/academy-234-fraction-magnitude-on-the-number-line.png",
+      "sourceSha256": "b15de349b75ebf75edbd0b4892c7a00645c5016e889d0ec84692ff8040640414",
+      "path": "/images/newsletter/academy-academy-234-22af422727e7b3e7f602144d613384986862edca376c88662fa5565f9160f426.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 60141
+    },
+    "academy:academy-235": {
+      "sourcePath": "/images/academy/covers/academy-235-permutation-importance.png",
+      "sourceSha256": "217935f40442f355dd435687b06c93da6fa846192a9d38307463dbd8341096ef",
+      "path": "/images/newsletter/academy-academy-235-8d1dc21678bfddfc07f11c288aed04001ef031c3c89eb8fb98bb75ae1978392c.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 77109
+    },
+    "academy:academy-236": {
+      "sourcePath": "/images/academy/covers/academy-236-unitizing-and-place-value.png",
+      "sourceSha256": "1edbc2b42b084135f4a295339abcd569a9a32d1f9b20bbbc7bdf882c243c6eed",
+      "path": "/images/newsletter/academy-academy-236-72e268dc5a4da8063a55ee7bfd88b3a6e525c6446bc833c874a6df811faa31d0.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 61354
+    },
+    "academy:academy-237": {
+      "sourcePath": "/images/academy/covers/academy-237-partial-dependence-plots.png",
+      "sourceSha256": "2e30a31eea7a33b893ac69068a5602df69fcf81ea99b14d1dfedfe65be885f04",
+      "path": "/images/newsletter/academy-academy-237-b29c80b3737ad399af640f09081884b89998e50c6557fe4f2a3ca3271e46e3ba.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 61978
+    },
+    "academy:academy-238": {
+      "sourcePath": "/images/academy/covers/academy-238-relational-understanding-of-the-equals-sign.png",
+      "sourceSha256": "dec626f645eaccbdc09ce10df89dc98d3b16d1e020aaf85bc2271e6b1c0376e4",
+      "path": "/images/newsletter/academy-academy-238-05fecc6c5b844ad5e7756f37626e8001acbf787a6ea996678bd1cfd2a6c188c0.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 46069
+    },
+    "academy:academy-239": {
+      "sourcePath": "/images/academy/covers/academy-239-cost-complexity-pruning-for-decision-trees.png",
+      "sourceSha256": "d182e78b8f6b15f0462c00e0735bc2e075b7225a9a836ea10d473e680179b945",
+      "path": "/images/newsletter/academy-academy-239-7dc4fba19cab35530515126e375eed534519e7d1f412a451cd62ac25ba18e9aa.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 69664
+    },
+    "academy:academy-240": {
+      "sourcePath": "/images/academy/covers/academy-240-mathematical-modeling-with-assumptions.png",
+      "sourceSha256": "afc5a77043bd649a80ff46bca3062a919f650e366a7944a3055ae8785145145a",
+      "path": "/images/newsletter/academy-academy-240-93c0bc98aa9c26c68f4ab49730d5fb0d9cab2ea88410f12d16bede9e285711c5.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 57652
+    },
+    "academy:academy-241": {
+      "sourcePath": "/images/academy/covers/academy-241-random-forests-and-feature-subsampling.png",
+      "sourceSha256": "7643e6f51c7cd86541074c5cb8423e254d91bba739403cb386618bf1f71f2d50",
+      "path": "/images/newsletter/academy-academy-241-6e937bd5640afc578945b911fb474415f489722d8d06f80f36fc2f6943d96074.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 60041
+    },
+    "academy:academy-242": {
+      "sourcePath": "/images/academy/covers/academy-242-estimation-with-benchmarks.png",
+      "sourceSha256": "cc897d18861f0ed0853b8ec83e9557da9b654fdfabe0d691707c69ec9f94f8db",
+      "path": "/images/newsletter/academy-academy-242-29d7fb5f5bf0403080396b778d76b49701086df6a4fbfe45f9d69374f315aeec.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 62729
+    },
+    "academy:academy-243": {
+      "sourcePath": "/images/academy/covers/academy-243-gradient-boosting-with-residuals.png",
+      "sourceSha256": "8aaa13f2223efea4003cb7049bb36d58ba31e39f9307d05144e5a97fdf090758",
+      "path": "/images/newsletter/academy-academy-243-e78e940f793def6793cb3f098e405cf58eee654b311abe4a850fbfbcd60f60c9.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 39563
+    },
+    "academy:academy-244": {
+      "sourcePath": "/images/academy/covers/academy-244-reasoning-about-variability-in-data.png",
+      "sourceSha256": "6b913bcbc53394fa104016d95cffd78fd3b9a8c4e08500f351f10d09434ba741",
+      "path": "/images/newsletter/academy-academy-244-0490c33ac02ae434806927aaadf5556b5dc4d74ba098f2e7557d2c3f164ca05b.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67101
+    },
+    "academy:academy-245": {
+      "sourcePath": "/images/academy/covers/academy-245-histogram-based-gradient-boosting.png",
+      "sourceSha256": "51a4fc8cd48d97a780f73f4ec97495014db29691f14719a6f5a88bc456b4694f",
+      "path": "/images/newsletter/academy-academy-245-7872579190b5dd1add05d5b31b7e7d49accd880add7a8ff2566376c187f18d28.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68585
+    },
+    "academy:academy-246": {
+      "sourcePath": "/images/academy/covers/academy-246-scientific-models-as-revisable-explanations.png",
+      "sourceSha256": "54259318e42c02f72deefd7f79621caecb64a6a6aa95b6c6d453d44077fc54f2",
+      "path": "/images/newsletter/academy-academy-246-8754e066bf5fae7dfc74148be1739c49d3c0362891f5ad7c76e43d0a805820ed.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 64350
+    },
+    "academy:academy-247": {
+      "sourcePath": "/images/academy/covers/academy-247-anomaly-detection-with-isolation-forests.png",
+      "sourceSha256": "8927f909a824c4ea04afc3f95422ea0a5aadae9b2e2ed4d486e06c7221a983f1",
+      "path": "/images/newsletter/academy-academy-247-e35a4e6692bb3ef8c22d5b87f7845d46fb16e235a681213cf612e931f00db77c.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 76610
+    },
+    "academy:academy-248": {
+      "sourcePath": "/images/academy/covers/academy-248-designing-fair-comparisons-in-science.png",
+      "sourceSha256": "a7e904f482453b40d2f5d252f1df5465808bb96a0fb14b9d31fdcf8edfabca36",
+      "path": "/images/newsletter/academy-academy-248-c2bce788c2942d0e4fdf2545ddd6a5604614ed91c203f4a016b3293e07376681.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 60873
+    },
+    "academy:academy-249": {
+      "sourcePath": "/images/academy/covers/academy-249-mixture-models-and-soft-cluster-membership.png",
+      "sourceSha256": "444651f7f0e4f92362db5aae3545edae9faba4fb7493c59c09366cc2606c5df0",
+      "path": "/images/newsletter/academy-academy-249-7ed97b1ecd7cc053462567f8af1ab5425b9b84a587dfaa526c3c3db816a75a14.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 57007
+    },
+    "academy:academy-250": {
+      "sourcePath": "/images/academy/covers/academy-250-mechanistic-explanations-in-science.png",
+      "sourceSha256": "19b97ab74fd9f0a56fe181c2588a0d5c60f4e192efc51e1b9f7156fe3c3b9fd5",
+      "path": "/images/newsletter/academy-academy-250-ba56ca98f49537a54f61f530d18c3d7c1d1766193fff7817eee803c68d17160a.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 73093
+    },
     "news:aied-001": {
       "sourcePath": "/images/research/covers/aied-001-zawacki-richter-2019.png",
       "sourceSha256": "fb5fa9abec1558c57963aa6d2adfbba4dc8378ece65c8eaba81306e4750f4c00",
@@ -4038,6 +4182,150 @@
       "width": 720,
       "height": 450,
       "bytes": 72564
+    },
+    "news:aied-273": {
+      "sourcePath": "/images/research/covers/aied-273-autumn.webp",
+      "sourceSha256": "99902be4481e9c5a8e5f91e40ecee7472b29d58e38929b9ac548fbbd9c360e63",
+      "path": "/images/newsletter/news-aied-273-e39dfeeab9499834ef97fde6f833dc0c0276d513ecde56bb8b5c21664f796da2.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 64796
+    },
+    "news:aied-274": {
+      "sourcePath": "/images/research/covers/aied-274-autumn.webp",
+      "sourceSha256": "ed087eefb57aac15262e8981bb8df1493c8b78f1c7a87ed798ebd38d6f1c9c33",
+      "path": "/images/newsletter/news-aied-274-a544f74b53edf0ab843363ea0ac505996568735a10191408a8409612a74cbbab.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 72534
+    },
+    "news:aied-275": {
+      "sourcePath": "/images/research/covers/aied-275-autumn.webp",
+      "sourceSha256": "731318c840d405ffb928a6e96789441d953d1cd871f927c448a301c5d9a3b3cb",
+      "path": "/images/newsletter/news-aied-275-f47395ff009d0e0b3d5ece0f27517c07f2a062c3476ca60c27c032a11994e1b3.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 70246
+    },
+    "news:aied-276": {
+      "sourcePath": "/images/research/covers/aied-276-autumn.webp",
+      "sourceSha256": "0610443f815553ce77088b40d2357fe3eb726524ec94f5c4b6504b6c50812c5b",
+      "path": "/images/newsletter/news-aied-276-38a3613c91dcf5c3fd57f8a058dee13aa9003dda6a49be3fef480a2bee10e20f.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 69150
+    },
+    "news:aied-277": {
+      "sourcePath": "/images/research/covers/aied-277-autumn.webp",
+      "sourceSha256": "1c023dccefd117b7856d441e3581a8d7823b786fad5087ba0c6e8ac9ab4303e0",
+      "path": "/images/newsletter/news-aied-277-ad6c80fb9e0b347e4eb2fc9e16978d5c8a5844546204e97626ea7384b2f084be.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 63279
+    },
+    "news:aied-278": {
+      "sourcePath": "/images/research/covers/aied-278-autumn.webp",
+      "sourceSha256": "22ab7a8f659f80967addd5bb42d3894527b9d3f7beef44f2bd6243c5e5e229be",
+      "path": "/images/newsletter/news-aied-278-24c8c1b20253f56439e0450f4322d20898150f47691dc875cd0cb144e0f85b87.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68496
+    },
+    "news:aied-279": {
+      "sourcePath": "/images/research/covers/aied-279-autumn.webp",
+      "sourceSha256": "7dc42804a0555d528896683a37684951e5d67a1426e84aec10d877c002a4c548",
+      "path": "/images/newsletter/news-aied-279-f1b2a4dea00c90455d72d6200da78602a9f8e15762d7082a14b639aea2af1f5b.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 53839
+    },
+    "news:aied-280": {
+      "sourcePath": "/images/research/covers/aied-280-autumn.webp",
+      "sourceSha256": "1c5dc63cfa6159e41b47c9c6d4fa8550c71b10260c0b96c72e87def438d1edf8",
+      "path": "/images/newsletter/news-aied-280-0b87e08409a2ae809478d93df0eebc9e7d2046deecd6c7c888b5833ed770be8f.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67488
+    },
+    "news:aied-281": {
+      "sourcePath": "/images/research/covers/aied-281-autumn.webp",
+      "sourceSha256": "62e7dd1ed5a718f84e4ad4b108f6904f594890c08681955b79c9795b2922d5a1",
+      "path": "/images/newsletter/news-aied-281-87168d9e617edfd7712c4284b6cbf483d9f60312982142e13c6aa11cd6dc79c1.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 58978
+    },
+    "news:aied-282": {
+      "sourcePath": "/images/research/covers/aied-282-autumn.webp",
+      "sourceSha256": "1e1952f4e1f867289da27feb8fbd6080e89d7980c0c39acb556a327f552252be",
+      "path": "/images/newsletter/news-aied-282-4c88192d7cbe7d624efec20d1b309b3ea043e34eb065393eb5374aa0b0ebc946.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 75384
+    },
+    "news:aied-283": {
+      "sourcePath": "/images/research/covers/aied-283-autumn.webp",
+      "sourceSha256": "fdd259d354394d8365512847aedbf043678ec654e2f9223c666f10d508a38169",
+      "path": "/images/newsletter/news-aied-283-9ec18ea463bef78b7a480016b630fd8117b9eb9562f426e7a2a1bef47a2214a0.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 64229
+    },
+    "news:aied-284": {
+      "sourcePath": "/images/research/covers/aied-284-autumn.webp",
+      "sourceSha256": "a0a4a63d7a5aa067bbc20b769272bdac4820969e52c050b8eb200fe211da7ad3",
+      "path": "/images/newsletter/news-aied-284-8fa009545a012df387d07b408d42006cd3a9e136e795269e4872b3c1705b8ba5.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67933
+    },
+    "news:aied-285": {
+      "sourcePath": "/images/research/covers/aied-285-autumn.webp",
+      "sourceSha256": "a8b7c59a992b859cc353bbdf590f8d2520c2434077f58250237db03732f54a12",
+      "path": "/images/newsletter/news-aied-285-aac290253f0607b951161e03adb21170edf9fd246050de31fd4ba316466c3e22.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 61420
+    },
+    "news:aied-286": {
+      "sourcePath": "/images/research/covers/aied-286-autumn.webp",
+      "sourceSha256": "db23e82b09b6c437da44be924e3d408b2ea0e3e4584e9fea7fa9e1ebd06da072",
+      "path": "/images/newsletter/news-aied-286-af52697fd5c3259bec822c83a2bf848a061df3f49560e50d9340e80793aa6006.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 52591
+    },
+    "news:aied-287": {
+      "sourcePath": "/images/research/covers/aied-287-autumn.webp",
+      "sourceSha256": "21143c6d75f669e9fd63ab3b6356241be9c57b12cc6aefa717bda4230e838bae",
+      "path": "/images/newsletter/news-aied-287-a601b220b6adde5af9c995bbb42fbdb4f2928e02fb9bf7910b851462f3e3bdea.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 57296
+    },
+    "news:aied-288": {
+      "sourcePath": "/images/research/covers/aied-288-autumn.webp",
+      "sourceSha256": "26e0d718cf30d1899c08286298d43ccfee24ebd776cf3bc431b890549589e390",
+      "path": "/images/newsletter/news-aied-288-fb258b8e04691b6dedcd112d10ab57a5f42e3a2b8948662dcb0b5488e1213128.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 64373
+    },
+    "news:aied-289": {
+      "sourcePath": "/images/research/covers/aied-289-autumn.webp",
+      "sourceSha256": "6ef46d5cc554d1bdf80e545be0bf6d8a39955e29b2152af860c298a8eda1ef5c",
+      "path": "/images/newsletter/news-aied-289-80f3a20f8dab6a2168047d2a60057ba0f03b009bd1d068ddb1a8596ccbb38941.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 59768
+    },
+    "news:aied-290": {
+      "sourcePath": "/images/research/covers/aied-290-autumn.webp",
+      "sourceSha256": "c5a322e3be528b8f87fbdeefe14856a8118c272c581986c21afc1516ad1ca82f",
+      "path": "/images/newsletter/news-aied-290-1b69e545abe0e4c35e12ae2210d07042447f6930ae47aae778c24c335af996fd.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 73263
     }
   }
 }

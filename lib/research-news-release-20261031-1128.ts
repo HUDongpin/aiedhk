@@ -949,5 +949,770 @@ export const researchNewsAutumn2026: ResearchPaper[] = [
     "summaryAudio": "/audio/research/aied-272-autumn-summary.m4a",
     "summaryAudioTitle": "Listen to the summary",
     "createdAt": "2026-11-10"
+  },
+  {
+    "id": "aied-273",
+    "slug": "research-generated-phonics-stories-trade-target-sounds-for-narrative-coherence",
+    "title": "Conference paper: Generated phonics stories trade target sounds for narrative coherence",
+    "authors": [
+      "Maria Monica Manlises",
+      "Ethel Ong"
+    ],
+    "venue": "21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)",
+    "year": 2026,
+    "type": "conference",
+    "shortSummary": "Six large language models produced highly readable phonics stories but often failed to control target sound-letter patterns. Prompt design and model choice strongly shaped the trade-off between phonological alignment and story quality.",
+    "fullSummary": "In a test of zero-shot phonics story generation, the models that best emphasized a target sound, such as the /s/ in 'snake', placed that sound in about half of all words. However, those same models, Claude and Gemini, produced the weakest stories in terms of narrative coherence and cohesion. The evaluation produced 39,096 stories across six large language models and 16 prompt configurations, reported in a paper by Manlises and Ong for the 2026 BEA workshop.\n\nPhonics stories for early readers must repeat a target grapheme-phoneme mapping, like the letter 's' sounding as /s/, while staying simple, readable, and coherent. A phoneme is the smallest unit of sound in a language. General-purpose language models are fluent storytellers, but it is unclear whether they can hold multiple pedagogical constraints at once. The authors treated this as a constrained text generation task and probed how different prompts and models balanced phonological alignment, age-appropriate vocabulary, readability, and narrative quality.\n\nThe study prompted six models: Claude-3.7-Sonnet, GPT-4o, GPT-4o-Mini, Gemini-2.0 Flash, DeepSeek-V3, and Mistral-Large-2.1. Prompts varied along three dimensions: single phoneme versus phonic set, single story versus eight stories, and the terms 'phonics stories' versus 'decodable texts'. All outputs were evaluated with twelve automated metrics. Phonological alignment was measured by checking if a target letter and its expected sound both appeared in a word's spelling and its phonetic transcription. Vocabulary suitability used age-of-acquisition norms, readability used standard formulas such as Flesch Reading Ease, and narrative quality was scored by a large language model judge with a rubric.\n\nAcross all outputs, readability was consistently high, with mean Flesch Reading Ease above 104 and grade-level estimates near kindergarten. Age-of-acquisition deviation was low on average, but maximum deviations were large, indicating occasional out-of-scope words. Phoneme density was moderate overall, around 0.36, meaning target sounds appeared in roughly one in three words. Phonics level deviation showed that models often drifted to easier phonemes than the target phase. Narrative quality was the most variable dimension, with coherence lower than cohesion on average.\n\nPrompt design mattered significantly. Prompts asking for 'phonics-based stories' yielded higher coherence and cohesion than those asking for 'decodable texts', while decodable text prompts produced easier text. Single-story prompts achieved significantly higher phoneme density than multi-story prompts, but multi-story prompts produced better narrative quality and readability. The phonic-set-focused prompt condition performed worst on narrative coherence and cohesion, while the age-constrained condition produced the most consistent vocabulary but the lowest phoneme density.\n\nModel choice was the strongest driver of differences. Claude and Gemini showed the highest phonological alignment but the worst narrative quality. GPT-4o-Mini and Mistral were the opposite: high narrative scores but low phoneme density. DeepSeek and GPT-4o offered a more balanced profile, with DeepSeek showing the best set of balanced scores overall. In a focused comparison, Claude outperformed DeepSeek on phoneme coverage and lexical control, but DeepSeek achieved higher readability and stronger narrative structure.\n\nThe evidence leaves clear gaps. The study did not compare generated stories against expert-authored phonics material, nor did it measure any learning outcomes. The models reflect capabilities as of early 2025, and evaluation used automated metrics with a single large language model judge for narrative quality. The authors explicitly caution that these outputs are not substitutes for professionally developed instructional materials and should be used only with educator oversight. Future work would need human annotation, multiple judges, and classroom testing to establish pedagogical value.",
+    "keyTakeaways": [
+      "Zero-shot LLMs can produce highly readable and age-appropriate phonics stories, but phonological alignment remains moderate and highly variable.",
+      "There is a systematic trade-off between target phoneme density and narrative quality across all six models tested.",
+      "Prompt design significantly shifts outcomes: single-story prompts boost phoneme density, while multi-story prompts improve coherence, cohesion, and readability."
+    ],
+    "whyItMatters": "Educators and developers cannot assume that an LLM will reliably embed specific phonics patterns while keeping stories engaging, so generated materials need careful prompt design and human review before classroom use.",
+    "tags": [
+      "phonics",
+      "text generation",
+      "large language models",
+      "BEA conference"
+    ],
+    "sourceUrl": "https://aclanthology.org/2026.bea-1.61/",
+    "sourceUrls": [
+      {
+        "label": "Zero Shot Phonics: Evaluating Constraint-Adherent Phonics Story Generation in Large Language Models",
+        "url": "https://aclanthology.org/2026.bea-1.61/"
+      },
+      {
+        "label": "Read the full conference paper",
+        "url": "https://aclanthology.org/2026.bea-1.61.pdf"
+      }
+    ],
+    "image": "/images/research/covers/aied-273-autumn.webp",
+    "imageAlt": "A teacher listens as a child points to a sentence in a phonics story, with rhyming words underlined on a tablet and letter tiles beside the page.",
+    "summaryImage": "/images/research/summary/aied-273-autumn-summary.webp",
+    "summaryImageAlt": "A teacher listens as a child points to a sentence in a phonics story, with rhyming words underlined on a tablet and letter tiles beside the page.",
+    "summaryAudio": "/audio/research/aied-273-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-11"
+  },
+  {
+    "id": "aied-274",
+    "slug": "news-claude-sheets-and-whiteboards-bring-shared-editing-into-the-conversation",
+    "title": "Industry news: Claude Sheets and Whiteboards bring shared editing into the conversation",
+    "authors": [
+      "Anthropic"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Claude Sheets",
+      "Claude Whiteboards",
+      "interactive connectors"
+    ],
+    "shortSummary": "Anthropic introduced Claude Sheets, Whiteboards, and Data on November 10, 2026, plus upgraded interactive connectors. Teams can build spreadsheets, whiteboards, and dashboards together with Claude, and Claude Meetings is coming soon.",
+    "fullSummary": "On November 10, 2026, Anthropic revealed that Claude now supports collaborative creation of spreadsheets, whiteboards, and dashboards with teams. The new artifact types are named Claude Sheets, Claude Whiteboards, and Claude Data. They join the existing capabilities for documents, slide decks, and designs. The company also enhanced interactive connectors so partners can embed apps directly in Claude. According to the product update, Claude Meetings is coming soon.\n\nPeople working in Claude Sheets can arrange a shared workbook across tabs and ask the assistant to help revise its formulas. In Whiteboards, colleagues can lay out their ideas visually during a meeting and then request a written account of the discussion. Claude Data, formerly Dashboards, connects to tools like Snowflake and Salesforce and can use certified definitions to create dashboards, visual data stories, or narrated short videos.\n\nWith interactive connectors, partners can now embed their apps directly in Claude, so users can work in Adobe, Atlassian, and others without switching tabs. Plugins from Salesforce in beta, NetSuite, and Workday in beta come with built-in skills. Sellers can prep for a call, accountants can analyze financial data, and HR teams can handle time off and expenses. Claude Marketplace lists more than 9,000 connectors and plugins built on the Model Context Protocol.\n\nAnthropic said Claude carries the same context through every step, so an idea can carry over from a whiteboard to a spreadsheet to a dashboard without reiterating details. Users can ask Claude to build custom artifacts like an account tracker, daily briefing, project status board, or contract review table. Claude Motion in beta helps turn content into short animations. The announcement described internal legal and finance teams using Claude to build tools without writing code.\n\nFor schools, a tutor and apprentice could compare a cash-flow grid in Claude Sheets to a whiteboard map of a small bakery. The tutor might ask Claude to summarize differences between the two representations. A learner could then propose changes to the bakery map and ask Claude to update the spreadsheet formulas. This activity could show how a table and a diagram encode the same business logic in different ways.\n\nThe announcement said Enterprise plans include admin controls over which products and connectors people can use, plus granular spend limits. Claude auto-connect is in beta on eligible Team and Enterprise plans for one-time setup of apps like Notion, Atlassian, or Dropbox. Claude works within existing permissions, and admins can limit what each connector does, such as reading Slack but not sending messages. Enterprise data is encrypted in transit and at rest.\n\nFor a teacher planning a demonstration, the most revealing moment could come when a figure changes. Suppose the bakery raises its price but expects to sell fewer loaves. Ask the apprentice to update the spreadsheet, trace what happens to expected income, and decide whether the whiteboard still tells the same story. An assistant can help record the change. The student’s explanation shows whether the group understands it.",
+    "keyTakeaways": [
+      "Claude Sheets, Whiteboards, and Data are new artifact types announced on November 10, 2026.",
+      "Interactive connectors let partners embed apps directly in Claude, with plugins from Salesforce, NetSuite, and Workday.",
+      "Enterprise admins can control connector permissions and set granular spend limits for their organization."
+    ],
+    "whyItMatters": "Teachers and school leaders now have a concrete set of collaborative artifact tools to evaluate for planning, data review, and student project work.",
+    "sourceUrl": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+    "sourceUrls": [
+      {
+        "label": "Anthropic announcement, 10 November 2026",
+        "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+      }
+    ],
+    "image": "/images/research/covers/aied-274-autumn.webp",
+    "imageAlt": "Two people in aprons compare a tablet chart with a diagram of bakery production, beside a notebook and calculator at a flour-dusted workbench.",
+    "summaryImage": "/images/research/summary/aied-274-autumn-summary.webp",
+    "summaryImageAlt": "Two people in aprons compare a tablet chart with a diagram of bakery production, beside a notebook and calculator at a flour-dusted workbench.",
+    "summaryAudio": "/audio/research/aied-274-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-11"
+  },
+  {
+    "id": "aied-275",
+    "slug": "research-eight-instructional-designers-try-a-tool-for-linking-questions-to-skills",
+    "title": "Preprint: Eight instructional designers try a tool for linking questions to skills",
+    "authors": [
+      "Yumou Wei",
+      "Michael C Sutton",
+      "Paulo F. Carvalho"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Eight instructional designers tried Perspicacious, a prototype for generating questions and identifying the specific skills they assess. Their feedback highlighted the need to control question difficulty and see how the system arrived at each result.",
+    "fullSummary": "In a formative study, eight instructional designers gave a prototype AI platform an average System Usability Scale score of 78.8, indicating good perceived ease of use. All participants completed two think-aloud tasks involving uploading learning objectives to generate questions and then re-uploading those questions to extract knowledge components. Seven of the eight said they anticipated using the platform in their own work.\n\nThe platform, called Perspicacious, was developed by Wei, Sutton, and Carvalho to bridge a research-to-practice gap. Instructional designers often must create assessment questions aligned with discrete knowledge components, but most automated methods remain research prototypes requiring technical expertise. Perspicacious wraps two existing pipelines: a question generation engine based on a generate-then-validate approach, and a knowledge component extraction engine based on the KCluster algorithm. However, the question generation engine was not yet integrated into the production pipeline.\n\nThe study used a partial Wizard-of-Oz design. Account creation, file upload and validation, format conversion, the task dashboard, and email notification were live. The questions and knowledge component assignments shown to participants were prepared in advance with the same pipelines rather than computed in real time, because a knowledge extraction job takes about 20 minutes to start. Participants were explicitly told that parts of the system were simulated and that outputs might not reflect the fully integrated version.\n\nA separate cost analysis used 17 jobs from 13 datasets curated by Cao et al., spanning science courses at four schools. A linear model with an R-squared of 0.97 estimated a processing speed of 0.38 seconds per batch and a fixed start-up overhead of 19.59 minutes. For a question bank of 576 questions, the median and mode size in the analyzed datasets, extracting knowledge components cost $1.98 to $4.11 and took 36 to 158 minutes, depending on the allocated budget. The cost curve showed diminishing returns as more compute instances were added because the minimum time cannot fall below the start-up overhead.\n\nParticipants found the interface easy to learn and valued that the generated distractors appeared less superficial than typical conversational AI output. However, five participants noted that generated knowledge components all used the same action verb, \"identify,\" which reduced their usefulness for distinguishing lower- and higher-level learning goals.\n\nTrust emerged as a precondition for adoption. Two participants said they would use the platform only if they could trust the output quality and asked for provenance features showing why a question or knowledge component was produced. Participants also requested steerable controls over difficulty, reading level, and question type, and options beyond multiple choice.\n\nThe authors treat four requirements as prerequisites for deployment: steerability, expressiveness, provenance, and handling of small jobs. The cost model suggests that a 64-question job on a single instance would spend 92% of its 21-minute completion time waiting for the instance to start. Keeping a warm instance available or batching small jobs could make first contact feel immediate. The study did not evaluate end-to-end latency, content accuracy with subject experts, or learning outcomes.",
+    "keyTakeaways": [
+      "Eight instructional designers gave the prototype platform a mean SUS score of 78.8, with seven anticipating future use.",
+      "The cost model, calibrated on 17 production runs, estimated that extracting knowledge components from a 576-question bank would cost $1.98–4.11 and take 36–158 minutes depending on budget.",
+      "Participants required output provenance, more expressive knowledge components, and controls over question difficulty and type before adopting the tool."
+    ],
+    "whyItMatters": "Instructional designers may adopt AI tools that reduce manual question and knowledge-component work only if the tools are easy to use, transparent about outputs, and capable of handling small jobs quickly.",
+    "tags": [
+      "AI in education",
+      "instructional design",
+      "knowledge components",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.13549v1",
+    "sourceUrls": [
+      {
+        "label": "Perspicacious: An Educational Intelligence Platform for Instructional Designers",
+        "url": "https://arxiv.org/abs/2611.13549v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.13549v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-275-autumn.webp",
+    "imageAlt": "A designer places a question card on a transparent planning board, connecting it to a skill card while three colleagues watch.",
+    "summaryImage": "/images/research/summary/aied-275-autumn-summary.webp",
+    "summaryImageAlt": "A designer places a question card on a transparent planning board, connecting it to a skill card while three colleagues watch.",
+    "summaryAudio": "/audio/research/aied-275-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": "aied-276",
+    "slug": "news-openai-pledges-2-million-for-independent-research-on-ai-and-children",
+    "title": "Industry news: OpenAI pledges $2 million for independent research on AI and children",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI child safety research",
+      "OpenAI funding pledge",
+      "education policy and AI"
+    ],
+    "shortSummary": "OpenAI has endorsed the Charter of Engagement for Safer AI for Children and promised $2 million to fund a research network aimed at measuring both the risks and benefits of AI for young people. The charter mandates independent research protections and requires that negative findings be made public.",
+    "fullSummary": "On November 12, OpenAI reported that, earlier that week at the Paris Peace Forum, it had signed the Charter of Engagement for Safer AI for Children and allocated $2 million to a scientific research network operating under the Coalition for Children’s Rights and Protection in the Age of AI. The funding will support joint measurement efforts and the creation of tools that researchers can employ to assess AI’s potential harms and benefits for children. The charter establishes guidelines for safe, age-appropriate AI and includes a research program with safeguards to ensure independence. Research teams keep authority over their conclusions, and all results, including negative or inconclusive ones, will be released.\n\nThis move follows OpenAI’s previous advocacy for global standards on youth AI safety and its backing of comprehensive legislation in that area. The company maintains that such frameworks ought to include age-appropriate safeguards by default, parental tools, routine risk assessments with mitigation measures, and genuine accountability. OpenAI also expresses interest in working with European policymakers as the EU Kids Act progresses. The pledge is presented as part of ongoing cooperation among governments, researchers, civil society, and industry to convert shared evidence into practical protections.\n\nFor educators and researchers, the funding could support the creation of measurement instruments that go beyond simple usage metrics. A proposed tool might help an early-years researcher record how children respond to an AI storytelling app, capturing whether a child asks to stop, changes the story topic, or shows signs of confusion. These observations could then be coded against age-appropriate benchmarks. Such tools would give teachers and researchers a common language for assessing AI’s effects on children, rather than relying on vendor claims.\n\nA practical classroom activity could involve a teacher asking students aged eight to ten to sort cards describing AI interactions into safe, uncertain, or unsafe categories. Cards might include an AI tutor that asks for a home address, a chatbot that suggests a new game, or a voice assistant that repeats a private conversation. Students could then discuss which situations need an adult or a pause button. This activity could help children practice consent and boundary-setting without requiring any actual AI system in the room.\n\nTeacher educators might use the charter’s research independence clause as a case study in research ethics. A workshop could ask participants to compare the charter’s requirement to publish negative results with common pressures in edtech pilots. Participants could draft a short protocol for a hypothetical school-based study of an AI writing assistant, specifying how they would handle inconclusive findings. This exercise could highlight the difference between vendor-led evaluations and independent research.\n\nSchool leaders could review the announcement alongside existing child protection policies. A leadership team might map the charter’s principles onto their own acceptable use policy for AI tools. They could identify gaps such as missing parental consent flows or unclear procedures for reporting AI-related incidents. This mapping could produce a short list of changes to bring to the next governing board meeting.\n\nSince the announcement concerns a pledge rather than a finished research program, educators should view the measurement tools as not yet available. The $2 million is designated for the scientific research network, not for direct grants to schools. The source does not name any specific tool or publication date. The charter’s independence safeguards are described as principles, and their realization will hinge on the network’s governance. The announcement contains no findings from completed studies or any school deployments.",
+    "keyTakeaways": [
+      "OpenAI committed $2 million to a research network for measuring AI risks and opportunities for children.",
+      "The charter requires independent research teams to control conclusions and publish negative or inconclusive results.",
+      "A school evaluating child-facing tools can ask in advance which observations would count as evidence of benefit or harm."
+    ],
+    "whyItMatters": "The pledge could fund shared measurement tools that give educators and researchers a common language for assessing AI's effects on children, rather than relying on vendor claims.",
+    "sourceUrl": "https://openai.com/index/children-first-declaration/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 12 November 2026",
+        "url": "https://openai.com/index/children-first-declaration/"
+      }
+    ],
+    "image": "/images/research/covers/aied-276-autumn.webp",
+    "imageAlt": "Two adults in a playroom discuss a child-friendly choice sheet showing a thumbs-up and a raised hand, with matching images on a tablet.",
+    "summaryImage": "/images/research/summary/aied-276-autumn-summary.webp",
+    "summaryImageAlt": "Two adults in a playroom discuss a child-friendly choice sheet showing a thumbs-up and a raised hand, with matching images on a tablet.",
+    "summaryAudio": "/audio/research/aied-276-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": "aied-277",
+    "slug": "research-grounding-youth-football-reports-in-explicit-rules-changes-how-ai-explains-the-numbers",
+    "title": "Conference paper: Grounding youth football reports in explicit rules changes how AI explains the numbers",
+    "authors": [
+      "Tomasz Piłka",
+      "Tomasz Kuczyński",
+      "Mateusz Czajka"
+    ],
+    "venue": "21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)",
+    "year": 2026,
+    "type": "conference",
+    "shortSummary": "A rule layer that converts wearable metrics into structured facts before LLM verbalisation sharply reduced unsupported interpretations in coach-facing summaries. Player-facing outputs from an enriched configuration were rated accurate and useful by PE teachers, though clarity remained a challenge.",
+    "fullSummary": "When language models generated training summaries directly from wearable metrics, they often produced fluent but misleading text. In a ten-session comparison, coach-facing summaries from raw data scored 5.1 out of 10 on overall quality for GPT-5.2 and 2.8 for Mistral-3B, with low faithfulness and output hygiene. Adding a rule layer that first converts duration-normalised indicators into structured facts raised overall scores to 7.1 for both models and improved faithfulness from 5.2 to 7.7 for GPT-5.2 and from 2.6 to 7.7 for Mistral-3B. Across all evaluated models, the rule-grounded condition received higher mean overall scores than raw generation, with the largest gains in faithfulness, coach value, and output hygiene rather than in language quality alone.\n\nThe study addresses a practical problem in youth sports. Coaches, parents, and young players increasingly see dashboards filled with metrics such as distance per minute, high-speed running, and time in high heart-rate zones. Without contextual explanation, these numbers are hard to interpret. The authors argue that the same session should be explained differently to each audience without changing its underlying meaning, framing the task as data literacy support rather than generic data-to-text generation.\n\nThey built a pipeline using 122 anonymised player-session records from 24 under-15 football players. Eight core metrics were normalised per minute and mapped to ordinal bands such as low, medium, high, and elite. A rule base then produced structured facts about session profile, internal intensity, speed exposure, and movement dynamics. A large language model verbalised these facts for coaches, parents, or players. The paper appears in the Proceedings of the 21st Workshop on Innovative Use of NLP for Building Educational Applications.\n\nThree generation settings were compared. In RAW, the model received only normalised metrics. In RULES, it received only the selected rule-derived facts. In ENRICHED, those facts were supplemented with the raw metrics and explicit threshold definitions, and the open-weight models were adapted using LoRA. The held-out evaluation used ten sessions with manually prepared reference summaries for all three audiences. The remaining 112 records served as adaptation data for ENRICHED. Because ENRICHED combined richer input, threshold exposure, and model adaptation, its results are treated as feasibility evidence rather than an isolated ablation.\n\nA school-based expert study then evaluated player-facing summaries from the ENRICHED setting. Nine physical education teachers from primary, technical secondary, and general secondary schools rated content correctness, clarity, and practical usefulness on a 0–5 scale. Mistral-3B received 4.6 for content correctness and 4.5 for practical usefulness, while Llama-8B scored 4.4 and 4.5 respectively. Clarity scores were lower at 3.9 and 3.4, suggesting that simplifying session meaning for young athletes remains a design challenge. Inter-rater agreement was limited, with ICC values below 0.5 for most dimensions.\n\nThe evidence supports separating analytical interpretation from linguistic realisation. Rule grounding reduced unsupported or overly strong claims and made audience adaptation more stable. For example, a high distance-per-minute band can activate a fact stating that the session involved a large amount of running in volume terms, which may support endurance development. However, the study is small, drawn from one club, and cannot isolate whether the enriched benefits came from extra context, threshold exposure, or model adaptation. Teacher agreement was also limited, so stronger conclusions would require larger multi-site studies with players themselves.",
+    "keyTakeaways": [
+      "On the ten held-out sessions, coach-facing reports scored higher for fidelity to the data when the model received facts derived by explicit rules.",
+      "Player-facing summaries from the ENRICHED configuration were rated high on content correctness and practical usefulness by nine PE teachers, though clarity scores were lower.",
+      "In the evaluated ten-session subset, the RULES condition consistently outperformed RAW across all tested models, with the largest gains in semantic reliability."
+    ],
+    "whyItMatters": "Educators can use rule-grounded pipelines to turn otherwise opaque training metrics into stakeholder-appropriate explanations that stay faithful to the data, reducing the risk of fluent but misleading AI-generated interpretation.",
+    "tags": [
+      "data-to-text",
+      "youth football",
+      "rule grounding",
+      "educational NLP"
+    ],
+    "sourceUrl": "https://aclanthology.org/2026.bea-1.34/",
+    "sourceUrls": [
+      {
+        "label": "From Metrics to Meaning: Rule-Grounded LLM Explanations for Data Literacy in the Case of Youth Football",
+        "url": "https://aclanthology.org/2026.bea-1.34/"
+      },
+      {
+        "label": "Read the full conference paper",
+        "url": "https://aclanthology.org/2026.bea-1.34.pdf"
+      }
+    ],
+    "image": "/images/research/covers/aied-277-autumn.webp",
+    "imageAlt": "A football coach and a young player wearing a tracking device discuss a line chart on a clipboard at the edge of the pitch.",
+    "summaryImage": "/images/research/summary/aied-277-autumn-summary.webp",
+    "summaryImageAlt": "A football coach and a young player wearing a tracking device discuss a line chart on a clipboard at the edge of the pitch.",
+    "summaryAudio": "/audio/research/aied-277-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-13"
+  },
+  {
+    "id": "aied-278",
+    "slug": "news-google-and-artificial-analysis-test-agents-on-visually-complex-professional-tasks",
+    "title": "Industry news: Google and Artificial Analysis test agents on visually complex professional tasks",
+    "authors": [
+      "Google"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI benchmark",
+      "multimodal agents",
+      "visual knowledge work"
+    ],
+    "shortSummary": "Google and Artificial Analysis introduced a benchmark for work that requires reading images, layouts and files together. Its private evaluation contains 200 tasks, with ten separate public examples showing how submissions are scored.",
+    "fullSummary": "Google and Artificial Analysis unveiled the Multimodal Knowledge Agent benchmark on November 10, 2026. It measures how AI agents interpret visually complex files to handle practical knowledge work. Many current benchmarks rely on text alone, yet typical professional tasks involve reading blueprints, schematics, and spreadsheets. MKA targets that skill. The set contains 200 tasks based on workflows from experts in 10 industries and 83 job types.\n\nEach task is a multi-step assignment that an experienced professional would need three to eight hours to finish. A task includes a realistic prompt, a set of multimodal input files, and an expert-created rubric with about 70 yes/no criteria. Rubrics give 75 percent weight to factual accuracy and 25 percent to visual design. Experts from architecture, biology, insurance underwriting, and data science contributed to the evaluation set. All models run in the same open-source agent harness named Stirrup, using identical tools, sandbox, and turn limit.\n\nA non-Google model powers an agentic autorater that scores each deliverable. It opens every file, renders pages, examines spreadsheet formulas, and compares the work to the expert rubric. Google reports that domain experts who graded model outputs themselves matched the autorater 96 percent of the time. Artificial Analysis keeps the 200-task evaluation set private to avoid training data leakage or discovery through search. Google also published 10 public tasks on Hugging Face so users can see the format and test their own agents.\n\nThe technical report reveals that frontier models operate quite differently. The tested models average between 30 and 130 turns per task. Google states that strong perception is necessary for each task, and models struggle when vision is removed. The announcement does not list per-model scores for all competitors, only noting that Gemini 4 Carbon ranks second in quality among tested models. Google places Gemini 4 Carbon on the pareto frontier of quality and price for the MKA evaluation.\n\nGoogle says Gemini 4 Carbon finishes tasks at six times lower cost on average than the top scoring model. The model is available through the Gemini API in Google AI Studio starting November 10, 2026. Google points developers to an updated Gemini 4 developer guide and documentation. The announcement does not clarify whether the benchmark is open for public leaderboard submissions beyond the Artificial Analysis platform or whether other model providers have already published results.\n\nFor educators, this benchmark could inform how visual literacy and document reasoning are assessed in professional training. A teacher might use the public task format to design a classroom activity where students reconcile an architectural floor plan, a scale ruler, and a measurement table. Students could be asked to identify discrepancies between drawn dimensions and tabulated values, then propose corrections. This mirrors the kind of multi-step visual reasoning the benchmark measures, without requiring access to the private evaluation set. The activity could be adapted for vocational drafting, engineering graphics, or data visualization courses.\n\nSchool leaders might consider the benchmark as a reference point when evaluating AI tools for administrative or instructional use. The fact that models vary widely in turn efficiency, from 30 to 130 turns, suggests that some agents may be more practical for time-constrained school workflows. However, the announcement does not report results for specific education-related tasks. Leaders should not assume that a model's benchmark performance translates directly to school contexts. The private nature of the evaluation set also means independent replication is limited, though the 10 public tasks offer a starting point for local testing.",
+    "keyTakeaways": [
+      "The benchmark uses 200 private tasks built with domain experts across 83 occupations and 10 verticals.",
+      "Each task includes a prompt, multimodal files, and a rubric with about 70 yes/no checks weighted 75 percent factual accuracy and 25 percent visual design.",
+      "Google reports that Gemini 4 Carbon placed second on quality among the model configurations tested."
+    ],
+    "whyItMatters": "A technical student can use a public example to test whether an attractive deliverable also agrees with the dimensions, labels and numbers in its source files.",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
+    "sourceUrls": [
+      {
+        "label": "Google announcement, 10 November 2026",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/"
+      }
+    ],
+    "image": "/images/research/covers/aied-278-autumn.webp",
+    "imageAlt": "A learner holds a ruler across a floor plan with one dimension marked in teal and points to a grid in a notebook.",
+    "summaryImage": "/images/research/summary/aied-278-autumn-summary.webp",
+    "summaryImageAlt": "A learner holds a ruler across a floor plan with one dimension marked in teal and points to a grid in a notebook.",
+    "summaryAudio": "/audio/research/aied-278-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-13"
+  },
+  {
+    "id": "aied-279",
+    "slug": "research-primer-turns-instructors-teaching-goals-into-interactive-practice-scenarios",
+    "title": "Preprint: Primer turns instructors’ teaching goals into interactive practice scenarios",
+    "authors": [
+      "Ethan Mollick",
+      "Lilach Mollick",
+      "Ben Przystanski",
+      "LJ Ciccarelli",
+      "Natalie Bach",
+      "Laura Zarrow"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Primer, an open-source AI system from the Wharton School, lets educators build interactive classroom simulations through a guided interview. The system then generates roleplay or teachback scenarios based on the teacher's learning goals and context.",
+    "fullSummary": "A teacher interested in negotiation skills can describe their lesson to Primer, an open-source AI system from the Wharton School, and receive a playable simulation with a mentor, practice roleplay, and feedback coach. The system was developed through iterative testing with K-12 educators between February and June 2026 and released as a research prototype on arXiv. Teachers work through an interview with an intake agent that asks about student level, prior knowledge, common misconceptions, and assessment criteria. After the teacher approves a design document, Primer generates a simulation where a student first meets a mentor character, then practices with a counterpart, and finally reflects with a feedback agent.\n\nPrimer addresses a practical gap in simulation-based learning. High-quality simulations are hard to build because they require scenario design, character development, technical implementation, and repeated revision. Off-the-shelf language models can produce roleplay, but their outputs may be misaligned with learning objectives, too easy or too difficult, or disconnected from the instructor's context. The researchers argue that teachers possess local instructional judgment that AI lacks, such as what examples have worked before and where misconceptions usually appear. Primer combines teacher expertise with generative AI's ability to produce responsive variations.\n\nThe system uses a multi-agent architecture separated into authoring and runtime phases. The authoring phase includes an Intake Agent, Design Agent, Casting Director, Image Generation Agent, and Experience Builder. The Design Agent translates the interview transcript into a structured design document that includes learning goals, scenario flow, stakes, and adaptation logic. The Casting Director then creates character prompts for the mentor, practice, and feedback agents. At runtime, those three agents each have a dual role: an in-world character and a hidden instructional layer that tracks learning goals and adjusts challenge. Primer supports two templates: Roleplay for performance objectives like negotiation, and Teachback for explanation objectives where the student teaches a concept to a simulated learner.\n\nDevelopment testing with educators surfaced practical issues that led to specific revisions. Early versions sometimes began responding before a teacher finished speaking, so the builder lengthened the pause threshold before turn-taking. An on-screen checklist confused users, so it was removed and replaced with spoken progress updates such as \"about halfway.\" A visible indicator now shows which agent is working, and controls were consolidated into the transcript window. Educator reactions to the intake interview suggested the system captured their intent. One participant said the questions asked were questions they would ask. Another noted Primer dropped irrelevant information from their notes. A third liked the sequence of coach, practice, and coach again.\n\nThese observations are formative and do not establish learning effectiveness. The paper explicitly states that the testing sessions supported development but cannot show improved student outcomes. Future research is needed on whether students engage productively, whether learning transfers to new situations, and how different learners respond to voice-based interactions. The researchers also flag reliability concerns around transcription errors, agent handoff failures, and potential bias in generated characters. Primer has not been tested across languages or cultural contexts.\n\nThe open-source release includes code, prompts, and templates so educators and developers can inspect and modify the system. Primer is model-agnostic, allowing local or open models for different governance regimes. The researchers position it as an experimental foundation rather than a vetted classroom product, noting it has not been reviewed for FERPA or COPPA compliance. Schools using it would need to conduct their own privacy review and tell students that the characters are AI. The work points toward a model where instructors create locally grounded practice opportunities from their own materials and knowledge.",
+    "keyTakeaways": [
+      "Primer is an open-source AI system that guides educators through an interview to create simulations with mentor, practice, and feedback phases.",
+      "Authors describe separate steps for eliciting a teacher’s goals, running a role-play or teachback exercise, and providing feedback.",
+      "Educator testing led to usability revisions, but no formal evidence yet shows learning gains from using Primer."
+    ],
+    "whyItMatters": "For educators and researchers, Primer offers a tangible, inspectable example of how teacher expertise can be combined with generative AI to create locally relevant practice opportunities, though its classroom impact remains unproven.",
+    "tags": [
+      "educational simulation",
+      "multi-agent AI",
+      "teacher authoring",
+      "arXiv preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.16986v1",
+    "sourceUrls": [
+      {
+        "label": "Primer: An AI Framework for Instructor-Centered Educational Simulation Creation",
+        "url": "https://arxiv.org/abs/2611.16986v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.16986v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-279-autumn.webp",
+    "imageAlt": "A facilitator points to a branching scenario on a tablet while two adults discuss the possible outcomes around a seminar table.",
+    "summaryImage": "/images/research/summary/aied-279-autumn-summary.webp",
+    "summaryImageAlt": "A facilitator points to a branching scenario on a tablet while two adults discuss the possible outcomes around a seminar table.",
+    "summaryAudio": "/audio/research/aied-279-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-14"
+  },
+  {
+    "id": "aied-280",
+    "slug": "news-anthropic-offers-a-private-beta-for-running-managed-agents-on-local-infrastructure",
+    "title": "Industry news: Anthropic offers a private beta for running Managed Agents on local infrastructure",
+    "authors": [
+      "Anthropic"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Claude Managed Agents",
+      "self-hosted AI",
+      "agent security architecture"
+    ],
+    "shortSummary": "Anthropic now offers self-hosted Claude Managed Agents in private beta, letting teams run the full agent service in their own cloud or on-premise environment with control over credentials, session history, and model routing.",
+    "fullSummary": "Anthropic announced on November 12, 2026 that self-hosted Claude Managed Agents are available in private beta. This deployment option lets developers run the entire agent service in their own cloud or on-premise environment. Teams can host the harness, sandboxes, credentials, and session history themselves. Model requests can go to Anthropic directly, to Amazon Bedrock, Google's Agent Platform, Microsoft Foundry, or through a customer's own gateway. Access requires contacting an Anthropic account team.\n\nManaged Agents provides a set of composable APIs for creating and deploying autonomous agents. Anthropic operates the infrastructure in the hosted version. A prior option permitted only self-hosted sandboxes. The new self-hosted mode relocates the entire control plane into the customer's own environment. Anthropic stated this suits teams whose agents require unattended access to internal code and systems. Those teams preferred to run the whole service in their environment instead of constructing a platform themselves.\n\nAnthropic outlined four security architecture principles that apply across hosted, self-hosted sandbox, and fully self-hosted modes. The harness and sandbox remain separate. Credentials are kept out of the sandbox via vaults or a customer's own secrets manager. Network access can be restricted to an allowed list of hosts. Every session produces a complete record that exports over OpenTelemetry. These principles are design constraints, not measured outcomes in the announcement.\n\nSession history is stored in the customer's own database. If an organization has zero data retention with Anthropic, that policy applies to requests sent to Claude. The announcement did not provide pricing, availability timelines beyond private beta, or examples of school deployments. It also did not claim improvements in learning, retention, or efficiency. The source is a product release note from Anthropic's developer documentation.\n\nFor educators and school technology leaders, this announcement matters because agent-based tools for code review, build fixing, and alert triage could eventually run inside a school's own infrastructure. A systems instructor might use the announcement to discuss deployment models. Students could compare hosted versus self-hosted agent architectures using the four security principles as evaluation criteria. This is a proposed activity, not a reported classroom event.\n\nOne practical example could involve a university systems course. The instructor might show students a model server rack and a physical network diagram. Students could then map where the harness, sandbox, vault, and session database would reside in a self-hosted deployment. They might identify which network segments need access to the model provider and which hosts belong on the allowed list. The goal would be to reason about trust boundaries and operational responsibility.\n\nSchool leaders evaluating such tools should be aware that private beta access is limited. The announcement does not describe any education-specific use cases or safeguards. Decision makers would need to ask vendors about data retention, credential handling, and audit logging in self-hosted mode. The OpenTelemetry export could be relevant for schools that already use monitoring tools. However, the source does not report any independent validation of these features.",
+    "keyTakeaways": [
+      "Self-hosted Claude Managed Agents is in private beta and requires contacting an Anthropic account team.",
+      "The self-hosted mode includes the harness, sandboxes, credentials, and session history in the customer's environment.",
+      "Teams can choose a model provider separately from deciding where to operate the agent service."
+    ],
+    "whyItMatters": "A university planning an agent for internal documents needs to map both its own storage and the destination of model requests.",
+    "sourceUrl": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+    "sourceUrls": [
+      {
+        "label": "Anthropic announcement, 12 November 2026",
+        "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents"
+      }
+    ],
+    "image": "/images/research/covers/aied-280-autumn.webp",
+    "imageAlt": "An instructor opens a small server rack while two students follow the corresponding network path across a printed diagram.",
+    "summaryImage": "/images/research/summary/aied-280-autumn-summary.webp",
+    "summaryImageAlt": "An instructor opens a small server rack while two students follow the corresponding network path across a printed diagram.",
+    "summaryAudio": "/audio/research/aied-280-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-14"
+  },
+  {
+    "id": "aied-281",
+    "slug": "research-programming-students-receiving-ai-feedback-reached-correct-solutions-sooner",
+    "title": "Conference paper: Programming students receiving AI feedback reached correct solutions sooner",
+    "authors": [
+      "Tsvetomila Mihaylova",
+      "Evanfiya Logacheva",
+      "Arto Hellas",
+      "Jing Fan",
+      "Francisco Castro",
+      "Bita Akram",
+      "Narges Norouzi",
+      "Peter Brusilovsky",
+      "Juho Leinonen"
+    ],
+    "venue": "21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)",
+    "year": 2026,
+    "type": "conference",
+    "shortSummary": "Students receiving AI-generated feedback solved assignments faster than those who saw only compiler errors, with less detailed hints proving most efficient. Diagnostic feedback that identified issues without suggesting fixes reduced both time and attempts, particularly for newer course content.",
+    "fullSummary": "In an online introductory web development course, students who received AI-generated code feedback completed programming assignments faster than those who only saw compiler error messages. The analysis covered 3,153 student-assignment pairs from students who opted into research. Four conditions were compared: three structured feedback types and a no-feedback control. Time to first correct solution dropped most for the constrained Single-Issue format, followed by Diagnostic feedback that identified issues without offering fixes, while General feedback with explanations and hints showed the smallest reduction.\n\nThe study addressed a practical problem in programming education. Novice learners often struggle with cryptic compiler output, and human instructors cannot provide personalized guidance at scale. Large language models offer a possible remedy, but prior work suggests generic LLM feedback can be overly detailed, provide full solutions, or contain factual errors. Mihaylova and colleagues compared feedback designs that vary in cognitive load: General feedback describing up to three issues with explanations and hints, Single-Issue feedback focusing on one error with guidance, and Diagnostic feedback listing up to three issues without remediation steps. All messages were generated by GPT-4o and displayed alongside failed test logs.\n\nUsing mixed-effects models to account for repeated measures, the authors found that every feedback type was associated with a reduction in completion time relative to the baseline. For attempts to first correct submission, a negative binomial model showed credible reductions for all feedback types relative to the no-feedback baseline, with Diagnostic feedback producing the fewest attempts. The exercise-level random intercept variance was substantially larger than student-level variance, reflecting notable differences in task difficulty. Students also varied widely in how much they benefited from hints, with some showing little or no improvement.\n\nWhen examining differences by programming experience, the interaction between feedback type and student level was not statistically significant. However, predicted trends suggested that the relative effectiveness of hint types might differ between novices and advanced students, with feedback appearing more beneficial for advanced learners in the experiments. For novice students, Single-Issue feedback was associated with slightly more attempts before success, while all hint types helped advanced learners reduce attempts. The authors caution that self-reported years of experience is a coarse measure and that individual variability within groups was substantial.\n\nThe course content mattered. Part 2 covered newer technologies released after GPT-4o's knowledge cutoff, while Part 3 used older, familiar material. On new content, Diagnostic feedback performed best for both time and attempts, likely because the model could identify errors without risking outdated repair suggestions. Guidance-heavy feedback was more sensitive to stale model knowledge. On old content, Single-Issue feedback was effective for attempts, but the pattern for time was less clear.\n\nA small qualitative sample of student votes revealed common failure modes. Students rated 45 feedback messages as Good or Poor, with Poor messages more frequent. Thematic analysis of Poor votes found 12 cases where suggested fixes referenced an older technology version, 12 where the model flagged non-errors already matching course examples, and 7 where the model found no issue despite failing tests. Such errors could undermine student trust even when average performance improves.\n\nThis evidence leaves open whether short-term efficiency gains translate into learning. The study measured time and attempts, not conceptual understanding or retention. The authors explicitly state that future longitudinal work is needed. They also note the single-course context, character limit on submissions, and non-independent assignment exposure as limits. A hypothetical classroom application might assign Diagnostic feedback by default for new framework topics, while keeping Single-Issue hints for well-established syntax errors, but this would require validation beyond the current results.",
+    "keyTakeaways": [
+      "All three AI-generated feedback types led to faster time-to-solution than compiler-only feedback, with the least guided formats generally most efficient.",
+      "Diagnostic feedback that identifies issues without prescribing fixes reduced both time and attempts, especially for newer course content.",
+      "Individual student variation was large and expertise interactions were not statistically significant, so a single feedback structure is unlikely to suit all learners."
+    ],
+    "whyItMatters": "Educators designing automated programming support should consider limiting guidance to improve short-term efficiency, but must verify feedback accuracy for recently released technologies.",
+    "tags": [
+      "programming education",
+      "LLM feedback",
+      "automated assessment",
+      "conference paper"
+    ],
+    "sourceUrl": "https://aclanthology.org/2026.bea-1.42/",
+    "sourceUrls": [
+      {
+        "label": "The Effects of Structured LLM-Generated Feedback on Programming Assignment Performance",
+        "url": "https://aclanthology.org/2026.bea-1.42/"
+      },
+      {
+        "label": "Read the full conference paper",
+        "url": "https://aclanthology.org/2026.bea-1.42.pdf"
+      }
+    ],
+    "image": "/images/research/covers/aied-281-autumn.webp",
+    "imageAlt": "A student examines a failed programming test and its suggested multiplication fix beside a second screen showing a price-and-quantity form.",
+    "summaryImage": "/images/research/summary/aied-281-autumn-summary.webp",
+    "summaryImageAlt": "A student examines a failed programming test and its suggested multiplication fix beside a second screen showing a price-and-quantity form.",
+    "summaryAudio": "/audio/research/aied-281-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-15"
+  },
+  {
+    "id": "aied-282",
+    "slug": "news-openai-backs-community-based-ai-training-for-family-caregivers",
+    "title": "Industry news: OpenAI backs community-based AI training for family caregivers",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "caregiver AI training",
+      "OpenAI Academy",
+      "adult education workshops"
+    ],
+    "shortSummary": "OpenAI Academy announced free ChatGPT workshops with three caregiver organizations in five U.S. cities. The program focuses on tasks such as organizing schedules and using plain language to explain information from trusted sources.",
+    "fullSummary": "On November 10, OpenAI Academy announced hands-on ChatGPT workshops for family caregivers in five American cities. The free in-person gathering, named AI Skills Jam for Caregivers & Community Health, is organized with the Caregiver Action Network, Alzheimer’s Association, and American Diabetes Association. It occurs during National Family Caregivers Month and welcomes individual and family caregivers, caregiver support organizations, and people managing chronic or serious health conditions. No coding or technical experience is needed to join.\n\nThe program listed sessions in Oakland, Tampa, Pittsburgh, Atlanta, and Detroit. The workshops were designed to show how ChatGPT can assist with finding resources, peer support, and caregiver assistance. Specific abilities include arranging caregiver schedules and checklists, turning trusted educational resources into plain-language materials, locating community resources, and preparing support group discussion guides. OpenAI facilitators and mentors will provide hands-on help during the sessions.\n\nResponsible AI use is a central theme. The program included methods to safeguard personal information and recognize the limitations of these tools. They will also learn when to seek healthcare professionals and how AI tools should support, not replace, medical, legal, or financial advice. The event is built for people without technical backgrounds, making it accessible to a wide range of caregivers.\n\nOpenAI cites a privacy-preserving usage estimate from October 9–29, 2026, suggesting that over 40 million weekly ChatGPT messages about healthcare in the U.S. ask about healthcare for someone else. That figure highlights the possible relevance of AI tools for caregivers, but the announcement does not provide city-level breakdowns, participant counts, or specific workshop locations beyond the city names.\n\nFor educators and teacher educators, the event offers a concrete example of how a technology company is positioning generative AI for non-technical adult learners in community settings. The workshop structure, with hands-on support from facilitators and mentors, could be adapted for school-based family engagement nights or professional development sessions for paraprofessionals and parent coordinators. A teacher educator might use the announcement to discuss how AI literacy can be taught without requiring coding skills.\n\nThe emphasis on plain-language translation of educational resources is directly relevant to teachers who communicate with multilingual families or caregivers with varying reading levels. For example, a teacher could ask ChatGPT to convert a school’s homework policy into a one-page plain-language handout for a caregiver, then compare the output with the original policy and identify sections that still need clarification. Such activities align with the workshop’s stated goals of resource navigation and plain-language materials.\n\nThe announcement does not claim that ChatGPT improves caregiver outcomes, reduces burden, or increases safety. It frames the workshops as skill-building sessions where participants can practice alongside peers and share everyday challenges. The partners bring expertise in supporting people living with serious illness and their families, but the announcement does not describe any evaluation plan or follow-up resources. Educators reading this news should treat it as a single corporate-led community education event, not as evidence of effectiveness for AI in caregiving or education.",
+    "keyTakeaways": [
+      "The AI Skills Jam is a one-day free event in Oakland, Tampa, Pittsburgh, Atlanta, and Detroit.",
+      "Workshops cover caregiver scheduling, plain-language translation, community resource finding, and support group guides.",
+      "The announced curriculum includes protecting personal information and recognizing when to consult a qualified professional."
+    ],
+    "whyItMatters": "The event shows how AI literacy training is being offered to non-technical adult learners in community settings, which could inform similar programs for teachers and family engagement staff.",
+    "sourceUrl": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 10 November 2026",
+        "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/"
+      }
+    ],
+    "image": "/images/research/covers/aied-282-autumn.webp",
+    "imageAlt": "An older woman and a volunteer place illustrated cards on a weekly calendar while a tablet displays a calendar symbol.",
+    "summaryImage": "/images/research/summary/aied-282-autumn-summary.webp",
+    "summaryImageAlt": "An older woman and a volunteer place illustrated cards on a weekly calendar while a tablet displays a calendar symbol.",
+    "summaryAudio": "/audio/research/aied-282-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-15"
+  },
+  {
+    "id": "aied-283",
+    "slug": "research-matching-a-mathematics-task-to-its-precise-curriculum-standard-remains-difficult",
+    "title": "Conference paper: Matching a mathematics task to its precise curriculum standard remains difficult",
+    "authors": [
+      "Xinman Liu",
+      "Mayank Sharma",
+      "Xinyu Shi"
+    ],
+    "venue": "21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)",
+    "year": 2026,
+    "type": "conference",
+    "shortSummary": "A system matched the complete set of curriculum labels for 31.3 percent of mathematics problems in the MathFish development set. It often missed an additional standard or chose one from the wrong grade.",
+    "fullSummary": "A method that retrieves, reranks, and then reasons over candidate math standards can align problems to fine-grained curriculum labels far better than prompting a large language model directly. On the MathFish development set, the full pipeline achieves 31.3 percent exact-match accuracy, roughly 6.5 times the 4.8 percent reported for three-shot GPT-4-Turbo under self-guided tree traversal. The work appears in the Proceedings of the 21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026) by Xinman Liu, Mayank Sharma, and Teah Shi. Exact match requires predicting every standard a problem assesses and nothing else, a demanding multi-label task over 385 Common Core State Standards.\n\nThe instructional problem is that solving a math problem and understanding its pedagogical intent are different skills. Existing math evaluations mostly check whether a model gets the right answer, but teachers and curriculum reviewers need to know which standards a problem targets. That tagging task is hard because many standards share similar wording and are organized in a spiral curriculum where later grades build on earlier ideas. Off-the-shelf embedding models struggle to separate standards that describe related skills.\n\nLiu and colleagues build a three-stage pipeline, with each stage designed to address a failure mode of the previous one. The first stage fine-tunes a bi-encoder with curriculum-informed hard negatives. Instead of treating all wrong standards as equally wrong, it oversamples siblings in the same cluster, conceptual neighbors from the Achieve the Core coherence graph, and grade-adjacent standards. This teaches the retriever to distinguish superficially similar labels and yields a recall of 63.2 percent at twenty candidates. The second stage adds a cross-encoder reranker that reads each problem-standard pair together and returns the five most relevant candidates. Those first two stages provide strong but fixed-size candidate sets, yet exact match remains at zero because the gold problems average only 1.47 labels, making exact match nearly impossible by construction.\n\nThe third stage replaces fixed-size output with a ReAct agent powered by gemini-2.0-flash-001 that can inspect standard descriptions, explore graph neighbors, and issue new searches. A critic using the same model prunes the predicted set to the smallest subset that matches the problem's mathematical intent. This deliberation raises exact match to 31.3 percent and reduces the average graph distance between predicted and gold standards to 0.93. The authors also test a training-free alternative that uses hybrid sparse-dense retrieval and graph reranking before the same ReAct agent. That system reaches 27.5 percent exact match, and its retrieval recall after reranking is much lower at 31.1 percent.\n\nA single-pass critic applied directly to the reranked top five shows 28.4 percent exact match, indicating that the trained retrieval pipeline does most of the heavy lifting, while the iterative agent adds 2.9 percentage points. Error analysis identifies three recurring problems. The system often misses additional standards, especially in high school problems that align to multiple labels. It also confuses grade levels, such as choosing a high school interpretation standard when a middle school function-building standard is intended. Sibling confusion persists within clusters, like applying versus solving word problems with fractions. These patterns reflect the intrinsic difficulty of distinguishing standards that share language and pedagogical ancestry.\n\nThe benchmark evaluates agreement with existing standards labels, not whether a proposed match advances an individual learner's understanding. The authors note that exact match may be too strict for this subjective task and suggest future work should explore partial credit based on curriculum proximity and measure human agreement.",
+    "keyTakeaways": [
+      "The three-stage pipeline with retrieval, reranking, and an agentic LLM reaches 31.3 percent exact-match curriculum alignment on the MathFish development set, about 6.5 times a three-shot GPT-4-Turbo baseline.",
+      "Contrastive retrieval with curriculum-informed hard negatives and cross-encoder reranking provide strong candidate sets, but the ReAct agent and critic are needed to produce variable-size predictions and boost exact match.",
+      "Common errors include missing additional relevant standards, picking the wrong grade level, and confusing sibling standards within the same cluster, indicating that fine-grained pedagogical intent remains difficult to model."
+    ],
+    "whyItMatters": "The paper identifies which components of a retrieval-to-reasoning pipeline most improve tagging math problems with Common Core standards, providing evidence for building better curriculum review and assessment generation tools.",
+    "tags": [
+      "curriculum alignment",
+      "math education",
+      "multi-label classification",
+      "BEA 2026"
+    ],
+    "sourceUrl": "https://aclanthology.org/2026.bea-1.15/",
+    "sourceUrls": [
+      {
+        "label": "A Bigger Catch: Fine-Grained Curriculum Standards Alignment on the MathFish Benchmark",
+        "url": "https://aclanthology.org/2026.bea-1.15/"
+      },
+      {
+        "label": "Read the full conference paper",
+        "url": "https://aclanthology.org/2026.bea-1.15.pdf"
+      }
+    ],
+    "image": "/images/research/covers/aied-283-autumn.webp",
+    "imageAlt": "Two educators examine coloured fraction strips beside an open curriculum binder, with an arrow connecting the task to a highlighted passage.",
+    "summaryImage": "/images/research/summary/aied-283-autumn-summary.webp",
+    "summaryImageAlt": "Two educators examine coloured fraction strips beside an open curriculum binder, with an arrow connecting the task to a highlighted passage.",
+    "summaryAudio": "/audio/research/aied-283-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-16"
+  },
+  {
+    "id": "aied-284",
+    "slug": "news-openai-sets-a-date-for-its-next-50-000-academic-research-grants",
+    "title": "Industry news: OpenAI sets a date for its next 50,000 academic research grants",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "academic research access",
+      "ChatGPT grant program",
+      "AI in higher education"
+    ],
+    "shortSummary": "OpenAI plans to open a new application round on November 23. The 50,000 available grants each cover an eligible researcher and up to two collaborators. The broader program aims to reach 200,000 researchers.",
+    "fullSummary": "On November 16, OpenAI revealed an expansion of its ChatGPT for Academic Researchers effort, with a target of supporting as many as 200,000 researchers globally. A fresh application window starts Monday, November 23, and 50,000 grants will be distributed to qualified applicants on a first-come, first-served basis. Each grant includes the recipient plus up to two collaborators, which could extend support to 150,000 researchers during this phase. The initiative launched as a pilot in July and has so far signed up 20,000 researchers across 33 countries.\n\nFollowing feedback from the pilot, the organization is replacing its lottery-based selection with a first-come approach. It also moved the access level from ChatGPT Pro to ChatGPT Plus, pointing to usage statistics that showed most pilot users remained within Plus limits. This adjustment aims to broaden availability to additional research teams. OpenAI notes that, unless stated otherwise, it does not use program data to train its models. Those accepted gain access to frontier models and instruction on applying ChatGPT in research.\n\nExisting waitlisted researchers who qualify will receive email instructions before applications open. The announcement did not specify eligibility criteria beyond being a researcher, nor did it detail how first-come, first-served will be operationalized across time zones. It did not state whether applicants must be affiliated with an institution or whether graduate students qualify. No information was given about the duration of each grant or renewal options. The program goal of 200,000 researchers doubles the original pilot goal.\n\nNew research from OpenAI's Economic Research team examined how over 1,800 researchers employed ChatGPT during the summer pilot. The surveyed participants estimated that completing the same research at equal quality without AI would have required almost double the time. The company has not released the survey questions, sampling approach, or confidence intervals. This figure is based on self-reporting and might not capture objective productivity changes. The study is called Science at the Frontier: How Scientists Use ChatGPT.\n\nIn addition to the grant program, OpenAI outlined other ways for researchers and institutions to gain access. ChatGPT Edu gives universities the ability to offer campus-wide use for research, teaching, and learning with administrative controls. GPT-Rosalind provides specialized biological reasoning along with access to scientific tools and databases. The Rosalind Academic Plan supplies up to 30 seats at no cost for up to 12 months to qualifying U.S. university labs, subject to trusted-access approval. OpenAI also donated $5 million to a Simons Foundation initiative focused on mathematics.\n\nFor a doctoral supervisor planning a reproducibility exercise around a public rainfall dataset, this program could offer a concrete way to test whether ChatGPT Plus helps document and rerun analysis steps. The supervisor and two collaborators might use the tool to draft a data dictionary, generate code comments, and compare outputs across runs. They could ask ChatGPT to suggest checks for missing values or unit conversions. Any proposed workflow should be treated as hypothetical, not a reported outcome.\n\nEducators and research trainers might use this announcement to discuss how access programs shape research practice. A workshop could ask participants to draft a short grant application plan, then compare what they would do with and without ChatGPT Plus. They could list tasks where AI might save time, such as summarizing literature or formatting citations, and tasks where human judgment remains essential. Such an exercise could help researchers set realistic expectations before applying on November 23.",
+    "keyTakeaways": [
+      "Applications open November 23 for 50,000 first-come, first-served ChatGPT Plus grants.",
+      "Each grant covers one researcher and up to two collaborators, potentially supporting 150,000 people.",
+      "By default, the company will not employ information submitted through the program for model training."
+    ],
+    "whyItMatters": "For a research team, the application window and collaborator allowance determine whether colleagues can use the same tools for a shared project.",
+    "sourceUrl": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 16 November 2026",
+        "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/"
+      }
+    ],
+    "image": "/images/research/covers/aied-284-autumn.webp",
+    "imageAlt": "Two researchers pin a rainfall chart with a circled peak above a checklist beside a rain gauge and a tray of rocks.",
+    "summaryImage": "/images/research/summary/aied-284-autumn-summary.webp",
+    "summaryImageAlt": "Two researchers pin a rainfall chart with a circled peak above a checklist beside a rain gauge and a tray of rocks.",
+    "summaryAudio": "/audio/research/aied-284-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-16"
+  },
+  {
+    "id": "aied-285",
+    "slug": "research-guiding-learners-to-correct-their-own-errors-improved-scores-on-related-problems",
+    "title": "Preprint: Guiding learners to correct their own errors improved scores on related problems",
+    "authors": [
+      "Michael W. Asher",
+      "Meng Cao",
+      "Paulo F. Carvalho"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Online adult learners who worked through their errors with a questioning AI tutor scored higher on closely related problems. The guided correction took almost twice as long as the comparison activities.",
+    "fullSummary": "In a controlled online experiment, adult learners who received Socratic tutoring from a large language model after each mistake performed better on later constraint equation problems than peers who got personalized or generic explanations, but only on questions closely aligned with the practiced skills. The tutor stepped in after every error, asked scaffolded questions, and guided students back to a correct answer before they moved on.\n\nThe study tackled a practical puzzle in AI tutoring. One-on-one human tutoring is effective but expensive, while chatbot tutors often sit passively on the side of the page and are used only rarely after errors. The researchers wanted to know whether an LLM should focus on explaining a student's specific mistake or on engaging the student interactively to correct it themselves. They recruited 400 adults who could not already set up a basic constraint equation, then randomly assigned them to one of four feedback conditions after each practice attempt.\n\nParticipants learned to write equations for fences with gates, internal dividers, and different material costs. The correct-answer condition showed only whether the answer was right and the correct equation. The generic explanation condition added a pre-written explanation and labeled diagram. The personalized explanation condition also included a real-time LLM-generated explanation of the participant's specific error. The Socratic tutoring condition opened a chat with an LLM tutor prompted to withhold the answer and ask scaffolded questions until the student produced a correct equation.\n\nThe Socratic tutor successfully helped participants resolve 131 of 206 errors, a 64% resolution rate. Among the 91 Socratic participants who made at least one mistake, 89% corrected at least one error with the tutor's help. On the posttest, Socratic participants outperformed the explanation-only conditions by 9 percentage points (0.24 standard deviations) on practice-aligned questions, but not on questions requiring new combinations of skills. Personalized explanations added no measurable learning benefit over generic explanations, and neither type of explanation reliably beat simply seeing the correct answer.\n\nMotivational outcomes favored the Socratic approach unexpectedly. Despite spending about 13.3 minutes on tutoring compared with roughly 7 minutes in the other conditions, Socratic participants reported lower perceived costs, less frustration, and higher situational interest. These benefits were larger for participants with lower pretest scores, countering the worry that scaffolded questioning might frustrate novices.\n\nAn exploratory within-condition analysis suggested that the number of errors resolved through Socratic dialogue was associated with better learning and motivation, though the association with practice-aligned performance was smaller than that of first-attempt success, likely reflecting prior knowledge differences. The study leaves several questions open. The Socratic condition combined multiple features at once, so the specific driver is unclear. The experiment involved a single brief session with one task and a sample of online adults, so whether the benefits generalize requires further research. The time cost also raises efficiency questions, because equal time spent on extra practice with simpler feedback might produce similar gains for some learners.",
+    "keyTakeaways": [
+      "Socratic AI tutoring after errors improved near-transfer learning by 0.24 SD and increased interest while reducing frustration and perceived cost, despite taking nearly twice as long.",
+      "Personalized LLM explanations of errors did not improve learning beyond generic explanations, nor did explanations reliably outperform correct-answer feedback.",
+      "Within the Socratic condition, resolving errors was associated with better outcomes, but resolved errors had a weaker link to practice-aligned performance than first-attempt success, and the study could not isolate which tutoring component caused the benefits."
+    ],
+    "whyItMatters": "Designing AI tutors to actively coach students through mistakes may be more effective for building practiced skills and motivation than simply providing better error explanations.",
+    "tags": [
+      "Socratic tutoring",
+      "large language models",
+      "error correction",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.20061v1",
+    "sourceUrls": [
+      {
+        "label": "Turning Errors into Successes: Designing LLM Tutoring Around Scaffolded Error Correction",
+        "url": "https://arxiv.org/abs/2611.20061v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.20061v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-285-autumn.webp",
+    "imageAlt": "A learner compares a handwritten attempt at a constraint problem with a tablet that highlights one equation and shows a question mark.",
+    "summaryImage": "/images/research/summary/aied-285-autumn-summary.webp",
+    "summaryImageAlt": "A learner compares a handwritten attempt at a constraint problem with a tablet that highlights one equation and shows a question mark.",
+    "summaryAudio": "/audio/research/aied-285-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-17"
+  },
+  {
+    "id": "aied-286",
+    "slug": "news-the-king-s-trust-and-openai-launch-a-1-million-youth-skills-partnership",
+    "title": "Industry news: The King’s Trust and OpenAI launch a £1 million youth skills partnership",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "youth employability",
+      "AI skills training",
+      "King's Trust OpenAI partnership"
+    ],
+    "shortSummary": "A new £1 million collaboration between The King’s Trust and OpenAI will provide AI training to as many as 25,000 young people, with a focus on those outside education or work, over the next 18 months. The scheme blends hands-on AI instruction with accredited qualifications.",
+    "fullSummary": "OpenAI is donating £1 million to The King’s Trust to fund a program that will help young people across the UK gain AI competencies for employment, concentrating on those outside education, employment, or training. It aims to assist up to 25,000 youths during the coming 18 months, building practical abilities and self-assurance to move toward learning or work in an economy shaped by AI.\n\nEvidence of a gap between young people’s AI exposure and their eagerness to learn underpins the initiative. A survey by The Open University’s Business Barometer 2026 revealed that 68% of 16–24-year-olds not in education, employment, or training would be open to training or upskilling to enhance their job prospects, a measure of willingness to pursue training generally. The survey item did not ask specifically about AI courses.\n\nThe program sits within a wider initiative developing nationally recognized qualifications and real-world practice. It belongs to a larger set of nationally recognized AI credentials that The King’s Trust is creating to give young people the capabilities employers seek as AI changes workplaces. The charity consults employers, AI experts, and young people to determine which skills matter in AI-driven jobs and how they fit with existing employability abilities.\n\nDrawing on five decades of helping over 1.3 million young people, The King’s Trust aims to equip the next generation with the skills and confidence to succeed in an AI-driven economy. The news arrives as the charity celebrates its 50th anniversary and plans for the future, ensuring youth get support to prosper in a world increasingly shaped by AI. The Rt Hon Alan Milburn praised the partnership, noting the common goal of widening young people’s chances to learn and earn.\n\nOpenAI views this partnership as part of a wider effort to help young people gain the skills and confidence to benefit from AI. It adds to existing work to make practical AI learning more available, such as OpenAI Academy, which offers free resources for students, job seekers, and others. The collaboration shows technology firms’ growing involvement in workforce development and closing skills gaps among disadvantaged youth.\n\nThe program’s focus on recognized qualifications is significant for learners who may have had negative experiences with formal education. By linking AI skills to credentials that employers recognize, The King’s Trust aims to create a clear pathway from learning to employment. However, the announcement does not specify which qualifications will be offered, their levels, or how they will be assessed. These details will be important for educators and learners to understand the value and requirements of the program as it rolls out in the coming months.\n\nAlthough the announcement is encouraging, the program remains under development. Details on the exact curriculum, delivery methods, and schedule for the nationally recognized qualifications have not been fully released. Educators and youth workers should follow official updates from The King’s Trust to learn how to access materials and sign up young people. The partnership’s success hinges on effective execution and sustained cooperation with employers and learners, but this initial pledge marks a substantial investment in readying the next generation for an AI-driven economy.",
+    "keyTakeaways": [
+      "Over an 18-month period, the effort intends to reach up to 25,000 young individuals, giving first priority to those who are not in school, college, or jobs.",
+      "The Trust is developing nationally recognized AI qualifications as part of a wider program.",
+      "The cited survey measured willingness to pursue training generally, without identifying demand for a particular AI course."
+    ],
+    "whyItMatters": "For a young person seeking work, the program’s value will depend on whether an employer can recognize and assess what the participant has learned.",
+    "sourceUrl": "https://openai.com/index/the-kings-trust-and-openai/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 16 November 2026",
+        "url": "https://openai.com/index/the-kings-trust-and-openai/"
+      }
+    ],
+    "image": "/images/research/covers/aied-286-autumn.webp",
+    "imageAlt": "A young adult speaks during a practice interview while a coach listens with a notepad and a small camera stands on the table.",
+    "summaryImage": "/images/research/summary/aied-286-autumn-summary.webp",
+    "summaryImageAlt": "A young adult speaks during a practice interview while a coach listens with a notepad and a small camera stands on the table.",
+    "summaryAudio": "/audio/research/aied-286-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-17"
+  },
+  {
+    "id": "aied-287",
+    "slug": "research-who-students-think-is-tutoring-them-changes-how-they-describe-the-experience",
+    "title": "Preprint: Who students think is tutoring them changes how they describe the experience",
+    "authors": [
+      "Tymon Vu",
+      "Wenxuan \"Wendy\" Shi",
+      "Silas Hsu"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "The same human tutor ran both sessions in a 27-student study, once under a human label and once under an AI label. The survey differences were inconclusive after statistical correction, but interviews revealed why some students valued a human connection and others preferred the lower pressure they associated with AI.",
+    "fullSummary": "In a controlled tutoring experiment, 27 introductory computer science students rated both a human-labeled and an AI-labeled tutor favorably, with no statistically significant differences in any surveyed constructs after adjusting for multiple comparisons. Median autonomy support, relatedness, and enjoyment scores were higher for the human-labeled tutor, but none of the differences were significant after correction, though relatedness had the lowest p-value. The study, described in an arXiv preprint by Vu, Shi, and Hsu, used a within-subjects Wizard-of-Oz design where the same human tutor provided feedback under both labels, following a semi-structured protocol to promote consistency.\n\nThe research aimed to disentangle how perceived tutor identity shapes students' experiences beyond the content of feedback. Participants completed two text-based tutoring sessions on Python code-explanation problems, believing one tutor was human and the other AI. After each session, they filled surveys based on Self-Determination Theory measuring autonomy support, competence, and relatedness, along with overall enjoyment. Interviews followed to probe their attitudes and communication strategies.\n\nInterview responses revealed a recurring concern with authenticity. Eleven participants explicitly questioned whether an AI could provide genuine connection or care, with one asking directly if a robot could really care. This skepticism corresponded to lower relatedness scores for the AI tutor, particularly on the item 'The tutor cares about me.' However, some students still found AI encouragement motivating, suggesting that social cues from AI are not universally dismissed.\n\nThe perceived human presence also had mixed emotional effects. Some students felt more motivated to work harder because a person was watching, while five participants described feeling pressure or anxiety about making mistakes or asking too many questions. The AI tutor was considered by some participants as a lower-pressure option, allowing them to ask multiple questions without fear of judgment.\n\nStudents reported adjusting their communication style based on tutor identity. Nine participants said they used more casual and friendly language with the human tutor, while eight described being more direct and specific with the AI to ensure it understood their requests. Some elaborated more with the AI, expecting it needed explicit details, while others did the opposite, trusting the human to infer their intentions from less complete messages.\n\nThe authors acknowledge several limitations. There was no manipulation check to confirm participants believed the tutor identities, and some suspected the human was actually AI. The study involved brief, initial interactions with unfamiliar tutors, which may not reflect longer-term relationships or repeated AI errors. Findings may not generalize to subjective subjects or to future student populations with different expectations of AI.\n\nThe results suggest complementary roles for human and AI tutoring rather than a simple substitution. AI may offer a less judgmental space for help-seeking, while human tutors can provide the interpersonal connection and accountability some students find motivating. Educators could use these findings to allocate human support to students with unmet relatedness needs and design AI tutors that respect individual preferences for social behavior.\n\nThe experiment examined perceived support and communication. A separate study would be needed to compare what students learnt or how their impressions evolved across repeated meetings. Evaluating AI tutors solely on learning gains may miss how students interpret and trust social support from a machine.",
+    "keyTakeaways": [
+      "Students rated human-labeled and AI-labeled tutors similarly on all surveyed constructs, with no significant differences after correction for multiple comparisons.",
+      "Eleven participants questioned whether an AI tutor could genuinely care. The survey provided no statistically reliable difference after adjustment for multiple comparisons.",
+      "Students reported communicating more casually with humans and more explicitly with AI, and some felt more pressure with a human tutor."
+    ],
+    "whyItMatters": "Designers and educators need to consider psychological needs like relatedness and anxiety, not just instructional accuracy, when deciding how to deploy AI tutors alongside human support.",
+    "tags": [
+      "human-AI interaction",
+      "computer science education",
+      "Self-Determination Theory",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.20367v1",
+    "sourceUrls": [
+      {
+        "label": "\"Can a Robot Really Care About Me?\" How Perceiving a Tutor as Human or AI Affects Computer Science Students' Attitudes and Experiences",
+        "url": "https://arxiv.org/abs/2611.20367v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.20367v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-287-autumn.webp",
+    "imageAlt": "A student types at a library workstation, watching two speech bubbles on a monitor beside a rain-streaked window.",
+    "summaryImage": "/images/research/summary/aied-287-autumn-summary.webp",
+    "summaryImageAlt": "A student types at a library workstation, watching two speech bubbles on a monitor beside a rain-streaked window.",
+    "summaryAudio": "/audio/research/aied-287-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "aied-288",
+    "slug": "news-le-figaro-and-openai-agree-to-bring-french-reporting-into-chatgpt",
+    "title": "Industry news: Le Figaro and OpenAI agree to bring French reporting into ChatGPT",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "media partnerships",
+      "AI in journalism",
+      "French news"
+    ],
+    "shortSummary": "Le Groupe Figaro and OpenAI announced a partnership on November 18, 2026, to make Le Figaro journalism discoverable in ChatGPT through summaries, excerpts and links. Le Figaro retains editorial independence and plans to use ChatGPT Enterprise internally.",
+    "fullSummary": "On November 18, 2026, Le Groupe Figaro and OpenAI revealed a strategic alliance designed to surface the French publisher's journalism within ChatGPT. The arrangement includes both current reporting and archival material from Le Figaro and its related outlets, covering news, business, culture, and lifestyle. Stories will be presented as summaries and excerpts that feature links back to the original articles, enabling readers to view the complete text on Le Figaro's own websites. The announcement did not state when the feature will launch or whether it is already active in ChatGPT.\n\nUnder the terms, Le Figaro maintains complete editorial independence and authority over its journalism. The partnership extends OpenAI's prior collaborations with news organizations worldwide to enhance access to trustworthy information and build responsible AI tools for publishers. The announcement describes the effort as a means to create new ways for audiences to interact with original reporting, not to replace the publisher's own distribution channels. Neither financial details nor the agreement's duration were revealed.\n\nIn addition to content distribution, Le Figaro intends to roll out ChatGPT Enterprise across several internal departments to aid everyday tasks. The company will investigate further applications of OpenAI technology in its operations and reader services, following its AI charter and editorial guidelines. This internal rollout indicates that Le Figaro serves both as a content supplier and a technology buyer. The announcement does not specify which departments will adopt the tool first or what particular functions it will support.\n\nFor educators, this partnership offers a concrete case study in how news organisations negotiate access to their archives and reporting through AI platforms. A journalism instructor could ask students to analyse the announcement's language around editorial independence and link placement. Students might compare how summaries and excerpts function differently from full article reproduction. The announcement does not specify whether summaries are generated by OpenAI models or supplied by Le Figaro editors, an ambiguity that could form the basis of a classroom discussion about attribution and accuracy.\n\nA practical activity might involve students using a hypothetical ChatGPT interface that surfaces Le Figaro content. They could be given a French-language news summary and asked to locate the original article through the provided link. The task could require them to identify which details appear in the summary versus the full text, developing skills in verifying information across sources. Students could also compare the summary's tone with the original article's framing. Such tasks remain hypothetical because the announcement does not confirm that these features are currently live in ChatGPT.\n\nThe partnership raises questions about how archived journalism is presented to new audiences. Teachers could design a lesson where learners evaluate whether a summary adequately represents a complex investigative piece. They might examine how cultural or lifestyle content is summarised differently from hard news. The announcement mentions associated publications but does not name them. An educator could ask students to research which titles belong to Le Groupe Figaro and discuss why those might be included, encouraging understanding of media ownership structures.\n\nSchool administrators may ponder how comparable partnerships could influence their own institutional messaging. A media literacy coordinator could leverage the announcement to talk about how AI platforms choose and present news stories. The conversation might address transparency, user confidence, and the function of links in sending traffic to original sources. The announcement says Le Figaro will explore additional uses under its AI charter. Educators could have students write a basic AI charter for a school newspaper, linking the corporate news to student media activities.",
+    "keyTakeaways": [
+      "ChatGPT will surface Le Figaro summaries and excerpts with links to original stories.",
+      "Le Figaro keeps full editorial independence and will adopt ChatGPT Enterprise internally.",
+      "The announcement covers current and archive content across news, business, culture and lifestyle."
+    ],
+    "whyItMatters": "A journalism class can compare the framing in an AI-generated digest with the reporting, attribution and context in the linked French article.",
+    "sourceUrl": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 18 November 2026",
+        "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/"
+      }
+    ],
+    "image": "/images/research/covers/aied-288-autumn.webp",
+    "imageAlt": "A reader marks a passage in an open broadsheet beside a laptop showing a corresponding digital passage in a library reading room.",
+    "summaryImage": "/images/research/summary/aied-288-autumn-summary.webp",
+    "summaryImageAlt": "A reader marks a passage in an open broadsheet beside a laptop showing a corresponding digital passage in a library reading room.",
+    "summaryAudio": "/audio/research/aied-288-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "aied-289",
+    "slug": "research-ai-scores-for-medical-students-source-evaluation-vary-across-scoring-approaches",
+    "title": "Preprint: AI scores for medical students’ source evaluation vary across scoring approaches",
+    "authors": [
+      "Daniel Baumartz",
+      "Alexander Mehler",
+      "Mevlüt Bagci",
+      "Maxim Konca"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "A classifier combining automated essay scores approximated human-defined performance categories for medical students’ evaluation of online information. The study examined agreement on a particular set of writing tasks.",
+    "fullSummary": "A simple linear classifier trained on the scores from 11 automated essay scorers (AES) and eight large language models (LLMs) was able to reproduce human performance classes for medical students' online reasoning essays. In tests on 668 student responses, the classifier reached macro F1 scores of 92% and 91% for binary high/low classification using quantile and uniform divisions, and 83% and 89% for three-class tasks. This result comes from an arXiv preprint by Baumartz and colleagues, who analyzed responses from the Critical Online Reasoning in Higher Education (CORE) project.\n\nThe researchers wanted to know whether general-purpose LLM-based scorers could approximate expert judgments in a specialized domain without costly fine-tuning. Human rating of complex writing is expensive and slow, but training domain-specific models also demands resources. The CORE dataset provided 12 medical tasks covering middle ear, respiration, circulation, and eye topics, each with fundamental, practical, and transdisciplinary subtasks. Seven trained raters produced 2,076 evaluations using 160 task-specific criteria plus four general ones. Inter-rater reliability was moderate by Krippendorff's alpha (64% nominal) but excellent by intraclass correlation (81-93%).\n\nInstead of relying on a single scorer, the authors pooled outputs from eleven AES tools. Two were transformer systems. Nine used LLMs with different prompts, including rubric-based, zero-shot, and reflection-style scoring. Eight LLMs of varying sizes were run through these tools, producing 203 features per essay. They aggregated human ratings per response, normalized them, and used k-bins discretization to define binary or ternary performance classes. A linear support vector machine was then trained on AES features to predict those classes across all tasks jointly.\n\nAn evolutionary feature selection algorithm searched for the most useful features. The full feature set yielded high accuracy, but even 20-30 features were nearly as good. Removing the single domain-hinting feature from one medical-education scorer did not hurt performance, and that feature alone only achieved 68% macro F1. This suggests the classifiers relied on generic reasoning and content signals rather than specialized medical vocabulary. SHAP analysis showed that scores related to content accuracy and explanatory clarity were among the most important, aligning with the reasoning facet of the CORE framework.\n\nSingle LLMs performed worse. For binary classification, macro F1 ranged from 72-76% with quantile bins and 49-63% with uniform bins when using one model's features. Combining models within a family improved results, with Qwen-based LLMs generally outperforming GPT-OSS and DeepSeek. Model size showed no clear relationship to performance, indicating prompt design and feature combination matter more than parameter count. The transformer-based scorers contributed little, and the authors note that LLM detectors disagreed strongly on whether student essays were AI-generated.\n\nThe study is limited to medical education tasks and human ratings that were not fully consolidated into a gold standard. The authors explicitly state that manual rating examples remain necessary for training and evaluation, and that the approach reduces rather than replaces human scoring. Generalization to other domains remains to be tested.\n\nOne potential use in a course setting is to have the multi-AES pipeline flag borderline essays for instructor review while automatically separating clear high and low performers. This would let the expert focus on ambiguous cases, but the authors caution that reliability checks and ongoing human oversight would still be required.",
+    "keyTakeaways": [
+      "A linear SVM trained on combined features from 11 AES and 8 LLMs achieved macro F1 scores above 90% for binary classification of medical student essays relative to aggregated human ratings.",
+      "Ensemble features from multiple general-purpose LLMs outperform any single AES system, and model parameter size is not associated with better prediction.",
+      "Domain-specific fine-tuning is not required in this setting, but manually rated examples remain essential for training and validating the classifier."
+    ],
+    "whyItMatters": "Medical educators could use a combination of off-the-shelf LLM essay scorers and a simple classifier to triage student writing, focusing human grading on borderline or high-stakes cases while maintaining reliability checks.",
+    "tags": [
+      "automated essay scoring",
+      "medical education",
+      "large language models",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.21208v1",
+    "sourceUrls": [
+      {
+        "label": "Validating LLM-Based Essay Scorers: A Comparative Analysis in Critical Online Reasoning in Medical Education",
+        "url": "https://arxiv.org/abs/2611.21208v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.21208v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-289-autumn.webp",
+    "imageAlt": "A medical student compares two health information sources on a laptop and on printed cards, with a notebook set up to record evidence.",
+    "summaryImage": "/images/research/summary/aied-289-autumn-summary.webp",
+    "summaryImageAlt": "A medical student compares two health information sources on a laptop and on printed cards, with a notebook set up to record evidence.",
+    "summaryAudio": "/audio/research/aied-289-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-19"
+  },
+  {
+    "id": "aied-290",
+    "slug": "news-chatgpt-adds-live-transcription-while-users-dictate",
+    "title": "Industry news: ChatGPT adds live transcription while users dictate",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "speech-to-text",
+      "classroom note-taking",
+      "ChatGPT update"
+    ],
+    "shortSummary": "OpenAI is rolling out Live Dictation in ChatGPT globally across all plans and platforms, with real-time speech-to-text and no 10-minute limit. Users can show or hide text as they speak.",
+    "fullSummary": "OpenAI said on November 18, 2026, that Live Dictation is being deployed worldwide across every ChatGPT tier for iOS, Android, web, and the desktop client. The tool turns spoken words into written text as someone speaks, cutting delays tied to earlier dictation methods. People can press or click the waveform to reveal or conceal the text as it forms. OpenAI also lifted the prior cap of 10 minutes per recording. The news came through the official ChatGPT release notes, which call the update quicker and steadier dictation. The company did not specify when each account will receive it, stating only that the global rollout has begun.\n\nFor teachers and students, Live Dictation could change how spoken language enters written workflows. A geology student might dictate field notes beside a tray of specimens, watching words appear in real time and correcting a mineral name before moving to the next sample. Because the text is visible as it is generated, a learner can catch misrecognitions immediately instead of waiting for a full transcription. This immediate feedback loop could support note-taking during observations, interviews, or lab work where hands are occupied. The feature works across mobile and desktop, so a student could start on a phone in the field and continue on a laptop later.\n\nEducators might use Live Dictation to capture think-aloud protocols during problem-solving. A mathematics teacher could ask a student to explain each step while solving an equation, with ChatGPT transcribing the spoken reasoning in real time. The teacher could then review the visible transcript with the student, focusing on where the explanation became unclear. This approach could make verbal reasoning more tangible without requiring the teacher to transcribe audio later. The option to hide the text while speaking might reduce distraction for students who prefer to talk without reading their own words immediately.\n\nTeacher educators could model how to give feedback on spoken explanations. In a professional development session, a mentor might dictate a sample explanation of a concept, then show how the live transcript reveals hesitations or repeated phrases. Participants could discuss how to coach students to speak more precisely. Because the recording limit is removed, longer classroom discussions or oral presentations could be captured without interruption. However, the announcement does not state how long a session can run or how the feature handles background noise in a busy classroom.\n\nOne practical classroom task could involve dictating a short summary of a reading. A history teacher might ask students to open ChatGPT on a phone, tap the waveform, and speak three sentences about the causes of an event. The live text would let them see whether their summary is coherent and complete. The teacher could then ask students to edit the transcript into a polished paragraph. This task uses the feature as a drafting tool rather than a final answer generator. It also gives students practice in spoken summarization, a skill that supports writing and discussion.\n\nAs with any new tool, educators should test Live Dictation themselves before introducing it to learners. A teacher might dictate a set of instructions for a lab activity and compare the live transcript with what was intended. If the speech recognition struggles with subject-specific vocabulary, the teacher could prepare a short list of terms to say slowly or spell out. The feature is not described as an accessibility tool by OpenAI, so schools should not assume it meets any particular accommodation standard. Instead, it is a convenience that may help some students get words onto the page more quickly.",
+    "keyTakeaways": [
+      "Live Dictation converts speech to text in real time on iOS, Android, web, and desktop.",
+      "The 10-minute recording limit has been removed for all ChatGPT plans.",
+      "Users can tap the waveform to show or hide text while dictating."
+    ],
+    "whyItMatters": "Seeing a transcript appear during dictation can help a learner spot a misheard scientific term while the specimen and notes are still in front of them.",
+    "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Live%20Dictation%20in%20ChatGPT",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 18 November 2026",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Live%20Dictation%20in%20ChatGPT"
+      }
+    ],
+    "image": "/images/research/covers/aied-290-autumn.webp",
+    "imageAlt": "A geoscience student dictates notes into a phone beside a tray of rock specimens and a sketch of rock layers at a field station.",
+    "summaryImage": "/images/research/summary/aied-290-autumn-summary.webp",
+    "summaryImageAlt": "A geoscience student dictates notes into a phone beside a tray of rock specimens and a sketch of rock layers at a field station.",
+    "summaryAudio": "/audio/research/aied-290-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-19"
   }
 ];

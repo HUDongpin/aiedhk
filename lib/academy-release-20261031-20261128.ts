@@ -902,5 +902,743 @@ export const academyAutumn2026: AcademyLesson[] = [
       }
     ],
     "createdAt": "2026-11-10T08:00:00.000Z"
+  },
+  {
+    "id": "academy-233",
+    "listingIdentifier": "AI Knowledge 117",
+    "slug": "bag-of-words-and-term-weighting",
+    "title": "Bag-of-Words and Term Weighting",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "bag-of-words",
+      "term-weighting",
+      "text-features"
+    ],
+    "image": "/images/academy/covers/academy-233-bag-of-words-and-term-weighting.png",
+    "imageAlt": "A museum educator and a learner compare two catalogue photos as the learner highlights a note beneath a carved flower.",
+    "summaryAudio": "/audio/academy/academy-233-bag-of-words-and-term-weighting-summary.m4a",
+    "summaryAudioTitle": "Listen to Bag-of-Words and Term Weighting",
+    "shortSummary": "Count vectors turn documents into number lists, and document frequency shows which terms recur across a collection. A tiny gallery corpus reveals how weighting works and what word order we quietly discard.",
+    "fullSummary": "A count vector is a simple ledger. Choose a vocabulary, then record how often each word appears in each document. Suppose an academy builds a tiny corpus of three exhibit descriptions. D1 reads \"Gallery shows mosaics, gallery shows tiles.\" D2 reads \"Gallery shows mosaics.\" D3 reads \"Gallery shows engines.\" The vocabulary is gallery, shows, mosaics, tiles, engines, so D1 becomes (2, 2, 1, 1, 0), D2 becomes (1, 1, 1, 0, 0), and D3 becomes (1, 1, 0, 0, 1). Each row is a document and each column a term. Machines can compare these rows even though they cannot read.\n\nDocument frequency counts documents, not occurrences. Gallery and shows appear in all three documents, so their document frequency is 3. Mosaics appears in two, and tiles and engines in one each. Inverse document frequency rewards terms that appear in fewer documents. A common smoothed form is idf = ln((1 + N) / (1 + df)) + 1, with N = 3. Gallery and shows get ln(4/4) + 1 = 1. Mosaics gets ln(4/3) + 1, about 1.29. Tiles and engines get ln(4/2) + 1, about 1.69. Multiplying counts by these weights gives the tf-idf table. Gallery still contributes because it is frequent within documents, yet its weight per occurrence is modest.\n\nInterpretation needs care. A rare term is not thereby a true or important term. Engines is weighted highly here only because the corpus is tiny and skewed. If future descriptions mention lanterns, a vectorizer fitted on this vocabulary will encode lanterns as absent, since unseen words fall outside the columns. Rarity measures distribution, not significance.\n\nThe deeper loss is order. D1 and a reordered description \"shows gallery tiles, shows gallery mosaics\" produce identical vectors. Negation and phrasing vanish too. \"Mosaics in gallery\" and \"gallery in mosaics\" share one vector. Bag-of-words earns its name because the bag holds words without arrangement.\n\nA classroom task makes this visible. Give pairs of students the three descriptions on cards and ask them to build the count table by hand, then compute document frequencies with the smoothed formula on a calculator. Next, hand each pair a reordered version of D1 and ask whether their vector changes. Ask them to write one sentence explaining what the vector cannot capture. Collect the sentences and read several aloud. The room usually notices that counting preserves vocabulary but discards grammar.\n\nTeachers can extend the task by adding a fourth description containing a new word and asking students to predict its column. Families can try the same exercise with grocery lists. The habit worth building is asking what a number represents before trusting it. Count vectors and term weights are useful summaries of word presence, and they are summaries with edges we can name.",
+    "coreIdeas": [
+      "Build a vocabulary first, then represent each document as a row of counts so documents become comparable numeric vectors.",
+      "Compute document frequency across documents and apply a smoothed inverse document frequency formula to down-weight ubiquitous terms while keeping the arithmetic checkable.",
+      "Test the representation by reordering a sentence and confirming the vector is unchanged, which demonstrates the loss of word order."
+    ],
+    "educationConnection": "Students hand-build a count table and smoothed idf weights for three short exhibit descriptions, then reorder one description and explain in writing what the identical vector fails to capture.",
+    "relatedConcepts": [
+      "Tokenization",
+      "TF-IDF weighting",
+      "Sparse feature matrices"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Text feature extraction",
+        "url": "https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction"
+      },
+      {
+        "label": "scikit-learn — TfidfVectorizer",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html"
+      }
+    ],
+    "createdAt": "2026-11-11T08:00:00.000Z"
+  },
+  {
+    "id": "academy-234",
+    "listingIdentifier": "Educational Theory 117",
+    "slug": "fraction-magnitude-on-the-number-line",
+    "title": "Fraction Magnitude on the Number Line",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "fractions",
+      "number-line",
+      "magnitude"
+    ],
+    "image": "/images/academy/covers/academy-234-fraction-magnitude-on-the-number-line.png",
+    "imageAlt": "A pupil positions a folded strip on a number line while her teacher and a classmate follow the fold marks.",
+    "summaryAudio": "/audio/academy/academy-234-fraction-magnitude-on-the-number-line-summary.m4a",
+    "summaryAudioTitle": "Listen to Fraction Magnitude on the Number Line",
+    "shortSummary": "A number line places three quarters, one half and five quarters by equal intervals and shared endpoints. Counting intervals, not tick marks, keeps whole size consistent and helps students reason on unfamiliar lines.",
+    "fullSummary": "A number line turns fractions into positions, not just shaded pieces. Suppose a line runs from 0 to 2, with the whole from 0 to 1 divided into four equal intervals. Each interval is one quarter. Starting at 0, one half sits after two intervals, three quarters after three, and five quarters after five, which lands past 1 at 1¼. The shared endpoint of 2 lets students see five quarters as slightly more than one whole and well short of two.\n\nThe most common slip is counting tick marks instead of intervals. On this line, the marks are 0, ¼, ½, ¾, 1, and so on. To reach three quarters you pass three intervals but land on the fourth mark. A student who calls the starting mark one and stops at the third mark reaches one half, a full interval short of three quarters. Teachers can ask, \"How many jumps of one quarter did you make?\" rather than \"Which mark did you stop on?\" The interval is the unit of counting, and the mark is where a jump ends.\n\nWhole size matters too. The same fraction looks different when the whole changes. If the line runs from 0 to 1 and the whole is divided into four intervals, three quarters sits close to the right end. If the line runs from 0 to 4 and each whole is four intervals, three quarters sits near the left, just before the first whole. The coordinate is still three quarters. Extending the displayed range changes how far across the diagram that coordinate appears. A useful counterexample is a line where the first labeled whole spans two intervals instead of four. Then each interval is one half, and three quarters cannot land on a tick mark at all. It falls halfway between the first and second marks after 0. The labels at zero and one establish the whole. Counting the equal spaces between them tells the reader what each interval represents.\n\nPlacing a fraction on an unfamiliar line calls for three steps. First, identify two labeled whole numbers and count the intervals between them to find the size of one interval. Second, decide how many of those intervals the fraction needs. Third, count intervals from a whole number, not marks. For five quarters on a line from 0 to 2 with four intervals per whole, a student might say, \"Five quarters is four quarters plus one quarter, so I go to 1 and then one more interval.\" That decomposition uses the whole as an anchor.\n\nGive pairs a blank line from 0 to 2 and ask them to mark one half, three quarters and five quarters, then write a sentence explaining where each goes. Pairs trade lines and check the interval count. A sample exchange might run, \"I put five quarters at the fifth mark.\" \"Count the spaces, not the marks. From 0, four spaces reach 1, and one more space reaches five quarters.\" The written sentences and the trade give the teacher a window into whether students are counting intervals and anchoring to wholes. The goal is fluent reasoning about magnitude, and the line is the tool that keeps that reasoning honest.",
+    "coreIdeas": [
+      "Count equal intervals rather than tick marks when locating a fraction, since a fraction's position is reached by jumps of a fixed size.",
+      "Anchor fractions to labeled whole numbers by decomposing them, such as treating five quarters as one whole plus one quarter.",
+      "Inspect the distance between labeled whole numbers and count its equal subdivisions to determine how much each interval represents."
+    ],
+    "educationConnection": "Pairs mark one half, three quarters and five quarters on a blank line from 0 to 2, write a sentence explaining each placement, then trade papers and verify by counting intervals from whole numbers.",
+    "relatedConcepts": [
+      "Equivalent fractions",
+      "Mixed numbers",
+      "Benchmark fractions"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Developing Effective Fractions Instruction for Kindergarten Through 8th Grade",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/fractions_pg_093010.pdf"
+      },
+      {
+        "label": "Institute of Education Sciences — Teaching Fractions Toolkit",
+        "url": "https://ies.ed.gov/ncee/rel/fractions-grade-6"
+      }
+    ],
+    "createdAt": "2026-11-11T08:00:00.000Z"
+  },
+  {
+    "id": "academy-235",
+    "listingIdentifier": "AI Knowledge 118",
+    "slug": "permutation-importance",
+    "title": "Permutation Importance",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "model interpretation",
+      "permutation importance",
+      "statistics education"
+    ],
+    "image": "/images/academy/covers/academy-235-permutation-importance.png",
+    "imageAlt": "A learner moves a sunlight card among rows of plant, temperature and water symbols while a horticulture instructor follows the swap.",
+    "summaryAudio": "/audio/academy/academy-235-permutation-importance-summary.m4a",
+    "summaryAudioTitle": "Listen to Permutation Importance",
+    "shortSummary": "Permutation importance shuffles one held-out column for a fixed model and measures the score drop, with repeated shuffles and baseline scores guiding interpretation, especially under correlated predictors.",
+    "fullSummary": "Permutation importance begins with a fitted model and a held-out dataset. Take one column, shuffle its values so the rows no longer match their original partners, and score the model again. The drop in score from the baseline measures how much the model leaned on that column for those rows. If a classroom model predicts plant height from sunlight, water, and soil nitrogen, shuffling the water column while leaving sunlight and nitrogen intact might drop the R-squared from 0.81 to 0.74. That seven-point drop is the permutation importance of water for this model and this dataset. It says nothing about whether water causes height in the world, only that this fitted model used the water column to make these predictions.\n\nA single shuffle is noisy. Repeating the shuffle twenty or thirty times gives a mean drop and a sense of spread. Always report the baseline score first. A drop from 0.81 to 0.74 is a seven-point change, but the same seven points from a baseline of 0.55 would be a larger relative loss, and from a baseline near chance the model has little reliable signal to lose. The score matters too. Accuracy, mean squared error, or a probability score respond differently to the same shuffle, so state which score you used and its units.\n\nCorrelated predictors complicate the reading. If water and humidity move together, shuffling water alone leaves humidity as a stand-in. The model may still recover much of the lost information, so the drop for water is small even though moisture information matters. Both water and humidity can show small drops, and neither number reflects their joint role. A useful extension is to shuffle the group of correlated columns together and watch the score fall further. Random shuffles can also create unrealistic combinations, such as a cactus row with rainforest water and desert sunlight, which may push the model outside the data it was trained on. The drop then measures sensitivity to impossible inputs, not just loss of a feature.\n\nPermutation importance is not refitting. Refitting removes or scrambles a column and trains a new model, which can learn new weights and compensate. Permutation holds the fitted model fixed and probes its behaviour on held-out rows. A feature the model ignores will show a drop near zero, but that does not mean the feature is useless in a different model or population. The numbers are descriptions of this model on this data, not causal claims or a universal ranking.\n\nIn a classroom, students can predict the drop before computing it. Give them a shuffled table and ask which column will cause the largest drop. One student may say water, another sunlight. Run twenty shuffles for each column, record the mean drops, and compare predictions with results. Ask why did the model rely on sunlight more than water? Was water redundant with humidity? Did the baseline score leave room to fall? A short written reflection, naming the baseline, the number of shuffles, the drop, and one reason the drop could understate a column's role, keeps the interpretation honest and the reasoning visible.",
+    "coreIdeas": [
+      "Permutation importance measures the drop in a fixed model's held-out score when one column is shuffled, with repeated shuffles and a reported baseline score.",
+      "Correlated predictors can shrink importance scores because shuffling one column leaves the model a usable stand-in in another column, and random shuffles may create unrealistic data combinations.",
+      "Permutation importance is distinct from refitting because it keeps the model fixed and probes behaviour on held-out rows, yielding a description of model reliance rather than a causal ranking."
+    ],
+    "educationConnection": "Students predict which column will cause the largest score drop, run twenty shuffles per column, then compare predictions with results and write a reflection explaining any gap using baseline scores and column correlations.",
+    "relatedConcepts": [
+      "Feature importance",
+      "Multicollinearity",
+      "Model evaluation with held-out data"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Permutation feature importance",
+        "url": "https://scikit-learn.org/stable/modules/permutation_importance.html"
+      },
+      {
+        "label": "scikit-learn — Permutation Importance with Multicollinear or Correlated Features",
+        "url": "https://scikit-learn.org/stable/auto_examples/inspection/plot_permutation_importance_multicollinear.html"
+      }
+    ],
+    "createdAt": "2026-11-12T08:00:00.000Z"
+  },
+  {
+    "id": "academy-236",
+    "listingIdentifier": "Educational Theory 118",
+    "slug": "unitizing-and-place-value",
+    "title": "Unitizing and Place Value",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "place value",
+      "unitizing",
+      "base-ten reasoning"
+    ],
+    "image": "/images/academy/covers/academy-236-unitizing-and-place-value.png",
+    "imageAlt": "A teacher watches one child hold a bundle of craft sticks with a red band while another child arranges individual sticks beside it.",
+    "summaryAudio": "/audio/academy/academy-236-unitizing-and-place-value-summary.m4a",
+    "summaryAudioTitle": "Listen to Unitizing and Place Value",
+    "shortSummary": "Unitizing means bundling ten ones into one new unit without changing the total count. This lesson shows how 34 can appear as three tens and four ones or two tens and fourteen ones, and how teachers can listen for unit language.",
+    "fullSummary": "Take thirty-four counters and a handful of rubber bands. A child can put ten counters in a band and call it a bundle. The bundle is one thing, but it still holds ten counters. That is unitizing, treating a group as a new unit while keeping the total count. Ten ones become one ten, and nothing is lost. The same thirty-four counters can sit as three bundles and four loose counters, or as two bundles and fourteen loose counters. Both are thirty-four. The bundles moved between columns, but the quantity did not change.\n\nA tens rod makes this visible. A tens rod is ten unit cubes joined end to end, so its length is ten times the length of a unit cube, but its width and height are the same as one cube. It is not ten times bigger in every direction. The rod is one object, yet it contains ten cubes. A child may pick up a rod and say \"one.\" The teacher asks, \"One what?\" If the child says \"one rod,\" the unit is named. If the child says \"one,\" the meaning is unclear, because the rod is also ten cubes. The question is not a trick. It is a way to hear whether the child holds both ideas at once.\n\nThirty-four can be regrouped. Three tens and four ones is the usual form. Two tens and fourteen ones is another form. Two tens make twenty, and fourteen more make thirty-four. A child who can move ten ones into a new ten, or break a ten into ten ones, is using unitizing flexibly. The written number 34 does not show the regrouping, but the objects do. A teacher can ask a child to show thirty-four with three tens and four ones, then with two tens and fourteen ones, and to say what each bundle is. The child's words reveal whether the unit is explicit.\n\nA classroom task can make this concrete. Give pairs two spinners or ten-sided dice showing 0 to 9, plus linking cubes or popsicle sticks and rubber bands. One student spins two digits, say 5 and 2, and the partner builds the number as five tens and two ones, or as four tens and twelve ones. Students record each arrangement as an equation, such as 40 + 12 = 52, and explain which unit they bundled. The teacher listens for who says \"five tens\" and who says \"five.\" A fresh number, perhaps 61, can then be offered for independent regrouping, with students asked to show two valid arrangements and name the units aloud. The written equations and the spoken unit names give the teacher evidence of whether unitizing is secure.\n\nThis is not a guarantee of mastery. It is a window into how a child holds two ideas at once, the bundle as one object and the ten counters inside it. That double vision is the foundation for larger place-value work. When a child can say \"one ten\" and mean both the one and the ten, the next step is ready.",
+    "coreIdeas": [
+      "Bundling ten ones into one ten preserves the total count while creating a new unit that can be counted and recorded.",
+      "The same number can be represented by different groupings, such as three tens and four ones or two tens and fourteen ones, without changing its value.",
+      "Listening for whether a child names the unit when saying \"one\" reveals whether unitizing is explicit or still ambiguous."
+    ],
+    "educationConnection": "Pairs spin two digits, build the number with bundled sticks or linking cubes, and record two valid groupings as equations, while the teacher notes who names units such as \"five tens\" rather than \"five.\"",
+    "relatedConcepts": [
+      "Regrouping",
+      "Base-ten blocks",
+      "Counting units"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Institute of Education Sciences — Assisting Students Struggling with Mathematics in the Elementary Grades",
+        "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC2021006-Math-PG.pdf"
+      },
+      {
+        "label": "Illustrative Mathematics — Roll & Build",
+        "url": "https://tasks.illustrativemathematics.org/content-standards/NBT/1/B/2/tasks/987"
+      }
+    ],
+    "createdAt": "2026-11-12T08:00:00.000Z"
+  },
+  {
+    "id": "academy-237",
+    "listingIdentifier": "AI Knowledge 119",
+    "slug": "partial-dependence-plots",
+    "title": "Partial Dependence Plots",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "partial dependence",
+      "model interpretation",
+      "conditional expectation"
+    ],
+    "image": "/images/academy/covers/academy-237-partial-dependence-plots.png",
+    "imageAlt": "In a bicycle workshop, a learner holds two plots to the window while a tutor compares a single curve with two individual traces.",
+    "summaryAudio": "/audio/academy/academy-237-partial-dependence-plots-summary.m4a",
+    "summaryAudioTitle": "Listen to Partial Dependence Plots",
+    "shortSummary": "Partial dependence plots average model predictions when one feature is set to chosen values across reference records, revealing average trends but not individual behaviour or causal effects.",
+    "fullSummary": "A partial dependence plot answers a narrow but useful question. If we set one feature to a chosen value for every record in a reference dataset, keep each record's other features unchanged, and average the model's predictions, what value do we get? Repeating this across a grid of values for that feature produces a curve. The curve shows how the model's average prediction shifts as the feature moves, holding the rest of each record in its original state.\n\nConsider a model predicting daily bicycle rentals from temperature, humidity, wind and day of week. To build a partial dependence curve for temperature, we pick a value such as 15 degrees Celsius. For each of 2,000 reference days, we replace its temperature with 15 while leaving humidity, wind and weekday as recorded, then ask the model for a prediction. Averaging those 2,000 predictions gives one point on the curve. Repeating at 5, 10, 20 and 25 degrees traces the full plot. If the average prediction rises from 180 rentals at 5 degrees to 420 at 20 degrees, we can say the model associates warmer temperatures with more rentals on average across these records. The grid of evaluation values usually comes directly from the reference data, so the curve is anchored to temperatures the model has actually seen.\n\nThis differs from tracing a single profile. An individual conditional expectation curve follows one record as the feature changes, so a particular wet Monday may show falling rentals as temperature rises. Plotting many such individual curves alongside the average reveals where they agree and where they diverge. Opposing individual slopes can cancel, leaving a flat average that hides real structure. A teacher might show one student's curve climbing steeply while another falls, and the averaged line sitting nearly level between them.\n\nThe averaging calculation works even when inputs are correlated, but dependence can make the result difficult to interpret. When temperature and humidity are correlated, replacing temperature while keeping humidity fixed can create combinations that never occur in real weather, such as 30 degrees with 95 percent humidity. Predictions at those points may be implausible, and the curve can bend for reasons that reflect artificial records rather than genuine patterns. The plot is also descriptive only. It reports what the model does with these inputs and says nothing about what would happen if we changed the weather itself.\n\nGive pairs of students a small table of six fictional days with temperature and a weekday indicator. Their rule can, for example, add twice as many rentals per degree on weekends as on weekdays. Ask each pair to compute the partial dependence value at two settings, then draw one individual profile. In discussion, ask which number answers which question and where the averaging could mislead. Record their explanations on the board so the class can compare interpretations and notice where their own assumptions crept in.\n\nPartial dependence is best treated as one lens among several. It rewards careful reading of what was averaged, which records were used and whether the feature combinations are realistic. Students who can explain the averaging step, name the independence assumption and distinguish an average trend from a single record's path hold a durable habit of mind for interpreting any model summary they meet.",
+    "coreIdeas": [
+      "Compute partial dependence by fixing one feature at a chosen value for every reference record, holding other features fixed, and averaging the model's predictions.",
+      "Compare the averaged curve with individual conditional expectation curves to detect opposing slopes that cancel in the average.",
+      "Treat partial dependence as a description of model behaviour under an independence assumption, not as evidence of causal effects."
+    ],
+    "educationConnection": "In a data literacy class, students use a six-row fictional dataset and a simple prediction rule to hand-calculate partial dependence at two feature values, then sketch one individual profile and debate why the average and the individual curve can tell different stories.",
+    "relatedConcepts": [
+      "Individual conditional expectation plots",
+      "Feature correlation",
+      "Marginalization over complement features"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Partial Dependence and Individual Conditional Expectation plots",
+        "url": "https://scikit-learn.org/stable/modules/partial_dependence.html"
+      },
+      {
+        "label": "scikit-learn worked example — Partial dependence and individual response curves",
+        "url": "https://scikit-learn.org/stable/auto_examples/inspection/plot_partial_dependence.html"
+      }
+    ],
+    "createdAt": "2026-11-13T08:00:00.000Z"
+  },
+  {
+    "id": "academy-238",
+    "listingIdentifier": "Educational Theory 119",
+    "slug": "relational-understanding-of-the-equals-sign",
+    "title": "Relational Understanding of the Equals Sign",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "equals sign meaning",
+      "relational equality",
+      "balance reasoning"
+    ],
+    "image": "/images/academy/covers/academy-238-relational-understanding-of-the-equals-sign.png",
+    "imageAlt": "A child points out the pivot of a level balance to her teacher, with one red cube and one blue cube on opposite pans.",
+    "summaryAudio": "/audio/academy/academy-238-relational-understanding-of-the-equals-sign-summary.m4a",
+    "summaryAudioTitle": "Listen to Relational Understanding of the Equals Sign",
+    "shortSummary": "The equals sign means both sides have the same value, not 'the answer comes next.' Balance and compensation reasoning solve 8 + 4 = __ + 5 and judge true or false equations.",
+    "fullSummary": "A child sees 8 + 4 = __ + 5 and writes 12 in the blank. This is the operational reading of the equals sign, where the sign means 'the answer comes next.' It works for 4 + 3 = 7 but fails when the right side is not a single number. The relational reading says the equals sign means the two sides have the same value. For 8 + 4 = __ + 5, the left side is 12, so the right side must also be 12. Since 5 is already there, the blank must be 7. Checking by substitution gives 8 + 4 = 12 and 7 + 5 = 12, so the equation is true.\n\nA physical balance can model this, but it has limits. A pan balance holds objects, not numbers or operations. You cannot put '8 + 4' on one pan and '__ + 5' on the other unless you use counters for each addend, and then you need 12 counters on the left and 12 on the right, with 5 already on the right. That works for this equation, but equations with subtraction, large numbers, or expressions like 3 + 4 + 2 = 4 + 5 become awkward. A drawn bar or a number line can carry the same balance idea without the physical constraints.\n\nCompensation gives children another way to make the equation true. Set eight blue counters and four yellow counters on one side. On the other side, first copy that arrangement so both sides match. Now exchange one blue counter on the right for a yellow one of the same mass. The right side still has twelve counters, but its colours show seven plus five. Increasing the second addend by one required decreasing the first by one to preserve the total. A pupil who sees the exchange can explain why seven belongs in the blank without having to count all twenty-four counters again.\n\nTrue or false tasks reveal the relational reading. Ask whether 5 + 3 = 8 + 1 is true. The left side is 8 and the right side is 9, so it is false. Reversed equations matter too. The statement 12 = 10 + 2 is true, and 6 = 6 is true, even though no calculation sits on the left. Children who expect an answer next often mark 3 + 4 = 2 + 5 as false because the right side is not a single number, but both sides total 7, so it is true.\n\nGive pairs a set of equation cards and a supply of equal-mass counters in two colours. Students place counters on a simple balance mat or write the total under each side before deciding true or false. Pairs then explain their choice in one sentence, such as 'Both sides make 7, so it is true.' Record several explanations on the board and compare them. The goal is for students to justify equality by matching values on both sides, a habit that supports later work with algebraic equations.",
+    "coreIdeas": [
+      "Present equations with expressions on both sides, such as 8 + 4 = __ + 5, so students must match totals rather than compute a single answer.",
+      "Ask students to check a completed equation by substituting the value and comparing both sides, making the balance meaning concrete.",
+      "Include reversed and true or false equations so students judge statements like 12 = 10 + 2 and 5 + 3 = 8 + 1 by comparing values."
+    ],
+    "educationConnection": "In a Grade 1 or 2 lesson, pairs sort equation cards into true and false piles, writing the total beneath each side before deciding, then explain one card to the class using the sentence frame 'Both sides make __, so it is __.'",
+    "relatedConcepts": [
+      "Operational versus relational understanding of the equals sign",
+      "Compensation strategy in addition",
+      "True or false equation tasks"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Illustrative Mathematics — Valid Equalities?",
+        "url": "https://tasks.illustrativemathematics.org/content-standards/1/OA/D/7/tasks/466"
+      },
+      {
+        "label": "Institute of Education Sciences — Teaching Strategies for Improving Algebra Knowledge",
+        "url": "https://ies.ed.gov/ncee/wwc/practiceguide/20"
+      }
+    ],
+    "createdAt": "2026-11-13T08:00:00.000Z"
+  },
+  {
+    "id": "academy-239",
+    "listingIdentifier": "AI Knowledge 120",
+    "slug": "cost-complexity-pruning-for-decision-trees",
+    "title": "Cost-Complexity Pruning for Decision Trees",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "cost-complexity pruning",
+      "decision trees",
+      "validation"
+    ],
+    "image": "/images/academy/covers/academy-239-cost-complexity-pruning-for-decision-trees.png",
+    "imageAlt": "An instructor steadies a branching wooden model as a learner removes a joined pair of discs from its lower branch.",
+    "summaryAudio": "/audio/academy/academy-239-cost-complexity-pruning-for-decision-trees-summary.m4a",
+    "summaryAudioTitle": "Listen to Cost-Complexity Pruning for Decision Trees",
+    "shortSummary": "Cost-complexity pruning grows a full decision tree, then compares nested smaller trees by adding a penalty per leaf. Validation picks the penalty, and a reserved test set gives the final honest score.",
+    "fullSummary": "At the bottom of a decision tree, two leaves send nearly identical predictions to their respective cases. Would the tree work as well if their parent made a single prediction? Cost-complexity pruning compares the fit of a subtree with the cost of retaining its leaves. The score combines a training cost with a penalty for each leaf. Its tuning parameter, alpha, sets how much a new leaf adds to that bill. Larger values make simpler subtrees more attractive. In scikit-learn the training cost is based on the sample-weighted impurity of the leaves.\n\nSuppose a four-leaf tree for classifying fictional reading responses has total weighted impurity of 0.20. A six-leaf alternative reduces that to 0.18. At alpha equal to 0.02, the four-leaf cost is 0.20 plus four times 0.02, or 0.28. The six-leaf cost is 0.18 plus six times 0.02, or 0.30. The smaller tree wins. Now lower alpha to 0.005. The scores become 0.22 and 0.21. The larger tree wins because its small improvement in fit now covers the lower price of two extra leaves.\n\nA common misconception is that the weakest branch is the one with the fewest samples. In fact, the effective α depends on both the impurity reduction and the number of leaves removed, so a branch with many samples can still go first. Also, pruning order comes from the training data. To choose α, compare candidate subtrees on a validation set. Keep a final test set untouched until one tree and one α are selected. Otherwise the test score becomes another tuning signal and overstates performance.\n\nThe costs on that worksheet are meaningful only when the two trees use the same sample, weights and impurity definition. A teacher can ask what happens at alpha equal to 0.01. The smaller tree scores 0.24 and the larger tree scores the same. That is the price at which the gain from the two extra leaves just pays for their retention. It still leaves open a separate question about which tree predicts fresh responses more accurately.\n\nIn class, give pairs a printed six-leaf toy tree with one marginal split. Ask them to add the weighted leaf impurity and the leaf penalty for each tree at α = 0, 0.01 and 0.05, then mark which tree wins at each value. Pairs write a one-sentence rule for when the marginal split survives. Post the rules and compare them. The visible reasoning shows whether students track both fit and penalty, or only count leaves.\n\nThis method offers a transparent trade-off, not a guarantee of good generalization. Its value lies in making the cost of complexity explicit and in keeping selection and final evaluation separate. A tree chosen this way still needs a fresh test set to estimate how it will behave on new students.",
+    "coreIdeas": [
+      "Cost-complexity pruning compares nested subtrees using R(T) + α|T̃|, where R(T) is the misclassification rate and |T̃| is the leaf count.",
+      "The effective α for a branch is the impurity reduction divided by the number of leaves removed, and the smallest effective α is pruned first.",
+      "Choose α by validation performance and report the final score on a reserved test set that played no part in selection."
+    ],
+    "educationConnection": "Students compute cost-complexity scores for a printed toy tree at three α values and write a rule explaining when a marginal split survives, making their reasoning visible for class comparison.",
+    "relatedConcepts": [
+      "overfitting",
+      "validation set",
+      "decision tree pruning"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Minimal Cost-Complexity Pruning",
+        "url": "https://scikit-learn.org/stable/modules/tree.html#minimal-cost-complexity-pruning"
+      },
+      {
+        "label": "scikit-learn — Post pruning decision trees with cost complexity pruning",
+        "url": "https://scikit-learn.org/stable/auto_examples/tree/plot_cost_complexity_pruning.html"
+      }
+    ],
+    "createdAt": "2026-11-14T08:00:00.000Z"
+  },
+  {
+    "id": "academy-240",
+    "listingIdentifier": "Educational Theory 120",
+    "slug": "mathematical-modeling-with-assumptions",
+    "title": "Mathematical Modeling With Assumptions",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "mathematical modeling",
+      "assumptions",
+      "shelf packing"
+    ],
+    "image": "/images/academy/covers/academy-240-mathematical-modeling-with-assumptions.png",
+    "imageAlt": "A student aligns three cardboard boxes on a shelf while an instructor measures the space left beside them with a folding ruler.",
+    "summaryAudio": "/audio/academy/academy-240-mathematical-modeling-with-assumptions-summary.m4a",
+    "summaryAudioTitle": "Listen to Mathematical Modeling With Assumptions",
+    "shortSummary": "A shelf-packing model shows how stated assumptions, a worked calculation, and a physical trial reveal whether a simple division answers the real question, and how to judge when a model is good enough.",
+    "fullSummary": "A classroom shelf has a usable length of 90 cm and a clearance of 12 cm between the shelf above and the board below. You want to store boxes 7 cm wide and 10 cm tall. The modeling question is how many fit, and the honest answer begins with assumptions rather than arithmetic.\n\nA first model assumes boxes sit in a single row, each takes exactly 7 cm of length, and every box fits under the clearance. Then the count is 90 divided by 7, which is about 12.86, so 12 boxes fit with 6 cm left over. Dividing centimetres by centimetres gives a count of boxes. This model is simple and its assumptions are visible, which matters more than sophistication. A modeler states what is being ignored, here gaps between boxes, box edges, and any need to reach items easily.\n\nNow test the model against a physical trial. Line up 12 real boxes and measure. Twelve nominally seven-centimetre boxes should occupy 84 cm. Measure that row before adding another. If bowed edges bring their average footprint to 7.6 cm, twelve need 91.2 cm and only eleven fit. That discrepancy is model error, not arithmetic error. The division was correct for its assumptions. The assumption of zero gap and exact widths failed. Distinguishing the two lets you revise the appropriate part of the model. Change the calculation to 90 divided by 7.6, using a measured average footprint including bowed sides, giving 11 boxes with 6.4 cm spare.\n\nA tight clearance creates a different failure. A box 10 cm tall fits under 12 cm, but tilting it to slide it in raises its effective height. A student might say “it fits, the numbers say so,” and a trial shows the corner catches. Models answer the question as posed, and posing it well means asking whether insertion, not just resting, is part of the problem.\n\nA criterion for adequacy helps. Ask whether the model's error is smaller than the decision margin. If you need to know whether 11 or 12 boxes fit, a model that could be off by one is not adequate, while a model used to order roughly a dozen is fine. Adequacy is relative to purpose, not absolute.\n\nGive pairs a shelf length, a box width, and a ruler. Ask them to write their assumptions on a card before calculating, then run a trial and record the gap between prediction and result. Post the cards and compare which assumption caused each miss. Compare two reports. “I got 12.” “We measured 11.” “So which assumption was wrong?” The conversation turns from answer-checking to assumption-checking.\n\nThe shelf teaches that a number carries its assumptions with it. State them, test them, and judge the model by the decision it must support.",
+    "coreIdeas": [
+      "Write down every simplifying assumption before dividing, so the calculation's meaning stays visible.",
+      "Compare predictions with a measured trial and classify any gap as model error or arithmetic error.",
+      "Judge a model adequate only when its likely error is smaller than the margin the decision requires."
+    ],
+    "educationConnection": "Pairs receive a shelf length, a box width, and a ruler, write assumptions on a card, predict the count, then measure a real row and discuss which assumption caused any difference.",
+    "relatedConcepts": [
+      "model assumptions",
+      "model validation",
+      "error analysis"
+    ],
+    "sourceUrls": [
+      {
+        "label": "SIAM — Guidelines for Assessment and Instruction in Mathematical Modeling Education, Second Edition",
+        "url": "https://www.siam.org/publications/reports/guidelines-for-assessment-and-instruction-in-mathematical-modeling-education/"
+      },
+      {
+        "label": "SIAM — Teaching Mathematical Modeling to Students",
+        "url": "https://www.siam.org/publications/siam-news/articles/teaching-mathematical-modeling-to-students/"
+      }
+    ],
+    "createdAt": "2026-11-14T08:00:00.000Z"
+  },
+  {
+    "id": "academy-241",
+    "listingIdentifier": "AI Knowledge 121",
+    "slug": "random-forests-and-feature-subsampling",
+    "title": "Random Forests and Feature Subsampling",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "random forests",
+      "bootstrap sampling",
+      "feature subsampling"
+    ],
+    "image": "/images/academy/covers/academy-241-random-forests-and-feature-subsampling.png",
+    "imageAlt": "Two adults compare three diagrams on a sloped display, each linking a different pair of picture symbols to possible outcomes.",
+    "summaryAudio": "/audio/academy/academy-241-random-forests-and-feature-subsampling-summary.m4a",
+    "summaryAudioTitle": "Listen to Random Forests and Feature Subsampling",
+    "shortSummary": "Random forests combine many decision trees, each trained on a bootstrap sample and split on random feature subsets. Averaging reduces variance, and out-of-bag checks give a practical accuracy estimate.",
+    "fullSummary": "A random forest grows many decision trees, and each tree sees a slightly different world. First, the training data are resampled with replacement to form a bootstrap sample of the same size as the original. If a class has 120 students, a bootstrap sample also has 120 rows, but some students appear twice or three times while others are left out. Second, at every split the tree considers only a random subset of candidate features, chosen separately at each node. In scikit-learn's RandomForestClassifier the default max_features is \"sqrt\", so with 16 features each split inspects about 4 of them. Resampling rows and subsampling columns together produce trees whose errors are somewhat decoupled.\n\nCorrelation among trees is the key concern. If every tree saw the same rows and the same dominant feature, all trees would make nearly the same mistakes, and averaging would barely help. Suppose a forest of 101 trees classifies a new example. Ninety trees vote \"high risk\" and eleven vote \"low risk\". A majority vote returns high risk. scikit-learn's classifier instead averages each tree's predicted class probabilities and takes the largest average, which can differ from the majority vote when trees are confident or uncertain in uneven ways. These two rules are not the same and should not be described interchangeably.\n\nMore randomness is not automatically better. Setting max_features very small can leave each split with weak candidates, so individual trees underfit and the forest needs more trees to recover. The balanced setting is found by cross-validation, not assumed. Consider a forest where max_features is 1 and the best predictor is unavailable at the root. Trees may split on noise, and individual predictions may deteriorate enough to outweigh the benefit of averaging across different trees.\n\nOut-of-bag checking uses the rows each tree never saw. With bootstrap=True and oob_score=True, scikit-learn records, for every training row, predictions only from trees whose bootstrap sample excluded that row, then scores those predictions. This gives an accuracy estimate without a separate holdout set, though it is not a substitute for testing on genuinely new data.\n\nGive pairs a small table of 12 hypothetical students with four features and a pass/fail label. Each pair draws a bootstrap sample, marks excluded rows, and at each split rolls a die to choose two candidate features. Build three trees on the board, then compare a majority vote with an averaged-probability prediction for one new student. Ask pairs to explain in writing why their trees disagree and which rows were out-of-bag. Collect the explanations and read two aloud, asking the class to identify where randomness entered and where correlation would have hurt the vote.\n\nTrace one disputed result back through the three trees to see which change in rows or candidate features altered its prediction.",
+    "coreIdeas": [
+      "Draw bootstrap samples with replacement so each tree trains on a different resampled view of the same rows.",
+      "At each split, restrict candidate features to a random subset, controlled by max_features, to decorrelate tree errors.",
+      "Distinguish majority voting from scikit-learn's averaging of predicted class probabilities, and use out-of-bag scores only as an internal estimate."
+    ],
+    "educationConnection": "In pairs, students build three small decision trees by hand from a 12-row table, drawing bootstrap samples and rolling a die to pick two candidate features per split, then compare a majority vote with an averaged-probability prediction and justify the difference.",
+    "relatedConcepts": [
+      "Bootstrap resampling",
+      "Decision tree variance",
+      "Out-of-bag error estimation"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Random forests and other randomized tree ensembles",
+        "url": "https://scikit-learn.org/stable/modules/ensemble.html#random-forests-and-other-randomized-tree-ensembles"
+      },
+      {
+        "label": "scikit-learn — RandomForestClassifier",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html"
+      }
+    ],
+    "createdAt": "2026-11-15T08:00:00.000Z"
+  },
+  {
+    "id": "academy-242",
+    "listingIdentifier": "Educational Theory 121",
+    "slug": "estimation-with-benchmarks",
+    "title": "Estimation With Benchmarks",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "estimation",
+      "benchmarks",
+      "measurement"
+    ],
+    "image": "/images/academy/covers/academy-242-estimation-with-benchmarks.png",
+    "imageAlt": "In a courtyard, a boy holds a blue folder against a wooden bench as his teacher points along the seat and a ruler rests nearby.",
+    "summaryAudio": "/audio/academy/academy-242-estimation-with-benchmarks-summary.m4a",
+    "summaryAudioTitle": "Listen to Estimation With Benchmarks",
+    "shortSummary": "Students estimate a bench length using a known paper length, bound the estimate, then measure and compare. The gap reveals error sources, separating reasoned estimation from guessing or measuring first.",
+    "fullSummary": "A student stands before a bench with no ruler, only a sheet of paper. She knows the paper is about 28 centimeters long, because she measured it once. She lays that known length along the bench in her mind and counts roughly six sheets. Six times 28 gives 168 centimeters. To keep herself honest, she sets bounds. The bench is certainly longer than four sheets, about 112 centimeters, and shorter than eight, about 224 centimeters. Her working estimate of 168 centimeters sits inside that interval. Then she measures with a tape and finds 155 centimeters. The estimate was 13 centimeters high, about 8 percent over the true length. That gap is information. Perhaps her paper-length unit was generous, or she counted a partial sheet as a whole one.\n\nThis is estimation with benchmarks. A benchmark is a length you already know well, such as the width of your thumb or the height of a door handle. You hold that known length against the unknown one and ask how many times it might fit. The estimate is reasoned, not plucked from the air, and it comes with a range you can defend. This differs from guessing, which offers a number with no referent and no range, and from measuring first, which skips the reasoning entirely. The estimate should be committed before the tape appears, so the comparison teaches something.\n\nUnits matter here. Mixing inches and centimeters, or treating a foot as a hand span, corrupts the count. Sources of error include the benchmark itself, the number of repeats, the uneven object, and the eye's judgment at each end. Naming these makes the estimate honest rather than merely close. The choice of benchmark also matters. Estimation works best when the unknown length is a modest multiple of the known one, perhaps two to ten repeats. Ask a child to estimate a corridor using a thumb width and the count becomes unreliable. In that case, switch to a larger benchmark, such as a door or a stride, and say why. Good estimators choose their referent to fit the task.\n\nIn class, give pairs a set of objects and two benchmark cards, then ask them to record the referent, the repeat count and the lower and upper bounds before measuring. Invite dialogue. \"I used my pencil, about 15 centimeters,\" one student might say. \"The shelf looked like five pencils, so about 75 centimeters, and I am sure it is between 60 and 90.\" The partner checks the logic, not the answer. After measuring, the pair writes one sentence about the likely source of error.\n\nThe habit worth building is a calm sequence. Choose a known length, count repeats, set a range, commit an estimate, then measure and compare. Over time, students learn that a thoughtful estimate with a stated range is a respectable result, and that the gap between estimate and measurement is a clue rather than a failure.",
+    "coreIdeas": [
+      "Choose a familiar benchmark length and count how many times it fits before committing an estimate.",
+      "State a lower and upper bound so the estimate is a defensible range rather than a single guess.",
+      "Measure only after estimating, then explain the gap using units, repeat counts, and object shape as sources of error."
+    ],
+    "educationConnection": "Pairs of students record their benchmark, repeat count, and lower and upper bounds on a card before measuring a classroom object, then write one sentence naming the likely source of error.",
+    "relatedConcepts": [
+      "Benchmark units",
+      "Upper and lower bounds",
+      "Measurement error"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Illustrative Mathematics — Grade 2 measurement — Estimate lengths using familiar units",
+        "url": "https://tasks.illustrativemathematics.org/content-standards/2/MD/A/3"
+      },
+      {
+        "label": "Institute of Education Sciences — Teaching Math to Young Children Toolkit",
+        "url": "https://ies.ed.gov/ncee/rel/math-young-children"
+      }
+    ],
+    "createdAt": "2026-11-15T08:00:00.000Z"
+  },
+  {
+    "id": "academy-243",
+    "listingIdentifier": "AI Knowledge 122",
+    "slug": "gradient-boosting-with-residuals",
+    "title": "Gradient Boosting With Residuals",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "gradient boosting",
+      "residual fitting",
+      "regression trees"
+    ],
+    "image": "/images/academy/covers/academy-243-gradient-boosting-with-residuals.png",
+    "imageAlt": "Two people examine a glass-board graph where a short red vertical segment marks the gap between a point on a blue curve and a black line.",
+    "summaryAudio": "/audio/academy/academy-243-gradient-boosting-with-residuals-summary.m4a",
+    "summaryAudioTitle": "Listen to Gradient Boosting With Residuals",
+    "shortSummary": "Gradient boosting builds a prediction step by step, each shallow tree fitting the errors left by the last. A worked example shows how shrinkage controls each small update.",
+    "fullSummary": "Start with a single number for every house, the mean sale price in your training set. If that mean is 200 thousand dollars, a 90 square metre house that actually sold for 260 has a residual of 60. The residual is the gap between the observed target and the current prediction. For squared-error loss, that residual is also the negative gradient of the loss with respect to the prediction, up to a conventional factor of two. Fitting a model to residuals is therefore a gradient step in function space.\n\nFit a shallow regression tree, perhaps depth two, to all the residuals rather than to the prices. This tree might learn that larger homes tend to have positive residuals and predict 40 for our 90 square metre house. With a learning rate of 0.1, the update is 0.1 times 40, or 4. The new prediction becomes 204. The same tree adds a negative adjustment where residuals were negative, so a 50 square metre house with a residual of minus 30 might receive an update of 0.1 times minus 25, or minus 2.5, lowering its prediction to 197.5. Notice the tree never sees 260 directly, only the 60 it must explain.\n\nShrinkage keeps each step modest, so many small trees can combine into a flexible curve without any single tree dominating. After the first update, the 90 square metre house still has a residual of 56, so the next tree has fresh work to do. Repeating this over dozens or hundreds of rounds slowly closes the gap. If you set the learning rate to 0.1 and run twenty rounds, each contribution is reduced, although the sequence may move upward or downward, and each tree contributes a fraction of its fitted value.\n\nContrast this with fitting many independent trees to the prices and averaging them. Each independent tree sees the full target and they combine in parallel, like a committee voting at once. The sequence matters. Tree two is fitted to what tree one and the mean left unexplained, tree three to what remains after that, and so on. The trees are deliberately weak and dependent on their predecessors.\n\nThe neat statement that residuals equal negative gradients holds for squared-error regression. With other losses, such as absolute error, the quantity fitted is a different gradient, and the simple residual arithmetic no longer applies. Also, a very small learning rate needs more trees to travel the same distance, while a large one can overshoot. Shrinkage controls pace, not a guarantee of accuracy.\n\nIn class, give pairs a small table of areas and prices and ask them to compute the mean, then residuals, then fit a one-split stump by hand. Have them apply a learning rate of 0.1 and write the new predictions beside the old. Ask each pair to explain in one sentence why their second tree used residuals instead of prices. Post the sentences and compare wording. The visible arithmetic and the written explanations show whether students see boosting as a sequence of corrections rather than a crowd of independent opinions.",
+    "coreIdeas": [
+      "Start a squared-error regression model at the mean target value and compute each case's residual as actual minus predicted.",
+      "Fit each successive shallow tree to the current residuals, then add only a shrunken fraction of its output to the running prediction.",
+      "Distinguish boosting from bagging by noting that each new tree depends on the errors of the previous ensemble rather than being fitted independently."
+    ],
+    "educationConnection": "Pairs compute a mean prediction, residuals and a hand-built stump on a small price table, apply a 0.1 learning rate, then write one sentence explaining why the second tree fitted residuals.",
+    "relatedConcepts": [
+      "learning rate",
+      "decision stump",
+      "loss function gradient"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — GradientBoostingRegressor",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html"
+      },
+      {
+        "label": "scikit-learn — Gradient Boosting regression",
+        "url": "https://scikit-learn.org/stable/auto_examples/ensemble/plot_gradient_boosting_regression.html"
+      }
+    ],
+    "createdAt": "2026-11-16T08:00:00.000Z"
+  },
+  {
+    "id": "academy-244",
+    "listingIdentifier": "Educational Theory 122",
+    "slug": "reasoning-about-variability-in-data",
+    "title": "Reasoning About Variability in Data",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "statistical variability",
+      "spread versus center",
+      "measurement uncertainty"
+    ],
+    "image": "/images/academy/covers/academy-244-reasoning-about-variability-in-data.png",
+    "imageAlt": "A pupil positions a wooden car on a ramp as a teacher and classmate watch, with two marked paper strips on the floor.",
+    "summaryAudio": "/audio/academy/academy-244-reasoning-about-variability-in-data-summary.m4a",
+    "summaryAudioTitle": "Listen to Reasoning About Variability in Data",
+    "shortSummary": "Two toy-car distance lists can share a mean yet differ in spread. This lesson shows teachers how to read variability, connect it cautiously to friction and launch, and separate the spread of observations from uncertainty in an average.",
+    "fullSummary": "Two groups of students roll toy cars down a ramp and record how far each car travels in centimetres. Group A gets 48, 50, 52, 50, 50. Group B gets 30, 45, 55, 60, 60. Both lists sum to 250, so both have a mean of 50 cm. The center is identical. The spread is not. In Group A the values cluster tightly near 50, while in Group B they range from 30 to 60, a much wider band. A mean alone hides this difference, and that is exactly why we teach students to describe a distribution by its center, spread, and shape together.\n\nA simple way to make spread visible is the range. Group A has a range of 52 minus 48, or 4 cm. Group B has a range of 60 minus 30, or 30 cm. The range is easy but sensitive to a single extreme value, so a teacher might also ask students to notice how many values sit close to the mean. In Group A, every value is within 2 cm of 50. In Group B, the shortest run sits 20 cm below the mean and the two longest sit 10 cm above it. Same center, very different story about consistency.\n\nNow consider interpretation. Students often want to say Group B's car had more friction or was launched badly. The plot supports a narrower claim. It shows that distances varied more. Plausible contributors include friction differences along the floor, uneven launches, a tilted ramp, or measurement choices such as where the car's front edge is read. The data do not tell us which. Inferring a cause from a plot alone oversteps the evidence. Careful language sounds like the larger spread is consistent with several possible sources, and we would need a controlled test to narrow them.\n\nVariability of observations is not the same as uncertainty of an average. The spread in Group B describes how individual rolls differed. The uncertainty of its mean describes how precisely we have pinned down the typical distance, and with only five rolls that estimate is shaky. A tight list can still come from a biased procedure, and a wide list can still give a reasonably stable mean if enough rolls are taken. Keep the two ideas separate in discussion.\n\nGive pairs both lists and ask them to write one sentence comparing the groups, then a second sentence about what they cannot conclude. Post the sentences and sort them into supported by the data and goes beyond the data. Listen for phrases such as about the same on average and more spread out. Ask one student to explain why equal means do not imply equal consistency. The written sentences become a record of student thinking that you and the class can examine together.",
+    "coreIdeas": [
+      "Two data sets with the same mean can have very different spread, so always describe center and spread together.",
+      "The range is a quick spread measure but is sensitive to a single extreme value, so pair it with a look at how values cluster near the mean.",
+      "A wider spread is consistent with several possible sources such as friction, launch, and measurement, and a plot alone cannot identify which cause is responsible."
+    ],
+    "educationConnection": "Pairs of students compare two five-value toy-car distance lists with equal means, write one data-supported sentence and one sentence about what cannot be concluded, then the class sorts the sentences into supported and beyond-the-data categories.",
+    "relatedConcepts": [
+      "mean",
+      "range",
+      "uncertainty of an average"
+    ],
+    "sourceUrls": [
+      {
+        "label": "American Statistical Association — Pre-K–12 Guidelines for Assessment and Instruction in Statistics Education II",
+        "url": "https://www.amstat.org/docs/default-source/amstat-documents/gaiseiiprek-12_full.pdf"
+      },
+      {
+        "label": "Illustrative Mathematics — Grade 6 statistics — Describing distributions",
+        "url": "https://tasks.illustrativemathematics.org/content-standards/6/SP/A/2"
+      }
+    ],
+    "createdAt": "2026-11-16T08:00:00.000Z"
+  },
+  {
+    "id": "academy-245",
+    "listingIdentifier": "AI Knowledge 123",
+    "slug": "histogram-based-gradient-boosting",
+    "title": "Histogram-Based Gradient Boosting",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "gradient boosting",
+      "feature binning",
+      "decision trees"
+    ],
+    "image": "/images/academy/covers/academy-245-histogram-based-gradient-boosting.png",
+    "imageAlt": "An apprentice places a thermometer card between illustrated temperature ranges on a greenhouse control panel as her instructor watches.",
+    "summaryAudio": "/audio/academy/academy-245-histogram-based-gradient-boosting-summary.m4a",
+    "summaryAudioTitle": "Listen to Histogram-Based Gradient Boosting",
+    "shortSummary": "Histogram-based gradient boosting groups numerical feature values into bins once, then searches only bin boundaries as split candidates. This speeds fitting on larger samples while possibly merging distinctions that finer thresholds would preserve.",
+    "fullSummary": "A greenhouse fan switches on somewhere between two recorded temperatures. A decision tree looking for a cut in the data might test dozens of candidate thresholds around that transition. With hundreds of thousands of readings from many sensors, examining separate candidate values at every split takes work. Histogram-based gradient boosting groups readings into bins so that the tree can compare a shorter list of candidates. The choice affects which temperature differences the model can see.\n\nStart with four training readings of 18, 19, 27 and 28 degrees Celsius. Imagine putting the first two in one bin and the last two in another, separated by a threshold of 23 degrees. A tree working with those two bin identifiers can separate the cool pair from the warm pair. It cannot use that feature to distinguish 18 degrees from 19. This matters if the fan was off at 18 and on at 19. A different feature might still help predict the switch. The lost distinction concerns the temperature column.\n\nThe midpoint of a bin has a different role from a prediction. Both 18 and 19 follow the same branch at this split. If they reach the same leaf, their contribution from that tree is the value learned for the leaf. The model does not report a predicted temperature of 18.5. In the fan example the task is to predict an operating state, and the incoming temperature is one piece of evidence about it.\n\nSome classroom histograms have equal-width bars. A learning algorithm can choose its cut points differently. When a numerical feature has many distinct values, scikit-learn’s histogram-based boosting can use quantiles of the training observations to set boundaries. Regions with many observations may have narrow bins and a sparse region may occupy a wide one. When the feature has sufficiently few distinct values, the bins can preserve the individual levels. Dividing the observed range by the maximum bin count would therefore be a poor way to infer the actual boundaries.\n\nGive students a short, ordered list of sensor readings and a card showing whether the fan was running at each reading. Before using the state labels, have them choose three temperature bins. Then reveal the states and ask them to find two readings from different states that their bins have grouped together. Let them add a boundary, but insist that they write down its position before opening a second envelope of observations.\n\nOn the second set, compare the two classifications and tally errors near the changed boundary. One extra cut may recover an important distinction, or it may fit a single erratic reading. The original reason to bin was to spend less time searching many nearly identical values. The learners’ error counts now tell them what that saving cost on observations their cut points had never seen.",
+    "coreIdeas": [
+      "Binning sorts and groups each numerical feature once, so split search considers only bin edges rather than every observed value.",
+      "A bin edge is a candidate threshold, while leaf predictions come from training targets, so binning is not midpoint prediction.",
+      "Coarser bins speed fitting but can merge nearby values whose different outcomes the model would otherwise separate."
+    ],
+    "educationConnection": "Students use numbered cards for sensor readings, mark bin edges, list testable thresholds, and write about a merged distinction to make their reasoning visible.",
+    "relatedConcepts": [
+      "decision tree split search",
+      "quantile binning",
+      "held-out validation"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Histogram-Based Gradient Boosting",
+        "url": "https://scikit-learn.org/stable/modules/ensemble.html#histogram-based-gradient-boosting"
+      },
+      {
+        "label": "scikit-learn — HistGradientBoostingRegressor",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html"
+      }
+    ],
+    "createdAt": "2026-11-17T08:00:00.000Z"
+  },
+  {
+    "id": "academy-246",
+    "listingIdentifier": "Educational Theory 123",
+    "slug": "scientific-models-as-revisable-explanations",
+    "title": "Scientific Models as Revisable Explanations",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "scientific models",
+      "evidence and revision",
+      "classroom inquiry"
+    ],
+    "image": "/images/academy/covers/academy-246-scientific-models-as-revisable-explanations.png",
+    "imageAlt": "A teacher points along a water channel in damp sand while a pupil sketches its curving path on paper.",
+    "summaryAudio": "/audio/academy/academy-246-scientific-models-as-revisable-explanations-summary.m4a",
+    "summaryAudioTitle": "Listen to Scientific Models as Revisable Explanations",
+    "shortSummary": "A sand-tray model shows how a scientific explanation makes a testable prediction, meets an unexpected observation, and gets revised after measurement, then earns trust by forecasting something new.",
+    "fullSummary": "A scientific model is a simplified explanation built to do a job, such as predicting where water will flow. In a hypothetical classroom, students build a shallow sand tray with a slope of about 5 degrees and a narrow channel pressed into it. Their diagram marks that channel as the fastest route. The model predicts that 200 millilitres of dyed water poured at the top will reach the lower edge mainly through the channel within about 20 seconds. This is a claim about flow, and it can be checked.\n\nWhen the students pour the water, most of it spreads sideways and exits along a broad front near the middle of the tray, not down the channel. The observation conflicts with the prediction. One student suggests, \"The channel is narrow, so the water piles up and spills over the sides before it can get far.\" That reasoning treats the channel as a bottleneck. It is a real hypothesis, and the class can examine it.\n\nStudents time the front’s arrival at marks 10, 20 and 30 centimetres downslope. Its wet width grows from about three centimetres near the top to nine midway. Those measurements locate the spreading, but several explanations remain possible. The channel may lack capacity for the incoming flow. A patch of tightly packed sand might also redirect water. The teacher asks the group to add the channel’s width and a possible spill path to its sketch, and to decide which observation would distinguish its explanation from the alternative.\n\nTo evaluate the proposed change, students build another tray of the same slope and packing, and widen the channel while keeping its depth and water delivery rate as similar as possible. They draw the expected wet area before the pour. More water staying inside the channel would support the capacity explanation. If the water still spreads out at exactly the same patch, the group has a reason to inspect that patch rather than widening the channel again.\n\nA visitor following the demonstration needs a different diagram from someone trying to calculate how much water can pass through the channel. A quick sketch for a visitor may show only the main channel, while a flood-risk study needs width, depth and flow rate. Neither model is simply wrong. Each is fit for its purpose, and the sketch becomes misleading only when someone asks it to predict timing.\n\nAsk pairs to write their prediction, sketch the expected path, and label one assumption. After testing, have them mark the exact place where observation and model disagree, then write one sentence naming the relationship they would revise. Collect these sentences and read a few aloud. Keep the first and second diagrams side by side so another group can point to the observation that motivated each change.",
+    "coreIdeas": [
+      "Students should state a model's prediction in measurable terms so observation can confirm or challenge it.",
+      "Revision works best when learners change one specific relationship and then test a fresh forecast.",
+      "Different models can be justified by different purposes, so fit for purpose matters more than a single correct diagram."
+    ],
+    "educationConnection": "In a sand-tray or stream-table lesson, pairs record a flow prediction with a time in seconds, sketch the expected path, test it, then label the exact disagreement and revise one relationship before forecasting again.",
+    "relatedConcepts": [
+      "Model revision",
+      "Prediction and evidence",
+      "Fit for purpose"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Research Council — A Framework for K–12 Science Education, Chapter 3 — Scientific and Engineering Practices",
+        "url": "https://www.nationalacademies.org/read/13165/chapter/7"
+      },
+      {
+        "label": "Next Generation Science Standards — Appendix F — Science and Engineering Practices",
+        "url": "https://www.nextgenscience.org/sites/ngss/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf"
+      }
+    ],
+    "createdAt": "2026-11-17T08:00:00.000Z"
+  },
+  {
+    "id": "academy-247",
+    "listingIdentifier": "AI Knowledge 124",
+    "slug": "anomaly-detection-with-isolation-forests",
+    "title": "Anomaly Detection With Isolation Forests",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "anomaly detection",
+      "isolation forest",
+      "data literacy"
+    ],
+    "image": "/images/academy/covers/academy-247-anomaly-detection-with-isolation-forests.png",
+    "imageAlt": "A learner checks a sensor on a sunny greenhouse window while an instructor gestures beside a plot with an isolated mark.",
+    "summaryAudio": "/audio/academy/academy-247-anomaly-detection-with-isolation-forests-summary.m4a",
+    "summaryAudioTitle": "Listen to Anomaly Detection With Isolation Forests",
+    "shortSummary": "An Isolation Forest flags unusual data points by how quickly random splits separate them. A greenhouse sensor example shows why rare points still need human context checks.",
+    "fullSummary": "A greenhouse sensor records temperature and relative humidity every minute. Most afternoons the readings cluster near 22 °C and 65 percent, but one row shows 41 °C and 88 percent. An Isolation Forest can flag that row without any labels or rules. The method builds many random decision trees. Each tree starts with all the data and repeatedly picks one feature at random, then picks a random split value between that feature's minimum and maximum. The data are divided into two groups, and the process continues until every point sits alone in its own leaf. The number of splits needed to isolate a point is its path length. A point far from the crowd often gets separated after one or two splits. A point inside a dense cluster needs many splits before it stands alone. Averaging path lengths over many trees, a short average path signals a potentially unusual point, while a long average path suggests a typical one.\n\nIn the greenhouse example, a split on temperature near 30 °C might isolate the 41 °C reading immediately. A reading of 23 °C and 66 percent humidity sits inside the crowd and needs many splits. The forest therefore assigns the hot, humid row a lower normality score. This row is unusual relative to the training data, not automatically wrong. Rare does not equal erroneous. The 41 °C reading could be a genuine heat spike, a sensor placed near a heater, or a calibration drift. A short path length is a prompt for a contextual check, not a verdict. Ask whether the reading matches neighboring timestamps, whether other sensors agree, and whether maintenance records explain it. Without that check, a real event might be discarded as noise.\n\nThe method has limits. In dense regions, ordinary variation can look isolated because random splits happen to fall awkwardly. In uneven subsets, a sparse but legitimate group may produce short paths and be flagged repeatedly. With many features, random splits may rarely choose the informative ones, so results vary between runs. No Isolation Forest finds every anomaly, and none proves a point is faulty. The model only identifies points that are easy to isolate under random partitioning. A teacher can demonstrate this with a simple classroom task. Give students twenty hypothetical sensor rows on cards. Ask pairs to draw three random split lines, record how many cuts isolate each row, and write a one-sentence justification beside any flagged row. Post the cards on a wall and compare which rows different pairs flagged. Discuss why the same row received different path lengths and what extra information would settle the question. The written justifications reveal whether students treat shortness as evidence or as a question.\n\nTeachers can extend this by asking students to add a third feature, such as light level in lux, and rerun their splits. Some rows that looked isolated in two dimensions may join a broader group. This shows how feature choice shapes results and why documenting the data range matters. Keep the focus on careful questioning rather than on finding a single correct list of anomalies. The Isolation Forest does not replace human judgment. It narrows the search to rows that deserve a second look, and the second look is where the real work begins.",
+    "coreIdeas": [
+      "An Isolation Forest isolates points through random feature and split threshold selections, then averages path lengths across many trees.",
+      "A short average path length signals a potentially unusual point, but rare does not equal erroneous, so contextual checks are essential.",
+      "Dense or uneven data can produce misleading short paths, and no model finds every anomaly or proves a point is faulty."
+    ],
+    "educationConnection": "Students use twenty hypothetical sensor cards, draw three random split lines, record path lengths, and write justifications for flagged rows before a class comparison.",
+    "relatedConcepts": [
+      "outlier detection",
+      "random partitioning",
+      "path length"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Isolation Forest",
+        "url": "https://scikit-learn.org/stable/modules/outlier_detection.html#isolation-forest"
+      },
+      {
+        "label": "scikit-learn — IsolationForest example",
+        "url": "https://scikit-learn.org/stable/auto_examples/ensemble/plot_isolation_forest.html"
+      }
+    ],
+    "createdAt": "2026-11-18T08:00:00.000Z"
+  },
+  {
+    "id": "academy-248",
+    "listingIdentifier": "Educational Theory 124",
+    "slug": "designing-fair-comparisons-in-science",
+    "title": "Designing Fair Comparisons in Science",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "fair tests",
+      "variables",
+      "measurement"
+    ],
+    "image": "/images/academy/covers/academy-248-designing-fair-comparisons-in-science.png",
+    "imageAlt": "A pupil positions a washer on a flat paper bridge while her teacher watches beside a folded paper bridge on matching supports.",
+    "summaryAudio": "/audio/academy/academy-248-designing-fair-comparisons-in-science-summary.m4a",
+    "summaryAudioTitle": "Listen to Designing Fair Comparisons in Science",
+    "shortSummary": "A fair comparison changes one factor at a time and holds the rest constant. This lesson uses paper bridges to show why repeated trials reveal variation and what a single comparison can and cannot support.",
+    "fullSummary": "A fair comparison answers one question at a time. Suppose a class asks whether folding a paper bridge makes it hold more weight. The span stays identical at 20 cm, the paper is the same brand and weight (80 g/m² copier paper), and each sheet is cut to 30 cm by 21 cm. One bridge stays flat. A second gets three equal accordion folds across its width. A third gets six. Weight is added at the midpoint of the span, one 20 g washer at a time, until the bridge touches the table. The measurement recorded is the total mass in grams at that moment. Each design is built afresh five times. The fold lines run along the span in both folded designs, and the mass added at first contact is recorded as the failure load.\n\nWhy so much specification? Change the span and the folds together and you cannot tell which caused a difference in strength. The span alters the bending moment, and the folds alter stiffness. When two factors move at once, attribution collapses. A stronger result might belong to either factor or to their interaction. Holding the span, paper and loading point constant lets the fold count carry the explanation.\n\nRepeats matter because paper is variable. Five trials of the same flat bridge might give 60 g, 80 g, 60 g, 100 g and 80 g. The average is 76 g, but the range is 40 g. Some of that variation could come from small differences between builds or in how the weight was positioned. Reporting only the best trial would mislead. A sensible summary gives the average and the range, so readers can see both the typical load and how the values varied within a design.\n\nA single comparison supports a limited claim. If the six-fold bridge averaged 220 g and the flat one 76 g under identical conditions, you can say that in this setup the folded design first touched the table at a greater applied load. You cannot claim folding always helps, that the result transfers to heavier paper, or that six folds beat three without that comparison. One comparison is a foothold, not a verdict.\n\nExamine the supports before drawing a conclusion. If folding also shortens the effective span, the two changes are entangled, and the honest response is to redesign the test or to describe the comparison as confounded rather than to attribute the result to folds alone.\n\nAsk pairs to write their plan on a card before testing. Circulate and ask, \"What did you change, and what did you hold?\" Have them predict the spread across five trials. After testing, students annotate their cards with what the data can and cannot support. A short dialogue helps. \"Our folded bridge won.\" \"Won compared with what, and how many times?\" The cards and annotations show whether students grasp control of variables, repetition and the limits of inference.",
+    "coreIdeas": [
+      "Keep the span, material and loading point consistent while comparing the fold designs.",
+      "Run several trials with fresh materials and report both the average and the range, because variation between trials sets the scale for judging a real difference.",
+      "State claims at the strength the data allow, treating one comparison as a limited foothold rather than proof."
+    ],
+    "educationConnection": "Students plan paper-bridge tests on planning cards, predict trial spread, then annotate results with claims the data support and claims it does not.",
+    "relatedConcepts": [
+      "Control of variables",
+      "Measurement error and variation",
+      "Evidence-based inference"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Research Council — A Framework for K–12 Science Education, Chapter 3 — Scientific and Engineering Practices",
+        "url": "https://www.nationalacademies.org/read/13165/chapter/7"
+      },
+      {
+        "label": "Next Generation Science Standards — Appendix F — Science and Engineering Practices",
+        "url": "https://www.nextgenscience.org/sites/ngss/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf"
+      }
+    ],
+    "createdAt": "2026-11-18T08:00:00.000Z"
+  },
+  {
+    "id": "academy-249",
+    "listingIdentifier": "AI Knowledge 125",
+    "slug": "mixture-models-and-soft-cluster-membership",
+    "title": "Mixture Models and Soft Cluster Membership",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "mixture models",
+      "soft clustering",
+      "posterior responsibility"
+    ],
+    "image": "/images/academy/covers/academy-249-mixture-models-and-soft-cluster-membership.png",
+    "imageAlt": "Beside a beetle specimen, a learner points at two overlapping bell curves on a card held by the instructor.",
+    "summaryAudio": "/audio/academy/academy-249-mixture-models-and-soft-cluster-membership-summary.m4a",
+    "summaryAudioTitle": "Listen to Mixture Models and Soft Cluster Membership",
+    "shortSummary": "Mixture models assign each data point a probability of belonging to each component rather than a fixed label. A 0.55/0.45 responsibility is a conditional statement given the fitted model, not evidence that two real categories exist.",
+    "fullSummary": "A field ecologist measures the shell length of every beetle in a woodland sample and plots the values. The histogram shows one broad hump with a slight shoulder, a shape that could arise from two overlapping groups or simply from natural variation in one group. A mixture model treats the data as if generated by a finite number of component distributions, often Gaussians, each with its own weight, mean and covariance. Fitting estimates those parameters, and the model then reports for each point a posterior responsibility, or the probability that the point came from each component, given the fitted parameters.\n\nSuppose that for a particular beetle the two fitted components give weighted densities of 0.11 and 0.09 in the same units. Each value already combines the component’s share of the mixture and its density at that shell length. Their sum is 0.20. Dividing the first value by that sum gives a responsibility of 0.55. Dividing the second gives 0.45. The model gives the first component a slight edge. Reporting only its name would discard how closely the two components compete for this observation.\n\nResponsibility is a joint product of all three parameter types. Change the covariance and the split shifts. Change the weight and the balance moves again, since the weight multiplies the density directly. A soft label carries the imprint of the entire fitted model rather than a property of the point alone. Reporting the full pair keeps that information visible. A point far into the overlap of two components with nearly equal means can hover near 0.5 each, and small changes in the fitted covariance can flip the ordering. Reporting only the hard label from a predict step hides this fragility.\n\nA clean 0.55/0.45 split does not prove that two biological species are present. The components are modelling constructs chosen to describe the density. A single skewed distribution can sometimes be approximated by two Gaussians, and the responsibilities would still appear. The model supplies probabilities conditional on its assumptions, and those assumptions deserve the same scrutiny as the numbers.\n\nIn a classroom, give pairs of students a small table of lengths and a printed set of component parameters. Ask them to compute responsibilities for three points, showing the weight-times-density step, and to write a one-sentence claim about each. Then hand them a revised covariance and ask which claims survive. Displaying the before-and-after sentences lets the class compare how interpretations shift when the model changes, including where they overreach from probability to proof of categories.\n\nFinish by asking what evidence would be needed to defend real groups, such as independent measurements that align with the components. Students who can say precisely what 0.55 means, and what it does not, are reading the output honestly.",
+    "coreIdeas": [
+      "Compute posterior responsibilities by multiplying each component's weight by its density at the point, then normalising across components.",
+      "Show students that changing a component's covariance or weight alters responsibilities, so a soft label reflects the whole fitted model.",
+      "Ask learners to state responsibilities as conditional claims and to flag when a hard label would misrepresent genuine overlap."
+    ],
+    "educationConnection": "In a statistics or data literacy lesson, pairs of students receive a small table of hypothetical measurements plus two sets of component parameters, compute responsibilities for three points, and compare their written interpretations before and after the covariance changes.",
+    "relatedConcepts": [
+      "Expectation-maximization",
+      "Gaussian mixture model",
+      "Hard versus soft clustering"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Gaussian mixture models",
+        "url": "https://scikit-learn.org/stable/modules/mixture.html"
+      },
+      {
+        "label": "scikit-learn — GaussianMixture",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.mixture.GaussianMixture.html"
+      }
+    ],
+    "createdAt": "2026-11-19T08:00:00.000Z"
+  },
+  {
+    "id": "academy-250",
+    "listingIdentifier": "Educational Theory 125",
+    "slug": "mechanistic-explanations-in-science",
+    "title": "Mechanistic Explanations in Science",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "mechanistic explanation",
+      "cause and effect",
+      "evidence-based models"
+    ],
+    "image": "/images/academy/covers/academy-250-mechanistic-explanations-in-science.png",
+    "imageAlt": "A bicycle instructor steadies a front wheel as an apprentice works the brake lever and looks down at the rim brake.",
+    "summaryAudio": "/audio/academy/academy-250-mechanistic-explanations-in-science-summary.m4a",
+    "summaryAudioTitle": "Listen to Mechanistic Explanations in Science",
+    "shortSummary": "A cable bicycle brake shows how scientists build mechanistic explanations: a sequence of linked events, a causal claim, and a testable prediction. Students learn to separate what happens from why it happens.",
+    "fullSummary": "Squeeze a bicycle brake lever and a sequence unfolds. The hand pulls the lever, the lever draws a steel cable, the cable tightens the brake arms, the arms pivot, and the rubber pads press against the metal rim of the wheel. The wheel slows and the bicycle stops. That list of events in time is a sequence. A mechanistic explanation goes further. It claims that each step causes the next, and it names the process that does the work. Here the process is friction between the pad and the rim. The pad presses on the rim, the surfaces resist sliding past each other, and that resistance produces a retarding torque on the rotating wheel.\n\nA useful explanation also yields an observable prediction. If the mechanism is correct, then pressing harder should increase the normal force between pad and rim, and the wheel should slow more quickly. A teacher can state this as a testable claim. With the same starting speed, a firmer squeeze will shorten the time needed to stop. The prediction is not the explanation. It is a consequence that can be checked.\n\nA subtlety matters here. It is tempting to say that friction always opposes motion. That sentence is too broad. Friction opposes relative sliding at the contact surface. Static friction can hold a wheel still or even drive a bicycle forward when the tyre grips the road. On the rim, the pad and rim slide against each other, so the friction direction is set by that sliding. Change the situation and the direction of the friction force can change. Precision protects the explanation.\n\nA safe classroom test uses a bicycle wheel mounted on a stand, not a moving bicycle. Students spin the wheel by hand, then press a brake pad against the rim with a spring scale and observe how long the wheel takes to stop. They record the scale reading in newtons and the stopping time in seconds. A simple table lets them compare a light press with a firm press. The aim is to make the mechanism explicit, not to prove a law. Students sketch the sequence, label the causal links with arrows, and write one prediction before testing.\n\nDialogue can help. A student says, \"The pad touches the rim, so the wheel slows.\" A partner replies, \"Touching alone is not enough. What does the contact do?\" The first student revises the explanation. \"The pad presses and friction resists the sliding, which slows the rim.\" The revision shows the difference between sequence and cause.\n\nTeachers can ask students to sort statements under the headings sequence, causal link and prediction. Statements such as \"the cable tightens\" and \"the pads press\" belong in sequence. \"Friction at the rim slows the wheel\" is a causal link. \"A firmer press shortens stopping time\" is a prediction. This sorting task reveals whether students connect events or merely list them, and it gives the teacher a clear window into their thinking before the next lesson.",
+    "coreIdeas": [
+      "Students should distinguish a chronological sequence of events from a causal claim that names the process linking each step.",
+      "A mechanistic explanation generates observable predictions that can be tested with measurements such as force in newtons and time in seconds.",
+      "Statements about friction must specify the surfaces and relative sliding rather than assuming friction always opposes motion."
+    ],
+    "educationConnection": "In a science lesson, students mount a bicycle wheel on a stand, press a pad against the rim with a spring scale, and record stopping times for different forces. They then sort their written statements into sequence, causal link, and prediction columns.",
+    "relatedConcepts": [
+      "Cause and effect",
+      "Scientific models",
+      "Evidence-based argumentation"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Research Council — A Framework for K–12 Science Education, Chapter 3 — Scientific and Engineering Practices",
+        "url": "https://www.nationalacademies.org/read/13165/chapter/7"
+      },
+      {
+        "label": "Next Generation Science Standards — Appendix G — Crosscutting Concepts",
+        "url": "https://www.nextgenscience.org/sites/ngss/files/Appendix%20G%20-%20Crosscutting%20Concepts%20FINAL.edited.pdf"
+      }
+    ],
+    "createdAt": "2026-11-19T08:00:00.000Z"
   }
 ];

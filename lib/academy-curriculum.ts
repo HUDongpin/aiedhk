@@ -130,6 +130,15 @@ const aiTopics = [
   ["support-vector-machines-and-margins", "Support Vector Machines and Margins"],
   ["kernel-methods-and-nonlinear-boundaries", "Kernel Methods and Nonlinear Boundaries"],
   ["naive-bayes-for-document-classification", "Naive Bayes for Document Classification"],
+  ["bag-of-words-and-term-weighting", "Bag-of-Words and Term Weighting"],
+  ["permutation-importance", "Permutation Importance"],
+  ["partial-dependence-plots", "Partial Dependence Plots"],
+  ["cost-complexity-pruning-for-decision-trees", "Cost-Complexity Pruning for Decision Trees"],
+  ["random-forests-and-feature-subsampling", "Random Forests and Feature Subsampling"],
+  ["gradient-boosting-with-residuals", "Gradient Boosting With Residuals"],
+  ["histogram-based-gradient-boosting", "Histogram-Based Gradient Boosting"],
+  ["anomaly-detection-with-isolation-forests", "Anomaly Detection With Isolation Forests"],
+  ["mixture-models-and-soft-cluster-membership", "Mixture Models and Soft Cluster Membership"],
 ] as const;
 
 const theoryTopics = [
@@ -249,6 +258,15 @@ const theoryTopics = [
   ["sentence-combining-for-young-writers", "Sentence Combining for Young Writers"],
   ["planning-and-revising-a-first-draft", "Planning and Revising a First Draft"],
   ["teacher-think-alouds-during-reading", "Teacher Think-Alouds During Reading"],
+  ["fraction-magnitude-on-the-number-line", "Fraction Magnitude on the Number Line"],
+  ["unitizing-and-place-value", "Unitizing and Place Value"],
+  ["relational-understanding-of-the-equals-sign", "Relational Understanding of the Equals Sign"],
+  ["mathematical-modeling-with-assumptions", "Mathematical Modeling With Assumptions"],
+  ["estimation-with-benchmarks", "Estimation With Benchmarks"],
+  ["reasoning-about-variability-in-data", "Reasoning About Variability in Data"],
+  ["scientific-models-as-revisable-explanations", "Scientific Models as Revisable Explanations"],
+  ["designing-fair-comparisons-in-science", "Designing Fair Comparisons in Science"],
+  ["mechanistic-explanations-in-science", "Mechanistic Explanations in Science"],
 ] as const;
 
 const explicitLaunchLevels: Record<string, AcademyLevel> = {

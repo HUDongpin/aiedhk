@@ -16,9 +16,9 @@ test("Academy August–October releases preserve contiguous daily pairs and stab
   const lessons = releaseLessons();
   assert.equal(lessons.length, 126, "all 63 daily pairs must be published");
   const all = getAcademyLessons("en");
-  assert.equal(all.length, 250, "all prior lessons and the daily pairs through November 19 must remain available");
+  assert.equal(all.length, 268, "all prior lessons and the daily pairs through November 28 must remain available");
   for (const track of ["ai-knowledge", "educational-theory"]) {
-    assert.equal(all.filter((lesson) => lesson.track === track).length, 125);
+    assert.equal(all.filter((lesson) => lesson.track === track).length, 134);
     assert.equal(lessons.filter((lesson) => lesson.track === track).length, 63);
   }
   assert.equal(lessons.length % 2, 0, "no day may publish only one track");
@@ -47,7 +47,7 @@ test("Academy releases since October 24 continue both track sequences through th
   const latest = getAcademyLessons("en")
     .filter((lesson) => Number(lesson.id.slice(8)) >= 197)
     .sort((a, b) => a.id.localeCompare(b.id));
-  assert.equal(latest.length, 54);
+  assert.equal(latest.length, 72);
 
   for (let index = 0; index < latest.length; index += 1) {
     const lesson = latest[index];

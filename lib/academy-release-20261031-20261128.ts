@@ -1640,5 +1640,743 @@ export const academyAutumn2026: AcademyLesson[] = [
       }
     ],
     "createdAt": "2026-11-19T08:00:00.000Z"
+  },
+  {
+    "id": "academy-251",
+    "listingIdentifier": "AI Knowledge 126",
+    "slug": "hierarchical-clustering-and-dendrograms",
+    "title": "Hierarchical Clustering and Dendrograms",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "Hierarchical clustering",
+      "Linkage rules",
+      "Dendrograms"
+    ],
+    "image": "/images/academy/covers/academy-251-hierarchical-clustering-and-dendrograms.png",
+    "imageAlt": "An instructor compares two pressed leaves while a learner points to a branch on a dendrogram beside three leaf specimens.",
+    "summaryAudio": "/audio/academy/academy-251-hierarchical-clustering-and-dendrograms-summary.m4a",
+    "summaryAudioTitle": "Listen to Hierarchical Clustering and Dendrograms",
+    "shortSummary": "Hierarchical clustering groups items by repeatedly merging the closest pair, and a dendrogram shows each merge as a branch with a height. Linkage choice and cut height decide the clusters you read.",
+    "fullSummary": "Hierarchical clustering builds a family tree of groups. In the common bottom-up version, every item starts alone. The method repeatedly merges the two closest clusters until one cluster holds everything. A dendrogram draws this history as a branching diagram. Each leaf is one item. Each join, called a merge, sits at a height equal to the distance between the clusters that were combined. Low joins mean similar items. High joins mean the groups being fused are quite different. The tree records order of merging, not ancestry.\n\nPlace four leaf samples on a line according to one chosen measurement, using arbitrary scaled units. Their positions are 0.0 for A, 0.2 for B, 1.1 for C and 1.4 for D. Use single linkage, which measures the distance between two clusters by the closest pair across them. A joins B at 0.2. C joins D at 0.3. The nearest members across the remaining two clusters are B and C, 0.9 units apart, so the final join is at height 0.9. The numbers explain the drawing without suggesting that the four leaves are related by descent.\n\nLinkage choice changes the heights and sometimes the shape. Single linkage merges based on the closest pair of points across two clusters. Complete linkage uses the farthest pair. Average linkage uses the mean distance. Ward's method merges the pair that increases within-cluster variance least. Each rule answers a slightly different question about closeness, so the same data can yield different trees. None of these rules is universally correct.\n\nThe left-to-right order of leaves can flip at any branch without changing the tree, much like rotating a mobile. The grouping stays the same. Cutting the tree at a chosen height yields a set of clusters. Cut at 0.5 in the example and you get AB and CD separately. Cut at 1.0 and all four form one cluster. The cut is a decision about useful resolution, not a fact hidden in the data. The hierarchy reflects the distance measure and linkage you chose. It does not show shared ancestry, descent or cause.\n\nHand another group the distance table without the tree diagram. Give pairs of students six picture cards and a ruler-based distance rule, such as counting differing features. Ask them to merge step by step and sketch the tree with heights on a shared sheet. Then ask each pair to cut their tree at a height of their choosing and name the groups. Display several trees side by side. Ask the class to compare where leaves sit and why orders differ. Record each pair's cut height and justification on a sticky note. The notes reveal whether students understand that the tree is a tool shaped by choices, not a verdict.",
+    "coreIdeas": [
+      "Read each merge height as the dissimilarity at which the chosen linkage rule combined two clusters.",
+      "Linkage rules such as single, complete, average and Ward define closeness differently and can produce different trees from identical data.",
+      "Cutting the tree at a chosen height creates clusters at a chosen resolution, and leaf order can change without altering the grouping."
+    ],
+    "educationConnection": "Students draw dendrograms for six picture cards using a stated distance rule, then compare cut heights and leaf orders to discuss how measurement choices shape the groups they report.",
+    "relatedConcepts": [
+      "linkage criteria",
+      "distance metric",
+      "cluster resolution"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Hierarchical clustering",
+        "url": "https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering"
+      },
+      {
+        "label": "scikit-learn — Plot Hierarchical Clustering Dendrogram",
+        "url": "https://scikit-learn.org/stable/auto_examples/cluster/plot_agglomerative_dendrogram.html"
+      }
+    ],
+    "createdAt": "2026-11-20T08:00:00.000Z"
+  },
+  {
+    "id": "academy-252",
+    "listingIdentifier": "Educational Theory 126",
+    "slug": "systems-thinking-with-stocks-and-flows",
+    "title": "Systems Thinking With Stocks and Flows",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "systems thinking",
+      "stocks and flows",
+      "rate reasoning"
+    ],
+    "image": "/images/academy/covers/academy-252-systems-thinking-with-stocks-and-flows.png",
+    "imageAlt": "A learner points at the water level in a clear tank while an instructor adjusts the inlet and water drains from a lower hose.",
+    "summaryAudio": "/audio/academy/academy-252-systems-thinking-with-stocks-and-flows-summary.m4a",
+    "summaryAudioTitle": "Listen to Systems Thinking With Stocks and Flows",
+    "shortSummary": "Water in a tank shows how a stock, its inflow and outflow rates, and net flow interact over time. Teachers can use a worked example and a simple diagram to make students' amount-versus-rate reasoning visible.",
+    "fullSummary": "A clear tank holds water, with a hose pouring water in and a drain letting water out. The amount of water in the tank at any moment is a stock, measured in liters. The hose and the drain are flows, measured in liters per minute. Tracking a stock means watching how its flows change it over time. A single tank is a small system, but the same way of thinking applies to a lake's level, a bank balance, or carbon in the atmosphere.\n\nStart with a tank containing 12 liters of water. The inflow is a steady 4 liters per minute and the outflow is a steady 3 liters per minute. The net flow is the difference, 1 liter per minute, and it is positive because more water enters than leaves. Over 5 minutes the stock changes by net flow multiplied by elapsed time. Here, 1 liter per minute times 5 minutes equals 5 liters. Add that change to the initial amount. The calculation gives 12 liters plus 5 liters equals 17 liters. Written compactly, 12 L + (4 − 3) L/min × 5 min = 17 L. The arithmetic is simple, but the interpretation matters. The tank holds 17 liters after five minutes, and it is still rising by 1 liter each minute.\n\nThis calculation assumes the tank has enough capacity and the rates stay constant. If the tank holds only 16 liters, water would overflow once the level reaches the top. The stock would stop rising even though the hose keeps running. The model's prediction of 17 liters would then be wrong, not because the arithmetic failed but because an assumption failed. Good systems reasoning names its assumptions and asks when they break.\n\nIt is also worth asking whether a number is an amount or a rate. \"The tank has 12 liters\" reports an amount. \"The hose adds 4 liters per minute\" reports a rate. A gauge showing liters and a gauge showing liters per minute answer different questions, and mixing them up produces nonsense. Students can practice by sorting statements onto two labeled cards, Amount and Rate, and explaining each choice.\n\nGive pairs a simple tank diagram and a table with columns for time, inflow, outflow, net flow, and stock. Ask them to predict the level at 5 and 10 minutes before calculating, then to sketch a line graph of the stock over time. Circulate and ask, \"What did you add, and what did you multiply?\" The question pushes students to separate the rate from the elapsed time. Invite one pair to present a case where the drain briefly exceeds the hose and the level falls.\n\nThe tank rewards patience. Students who can say what is accumulating, what is flowing, and how fast will read many systems more carefully, from a filling bucket to a budget. The goal is not a formula to memorize but a habit of asking what changes, by how much, and over what interval.",
+    "coreIdeas": [
+      "Distinguish a stock, an amount measured at a moment, from a flow, a rate measured per unit of time, and label units explicitly.",
+      "Compute change in a stock as net flow multiplied by elapsed time, then add it to the initial amount, checking each assumption such as constant rates and adequate capacity.",
+      "Ask when a model's assumptions fail, as when a tank reaches capacity and overflow changes the predicted stock."
+    ],
+    "educationConnection": "In pairs, students use a tank diagram and a five-column table (time, inflow, outflow, net flow, stock) to predict water levels at 5 and 10 minutes, then sketch a stock-over-time graph and explain which numbers they added and which they multiplied.",
+    "relatedConcepts": [
+      "Stock and flow diagrams",
+      "Net flow and rate of change",
+      "System boundaries and model assumptions"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Research Council — A Framework for K–12 Science Education, Chapter 4 — Crosscutting Concepts",
+        "url": "https://www.nationalacademies.org/read/13165/chapter/8"
+      },
+      {
+        "label": "Next Generation Science Standards — Appendix G — Crosscutting Concepts",
+        "url": "https://www.nextgenscience.org/sites/ngss/files/Appendix%20G%20-%20Crosscutting%20Concepts%20FINAL.edited.pdf"
+      }
+    ],
+    "createdAt": "2026-11-20T08:00:00.000Z"
+  },
+  {
+    "id": "academy-253",
+    "listingIdentifier": "AI Knowledge 127",
+    "slug": "density-based-clustering-with-dbscan",
+    "title": "Density-Based Clustering With DBSCAN",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "density clustering",
+      "DBSCAN parameters",
+      "data literacy"
+    ],
+    "image": "/images/academy/covers/academy-253-density-based-clustering-with-dbscan.png",
+    "imageAlt": "A student positions a clear circular guide over bus-stop symbols on a neighbourhood map while a teacher points at a nearby stop.",
+    "summaryAudio": "/audio/academy/academy-253-density-based-clustering-with-dbscan-summary.m4a",
+    "summaryAudioTitle": "Listen to Density-Based Clustering With DBSCAN",
+    "shortSummary": "DBSCAN groups points by local density using a radius epsilon and a minimum sample count. Core points start clusters, border points join nearby clusters, and noise points are sparse under the chosen settings.",
+    "fullSummary": "A teacher spreads a dot map on the table and asks why some dots seem to belong together while others sit alone. DBSCAN answers with two numbers. Epsilon is a radius measured in the same units as the data, such as metres on a map or points on a test. Minimum samples is the number of neighbours that must fall inside that radius before a point can start a cluster. In scikit-learn the point itself counts as one of those neighbours, so minimum samples of four means the point plus three others. Raising minimum samples or lowering epsilon demands denser evidence before a cluster forms.\n\nEach point earns one of three roles. A core point has at least the required number of neighbours within epsilon, so it sits in a dense pocket. A border point has fewer neighbours itself but lies within epsilon of a core point, so it joins that cluster. A noise point lies within epsilon of no core point. Clusters grow by chaining. Start from a core point, add its neighbours, and treat any neighbour that is itself core as a new starting point. Because the cluster follows density rather than assuming a round shape, chained neighbourhoods can wrap around curves and connect irregular shapes that a centroid method would split.\n\nImagine a map of delivery stops in a city. Epsilon is 500 metres and minimum samples is five, including the stop itself. A cluster of six stops within 500 metres of one another forms a core region. A stop 400 metres from a core stop but with only two neighbours within 500 metres becomes a border point. A stop far from every core point, perhaps a rural address visited once, receives the noise label. Noise does not mean bad data. It means the point is sparse at this epsilon and this minimum samples.\n\nClusters of different density expose the model's limits. A loose suburb beside a tight downtown cluster may be labelled noise simply because one epsilon cannot serve both. Changing epsilon from 500 metres to 800 metres can absorb that suburb, while shrinking it to 300 metres may fragment the downtown cluster. The noise label is therefore model-dependent, a verdict from your settings rather than a property of the point. Units compound this. Epsilon in metres behaves differently from epsilon in kilometres, so always state units and scaling choices.\n\nGive small groups a dot map on grid paper and ask them to mark core, border and noise points for epsilon of two squares and minimum samples of three, including the point itself. Each group writes a one-line justification beside every label, then the class compares maps made with epsilon of three. A student says, \"This dot has three neighbours, so it is core.\" Another replies, \"Then the dot beside it joins the cluster even though it has only one neighbour.\" Labels follow rules they can state, test and revise.",
+    "coreIdeas": [
+      "Define density explicitly with epsilon as a distance in stated units and minimum samples as a neighbour count that includes the point itself in scikit-learn.",
+      "Classify each point as core, border or noise by checking neighbour counts and proximity to core points, then grow clusters by chaining core neighbourhoods.",
+      "Test how noise labels change when epsilon or minimum samples shifts, and record the reasoning for each relabelled point."
+    ],
+    "educationConnection": "Students label dots on grid paper as core, border or noise for epsilon of two squares and minimum samples of three, write a justification per label, then repeat with epsilon of three and compare which points changed role and why.",
+    "relatedConcepts": [
+      "k-means clustering",
+      "distance metrics and feature scaling",
+      "outlier detection"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — DBSCAN",
+        "url": "https://scikit-learn.org/stable/modules/clustering.html#dbscan"
+      },
+      {
+        "label": "scikit-learn — Demo of DBSCAN clustering algorithm",
+        "url": "https://scikit-learn.org/stable/auto_examples/cluster/plot_dbscan.html"
+      }
+    ],
+    "createdAt": "2026-11-21T08:00:00.000Z"
+  },
+  {
+    "id": "academy-254",
+    "listingIdentifier": "Educational Theory 127",
+    "slug": "reasoning-across-scales-in-science",
+    "title": "Reasoning Across Scales in Science",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "scale and proportion",
+      "measurement reasoning",
+      "magnification literacy"
+    ],
+    "image": "/images/academy/covers/academy-254-reasoning-across-scales-in-science.png",
+    "imageAlt": "A teacher measures a leaf against a ruler as a pupil points to the scale bar on a magnified photograph of leaf cells.",
+    "summaryAudio": "/audio/academy/academy-254-reasoning-across-scales-in-science-summary.m4a",
+    "summaryAudioTitle": "Listen to Reasoning Across Scales in Science",
+    "shortSummary": "Scale bars turn images into measurements. This lesson shows how to convert units and read a leaf beside a magnified cell section, and why magnification without scale can mislead.",
+    "fullSummary": "A photograph of a leaf and a photograph of cells can sit side by side on a page and look equally authoritative. They are not the same kind of evidence until each carries a scale bar. A scale bar is a short line labeled with a real length, such as 1 cm or 50 µm (micrometers, where 1 µm is one thousandth of a millimeter). Dividing the labeled length by the bar's measured length on the page gives a conversion factor you can apply to anything in that image.\n\nTake a leaf photo. Its scale bar reads 1 cm and measures 20 mm on the printed page. The conversion factor is 10 mm ÷ 20 mm, or 0.5 real millimeters per printed millimeter. A leaf drawn 120 mm long on the page is therefore about 60 mm, or 6 cm, in life. You can reverse the calculation. 60 mm times the 20 mm bar length, divided by the 10 mm label, returns 120 mm on the page.\n\nNow a cell section. Its bar reads 50 µm and measures 25 mm on the page, giving 2 µm per printed millimeter. A cell drawn 40 mm across is about 80 µm wide. To compare honestly, express both in micrometers. 6 cm equals 60,000 µm, so the leaf is roughly 750 times the width of that one cell. State the unit at every step, because mixing centimeters and micrometers is where errors creep in.\n\nWhat is visible changes with scale. At leaf scale you can see outline, veins, and color. At cell scale you can see walls and internal compartments, but the leaf's overall shape has vanished from the frame. Magnification without scale information misleads because a small object enlarged enough can fill the page and appear larger than a big object shown small. The image size tells you about the camera and the crop, not about the organism.\n\nTwo cell sections might look identical under the same magnification while coming from leaves of very different lengths. Length alone does not tell you how many cells a leaf contains, because cell size, packing, and tissue type all vary. Counting cells requires counting, not dividing length by a guessed cell width.\n\nFor a classroom task, give pairs a leaf image and a cell image, each with a scale bar, and ask them to calculate real sizes and sketch both at the same scale on one sheet. Have them write one sentence explaining what their sketch shows and what it cannot. Collect the sketches and sentences and sort them by the reasoning they reveal, then discuss mismatches aloud. One partner objects, \"My cell looks bigger on the page.\" \"But its bar says 50 µm, so check the conversion first.\"",
+    "coreIdeas": [
+      "Students can divide a scale bar's labeled length by its printed length to obtain a conversion factor for any feature in the same image.",
+      "Comparing a leaf and a cell requires converting both to a shared unit such as micrometers before any size claim is made.",
+      "Image size reflects magnification and cropping, so drawings without scale bars cannot support comparisons of real size."
+    ],
+    "educationConnection": "In pairs, students measure scale bars on a leaf photo and a cell-section photo, compute real dimensions, and redraw both at one common scale beside a sentence stating what the drawing does and does not show.",
+    "relatedConcepts": [
+      "Scale bars and unit conversion",
+      "Magnification versus actual size",
+      "Cell counting and sampling"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Research Council — A Framework for K–12 Science Education, Chapter 4 — Crosscutting Concepts",
+        "url": "https://www.nationalacademies.org/read/13165/chapter/8"
+      },
+      {
+        "label": "Next Generation Science Standards — Appendix G — Crosscutting Concepts",
+        "url": "https://www.nextgenscience.org/sites/ngss/files/Appendix%20G%20-%20Crosscutting%20Concepts%20FINAL.edited.pdf"
+      }
+    ],
+    "createdAt": "2026-11-21T08:00:00.000Z"
+  },
+  {
+    "id": "academy-255",
+    "listingIdentifier": "AI Knowledge 128",
+    "slug": "nonnegative-matrix-factorization",
+    "title": "Nonnegative Matrix Factorization",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "matrix factorization",
+      "spectrogram analysis",
+      "additive models"
+    ],
+    "image": "/images/academy/covers/academy-255-nonnegative-matrix-factorization.png",
+    "imageAlt": "Wearing headphones, a music student places translucent coloured strips on a printed spectrogram as her tutor follows the alignment.",
+    "summaryAudio": "/audio/academy/academy-255-nonnegative-matrix-factorization-summary.m4a",
+    "summaryAudioTitle": "Listen to Nonnegative Matrix Factorization",
+    "shortSummary": "Nonnegative matrix factorization splits a table of nonnegative numbers into parts and weights that sum additively. A toy spectrogram shows how components combine, why solutions vary, and how to judge reconstruction error.",
+    "fullSummary": "Nonnegative matrix factorization (NMF) takes a table of numbers in which every entry is zero or positive, such as a spectrogram, and approximates it as the product of two smaller nonnegative tables. One table, often called the components, holds patterns. The other, often called the weights, says how strongly each pattern appears in each column. Because nothing is negative, the patterns add together. NMF never subtracts one sound to reveal another, so every column is rebuilt by stacking scaled copies of the patterns.\n\nPicture a hypothetical spectrogram of a two-second recording with three frequency rows and four time columns, measured in arbitrary energy units. Let the rows be 2, 4, 2, 0 then 4, 8, 4, 0 then 0, 0, 3, 6. One exact factorization uses two components. The first component is a column vector with values 1, 2, 0 and the second is 0, 0, 1. The matching weight rows are 2, 4, 2, 0 and 0, 0, 3, 6. Check one cell by hand. the second row of the third column is 2 times 2 plus 0 times 3, giving 4. At the same instant, the third frequency row receives 0 times 2 plus 1 times 3, giving 3. One component describes a low tone that fades after the second column, and the other describes a high tone that begins in the third.\n\nA useful caution is that a component need not correspond to a single instrument. If a piano and a violin share the same frequency band, NMF may merge them into one component or split each into pieces. The parts are statistical patterns, not physical sources. Inspection of the reconstruction, usually by comparing the original table with the product and computing a squared error across all cells, shows how much structure the approximation misses.\n\nSolutions are also nonunique. Multiply one component by 2 and divide its weight row by 2 and the product is unchanged. Different starting values or solvers can settle on different patterns with similar error, as practitioners of the scikit-learn library note. A low error supports the fit, not a unique story about the data. Two analysts can report different components from the same table.\n\nGive pairs a small nonnegative table and ask them to propose two components by hand. Students write their component and weight tables on a card, compute the product, and post the squared error beside it. The teacher collects the cards and displays several valid answers for the same table. Invite a pair whose factor tables differ from the others to explain the comparison. Which component did you name, and what in the table supported that name? Does your reconstruction match every cell? Would a different pair of patterns fit equally well?\n\nFinally, ask which answer would help a task such as finding when a tone starts, and which would not. A component that begins sharply in the third column serves that timing task, while a blended pattern may not. This connects the mathematics to the purpose of the analysis and keeps interpretation honest. Students see that a good fit and a useful reading are separate judgments, each supported by evidence they can show.",
+    "coreIdeas": [
+      "Approximate a nonnegative data table as the product of a nonnegative component table and a nonnegative weight table so that patterns combine by addition.",
+      "Recognize that components are patterns found by the fit rather than guaranteed physical sources such as individual instruments.",
+      "Evaluate an NMF result by inspecting the reconstruction error and by asking whether the patterns serve the intended task."
+    ],
+    "educationConnection": "Students hand-build two-component factorizations of a small nonnegative table, compute squared reconstruction error, and compare cards to see that several different solutions can fit the same data.",
+    "relatedConcepts": [
+      "Principal component analysis",
+      "Spectrogram",
+      "Reconstruction error"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Non-negative matrix factorization (NMF or NNMF)",
+        "url": "https://scikit-learn.org/stable/modules/decomposition.html#non-negative-matrix-factorization-nmf-or-nnmf"
+      },
+      {
+        "label": "scikit-learn — Topic extraction with Non-negative Matrix Factorization and Latent Dirichlet Allocation",
+        "url": "https://scikit-learn.org/stable/auto_examples/applications/plot_topics_extraction_with_nmf_lda.html"
+      }
+    ],
+    "createdAt": "2026-11-22T08:00:00.000Z"
+  },
+  {
+    "id": "academy-256",
+    "listingIdentifier": "Educational Theory 128",
+    "slug": "engineering-design-under-competing-criteria",
+    "title": "Engineering Design Under Competing Criteria",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "engineering design",
+      "criteria and constraints",
+      "tradeoffs"
+    ],
+    "image": "/images/academy/covers/academy-256-engineering-design-under-competing-criteria.png",
+    "imageAlt": "One student holds a cardboard bridge above a scale while another points to a truss diagram and their instructor listens.",
+    "summaryAudio": "/audio/academy/academy-256-engineering-design-under-competing-criteria-summary.m4a",
+    "summaryAudioTitle": "Listen to Engineering Design Under Competing Criteria",
+    "shortSummary": "Students separate must-have constraints from desirable criteria, compare two cardboard bridge prototypes by load and mass, and revise designs based on repeated tests and a named user's priorities.",
+    "fullSummary": "A cardboard bridge that holds a stack of books is one thing. A bridge that holds those books, weighs almost nothing, and can be carried by one child is another. Engineering design starts when a team writes down exactly what the bridge must do and what would make it better. A 40 cm span resting on two desks is a must. Using only cardboard and glue is a must. Carrying more load, weighing less, and using less material are wants. The first list is constraints, the second is criteria. Constraints are pass or fail. Criteria can be scored and compared.\n\nTwo prototypes both span 40 cm and meet the material rules. Prototype A is a flat deck with deep side walls. It holds 600 g at midspan before buckling and has a mass of 18 g. Prototype B is a shallow folded arch. It holds 450 g and has a mass of 9 g. If the only question were raw load, A wins. But load per unit mass tells a different story. A carries 600 g ÷ 18 g, or about 33 times its own mass. B carries 450 g ÷ 9 g, or 50 times its own mass. B is the more efficient structure. Which one is better depends on the user. A model railway bridge that stays in place may favor A for its stiffness. A bridge that students carry between classrooms may favor B for its portability.\n\nThis is a tradeoff. Gains in one criterion often cost another. Lighter is not automatically better. If the brief sets a minimum load of 550 g, B fails outright and its efficiency no longer matters. Constraints come first. Only designs that pass every constraint can be compared on criteria. A very light bridge that collapses under 200 g is not a clever solution. It is a failed design, no matter how elegant its mass ratio.\n\nTesting brings variability. Cardboard absorbs moisture from the air, glue joints cure unevenly, and a load placed a centimetre off centre changes the failure point. One test per prototype is not enough. Test three freshly made copies of each design over a shallow catch tray and report the range. If A fails between 5.6 and 6.3 kg and B between 4.2 and 4.7 kg, the gap is consistent. A team should still check that both spans were exactly 40 cm and both supports were level. A single lucky trial can mislead.\n\nA decision table helps. Students list each constraint and mark pass or fail for every prototype. Surviving designs are scored on the criteria using the user's stated priorities. If portability matters most, mass gets a higher weight than raw load. If the bridge will sit in a display, stiffness under a fixed load matters more. Ask each team to write one sentence beginning, \"We chose this design because our user needs...\" That sentence forces the choice to rest on evidence, not preference.\n\nRevision follows evidence. If the user values portability, a team may add a second arch or a top chord to increase stiffness without much extra mass. They retest and record the new load and mass. It shows which constraints were met, which criteria were scored, and why the chosen bridge fits the user's needs better than the alternative.",
+    "coreIdeas": [
+      "Constraints are pass-or-fail requirements that must be met before any design can be considered, while criteria are measurable goals used to compare surviving designs.",
+      "Load per unit mass is a useful efficiency ratio, but it only matters after a design has passed the minimum load constraint.",
+      "Repeated testing and reporting ranges, not single best results, helps teams distinguish real differences from variability in materials and setup."
+    ],
+    "educationConnection": "Teams build two cardboard bridges that span 40 cm, test each three times under teacher supervision, and complete a decision table that records constraints, pass or fail, load range, mass, and a one-sentence justification tied to a named user's priority.",
+    "relatedConcepts": [
+      "Constraints and criteria",
+      "Optimization and tradeoffs",
+      "Fair test and measurement variability"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Research Council — A Framework for K–12 Science Education, Chapter 8 — Engineering, Technology, and Applications of Science",
+        "url": "https://www.nationalacademies.org/read/13165/chapter/12"
+      },
+      {
+        "label": "Next Generation Science Standards — Appendix F — Science and Engineering Practices",
+        "url": "https://www.nextgenscience.org/sites/ngss/files/Appendix%20F%20%20Science%20and%20Engineering%20Practices%20in%20the%20NGSS%20-%20FINAL%20060513.pdf"
+      }
+    ],
+    "createdAt": "2026-11-22T08:00:00.000Z"
+  },
+  {
+    "id": "academy-257",
+    "listingIdentifier": "AI Knowledge 129",
+    "slug": "using-sparse-matrices-for-text",
+    "title": "Using Sparse Matrices for Text",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "sparse matrices",
+      "document-word matrix",
+      "text representation"
+    ],
+    "image": "/images/academy/covers/academy-257-using-sparse-matrices-for-text.png",
+    "imageAlt": "A learner points to a symbol on a sparsely filled grid while an instructor holds a smaller slate showing the three shapes.",
+    "summaryAudio": "/audio/academy/academy-257-using-sparse-matrices-for-text-summary.m4a",
+    "summaryAudioTitle": "Listen to Using Sparse Matrices for Text",
+    "shortSummary": "A document-word matrix records word counts per document, and sparse storage keeps only nonzero counts as coordinate triples. This lesson works a small example and shows when sparse storage pays off.",
+    "fullSummary": "A document-word matrix is a grid where each row is a document and each column is a word from a shared vocabulary. A cell holds the count of how many times that word appears in that document. Most cells are zero because any single document uses only a few of the possible words. Take three short messages and a vocabulary of five words including cat, dog, walk, rain, sun. Message A is \"cat cat walk\", so its row is 2, 0, 1, 0, 0. Message B is \"dog walk rain\", so its row is 0, 1, 1, 1, 0. Message C is \"sun sun sun\", so its row is 0, 0, 0, 0, 3. The full grid has 15 cells, but only 6 hold nonzero counts. A dense array would store all 15 numbers, including 9 zeros. A sparse format stores only the 6 nonzero values plus their row and column coordinates, such as (0, 0, 2), (0, 2, 1), (1, 1, 1), (1, 2, 1), (1, 3, 1), (2, 4, 3). Everything not listed is understood to be zero.\n\nThat understanding is the core of sparse storage. The zeros are implicit, never written down, yet the array behaves as if they were there. The cost is coordinate overhead. Each stored value carries its row and column, so a sparse format spends extra integers to save many zeros. When zeros dominate, the trade is excellent. When a matrix is mostly filled with counts, the coordinates add weight without saving anything, and a dense array is simpler and often faster.\n\nAn implicit zero is not the same as a missing value. In the grid above, a zero means the word was absent from that document. But some operations need to tell a genuine zero apart from an unknown. Imagine a link between two places with weight zero versus no link at all. Sparse tools can keep an explicit zero stored in the data, and a routine that removes zeros will erase that distinction. Absence and missing data are different ideas, and the storage format quietly encodes the difference.\n\nSparsity is also fragile. Not every operation preserves it. Adding two sparse matrices usually stays sparse, and so does multiplying a sparse matrix by a dense vector. But multiplying two sparse matrices can fill in new nonzero cells, sometimes dramatically. Students should test this rather than assume it.\n\nGive groups the three-message example on cards and ask them to build both a dense table and a list of coordinate triples. Then add a fourth message, \"cat rain rain,\" and update both representations. Ask each group to count stored numbers in each version and explain the difference aloud. Finally, ask them to mark one cell as unknown rather than zero and discuss what their list would need to show. Listening to those explanations reveals whether students grasp implicit zeros, coordinate overhead, and the gap between absence and missing data.\n\nSparse storage earns its place when zeros dominate a large grid, as they do in most text collections. Learning to read the coordinates, not just the counts, is the real skill.",
+    "coreIdeas": [
+      "Students can build a small document-word matrix on paper and then rewrite it as coordinate triples to see which numbers a sparse format actually stores.",
+      "Teachers should contrast an implicit zero with an explicit stored zero so students see that absence and missing data are different.",
+      "Groups can test whether multiplying two sparse matrices keeps the same number of stored values and report what changed."
+    ],
+    "educationConnection": "In a literacy or computing lesson, groups receive three short messages and a five-word vocabulary, build a dense count table, then convert it to coordinate triples and count stored numbers before and after adding a fourth message.",
+    "relatedConcepts": [
+      "bag-of-words representation",
+      "coordinate list format",
+      "implicit versus explicit zeros"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Sparsity",
+        "url": "https://scikit-learn.org/stable/modules/feature_extraction.html#sparsity"
+      },
+      {
+        "label": "SciPy — Sparse arrays in scipy.sparse",
+        "url": "https://docs.scipy.org/doc/scipy/tutorial/sparse.html"
+      }
+    ],
+    "createdAt": "2026-11-23T08:00:00.000Z"
+  },
+  {
+    "id": "academy-258",
+    "listingIdentifier": "Educational Theory 129",
+    "slug": "sourcing-historical-documents",
+    "title": "Sourcing Historical Documents",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "sourcing",
+      "historical thinking",
+      "primary sources"
+    ],
+    "image": "/images/academy/covers/academy-258-sourcing-historical-documents.png",
+    "imageAlt": "A historian holds open a newspaper facsimile while a student points to its ornate header above an engraving of a steam train.",
+    "summaryAudio": "/audio/academy/academy-258-sourcing-historical-documents-summary.m4a",
+    "summaryAudioTitle": "Listen to Sourcing Historical Documents",
+    "shortSummary": "A lesson on sourcing historical documents, using a fictional railway-opening newspaper piece to show how creator, audience, date, purpose and distance shape what a source can support.",
+    "fullSummary": "A yellowed newspaper from 1898 lies open on a desk. Its front page carries a breathless account of a new railway line, complete with praise for the engineers, a list of towns now connected, and a prediction of booming trade. Before asking whether the article is trustworthy, a careful reader asks who made it, for whom, when, why, and how close the writer stood to the event. These five questions are the heart of sourcing, a reading skill that treats every document as a product of a particular person in a particular situation.\n\nTake that railway article as a worked example. The creator is a named newspaper advocate, the audience is local merchants and families, the date is the opening day itself, the purpose is to celebrate and promote the line, and the distance from the event is very small. A student might reasonably conclude that the article supports one particular claim about how the opening was publicly celebrated and that local business interests expected economic benefit. It does not support a claim that the railway was profitable within a year, because the writer had no way to know that on opening day.\n\nHere is where careful readers resist a shortcut. Calling the article biased and setting it aside teaches nothing. The advocate may be entirely accurate about the crowd, the speeches and the schedule while enthusiastic about future trade. A source can be reliable for some claims and weak for others, so the useful question is which claim it could support rather than whether it is biased or unbiased.\n\nSourcing is not the same as dismissing. A promotional document can still be the best available evidence for what promoters wanted people to believe, and that belief is itself a historical fact. Distance from an event can affect the available evidence. A report written years later may be less vivid but better informed, while an on-the-spot account may capture detail but miss consequences.\n\nNow add a second evidence item. Suppose a freight ledger from the same station records tonnage for each month after the opening. Its creator is a clerk, its audience is internal accounting, its purpose is record-keeping and its distance from events is immediate and routine. Corroborating the article against the ledger lets students test the boom prediction against measured quantities rather than impressions.\n\nIn pairs, students receive the article and the ledger. Each pair writes one claim on a card, names the source that supports it, and adds a sentence explaining how creator, audience, date, purpose and distance affect that support. Post the cards and sort them into well-supported, partly supported and unsupported. Discussion of disagreements, not agreement, is the lesson's payoff.\n\nSourcing rewards patience. When students ask who made a document and why, they stop treating evidence as a verdict and start treating it as a tool for answering specific questions.",
+    "coreIdeas": [
+      "Teach students to interrogate creator, audience, date, purpose and distance from the event before judging a document's usefulness.",
+      "Frame source evaluation around which specific claim a document can support rather than whether it is simply biased or unbiased.",
+      "Require students to pair each claim with a named source and a written explanation of how sourcing affects that support."
+    ],
+    "educationConnection": "In pairs, students receive a fictional promotional newspaper article about a railway opening and a matching freight ledger, then write one claim each on a card with the supporting source and a sentence on how creator, audience, date, purpose and distance shape that support, before the class sorts the cards into well-supported, partly supported and unsupported.",
+    "relatedConcepts": [
+      "Corroboration",
+      "Contextualization",
+      "Close reading"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Digital Inquiry Group — Historical Thinking Chart",
+        "url": "https://www.inquirygroup.org/history-lessons/historical-thinking-chart"
+      },
+      {
+        "label": "Library of Congress — Teacher’s Guides and Primary Source Analysis Tool",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/"
+      }
+    ],
+    "createdAt": "2026-11-23T08:00:00.000Z"
+  },
+  {
+    "id": "academy-259",
+    "listingIdentifier": "AI Knowledge 130",
+    "slug": "incremental-learning-from-mini-batches",
+    "title": "Incremental Learning From Mini-Batches",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "incremental learning",
+      "mini-batches",
+      "data streams"
+    ],
+    "image": "/images/academy/covers/academy-259-incremental-learning-from-mini-batches.png",
+    "imageAlt": "At a workshop bench, a learner clips up a second strip of sensor readings while the instructor points to the shape of the first trace.",
+    "summaryAudio": "/audio/academy/academy-259-incremental-learning-from-mini-batches-summary.m4a",
+    "summaryAudioTitle": "Listen to Incremental Learning From Mini-Batches",
+    "shortSummary": "Incremental learning lets a model update from small batches that fit in memory, reusing earlier parameters. Consistent features, declared class labels and careful evaluation keep each update meaningful, while drift still needs human attention.",
+    "fullSummary": "Incremental learning means updating a model from one small batch of examples at a time rather than loading an entire dataset into memory. The batch is called a mini-batch. Each update reuses the parameters the model already learned, so training can resume after saving and restoring the fitted estimator and its settings. A library function such as partial_fit is the usual handle for this. The first call often needs extra information, and later calls simply continue from where the model stopped.\n\nConsider a hypothetical school that records quiz attempts as they happen. Each evening a batch of 500 attempts arrives, each described by 12 numeric features such as time on task and number of hints used. A linear classifier is updated with partial_fit on that batch. The next evening another 500 attempts arrive and the same parameters are adjusted again. Memory holds only one batch, yet the current parameters reflect a sequence of updates and may retain earlier patterns to different degrees. Interpretation matters here. The model is not retrained from scratch each evening, so its final state depends on the order and composition of the batches, not only on the total data.\n\nConsistent feature mappings are essential. If one batch encodes a hint count in a column and a later batch places a different quantity in that column, the reused parameters become meaningless. The same applies to scaling. A standardiser fitted on the first batch and reused later keeps columns comparable, while refitting it on each batch can shift the meaning of every weight. For classification, a learner such as scikit-learn’s SGDClassifier requires the set of possible classes on its first incremental update. Pass all possible classes to the first partial_fit call, typically by collecting them beforehand. A stateless feature extractor may cope with unseen attributes, but the learner itself may not cope with unseen target classes.\n\nSuppose the quiz changes midway through the term. Streaming simply delivers data in sequence. Adaptation to drift, where the relationship between features and outcomes changes over time, is a separate decision. An incremental model will keep updating, but nothing guarantees it tracks drift well, and a fixed learning rate may let old patterns dominate or let noise dominate. Evaluation on later observations is the honest test. Hold out batches that arrive after training and score the model on them, because accuracy on the batches used for updating overstates performance.\n\nThis process can be simulated with fictional examples on index cards. Give pairs a deck of 40 cards, each with two feature values and a label. Each pair updates a simple rule by hand after every five cards and writes the rule on a strip of paper. Then hand out ten fresh cards and ask pairs to predict before revealing labels. Ask them to compare their rule after the first batch with their rule after the last. Which batch changed the rule most, and why? Record predictions on a shared chart so the class can discuss ordering effects and whether the final rule still matches the newest cards.\n\nScore the ten new cards after recording the predictions. Ask whether a pair that changed its rule on seeing the new labels could report that same score as an independent test. The next envelope of cards gives the class a way to find out.",
+    "coreIdeas": [
+      "Reuse learned parameters across mini-batches so that memory holds only the current batch, while recognising that the final model depends on batch order and composition.",
+      "Fix the feature mapping and scaling before the first update, and supply all possible class labels to the first partial_fit call when the learner cannot accept new classes later.",
+      "Evaluate on batches that arrive after training, and treat drift adaptation as a deliberate design choice rather than a guaranteed by-product of streaming."
+    ],
+    "educationConnection": "In a maths or computing lesson, pairs update a simple hand-written classification rule after every five cards from a 40-card deck, record each rule version, then predict ten fresh cards to compare early and late rules.",
+    "relatedConcepts": [
+      "Out-of-core learning",
+      "Stochastic gradient descent",
+      "Concept drift"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Scaling with instances using out-of-core learning",
+        "url": "https://scikit-learn.org/stable/computing/scaling_strategies.html#scaling-with-instances-using-out-of-core-learning"
+      },
+      {
+        "label": "scikit-learn — SGDClassifier",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.SGDClassifier.html"
+      }
+    ],
+    "createdAt": "2026-11-24T08:00:00.000Z"
+  },
+  {
+    "id": "academy-260",
+    "listingIdentifier": "Educational Theory 130",
+    "slug": "corroborating-historical-accounts",
+    "title": "Corroborating Historical Accounts",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "historical corroboration",
+      "source independence",
+      "evidence evaluation"
+    ],
+    "image": "/images/academy/covers/academy-260-corroborating-historical-accounts.png",
+    "imageAlt": "A pupil points to an entry in an open ledger while a classmate holds a newspaper train illustration and their teacher listens.",
+    "summaryAudio": "/audio/academy/academy-260-corroborating-historical-accounts-summary.m4a",
+    "summaryAudioTitle": "Listen to Corroborating Historical Accounts",
+    "shortSummary": "This lesson shows teachers and students how to corroborate historical accounts by comparing two narratives of a railway opening against an independent record, and why counting sources matters less than checking their independence.",
+    "fullSummary": "Corroboration means testing one account against others and against records made for different purposes. The goal is not to collect the largest pile of sources. It is to learn whether separate witnesses, working independently, describe the same event in compatible ways. Two accounts that merely repeat each other add little. A single independent record can add much.\n\nImagine a newspaper reporting that four thousand people attended an 1887 railway opening and that the first train left at nine in the morning. Fifty years later a commemorative booklet repeats the figure and the departure time. A stationmaster’s ledger from the day records 2,300 tickets punched and a departure at nine forty. The teacher adds a facsimile of the booklet’s endnotes. Its account of the opening cites the newspaper and gives no other source for the head count. The later account therefore adds evidence about how the event was remembered, but little independent support for the attendance figure.\n\nFocus on the measurements that the three records actually contain. Ask about genre, purpose and date. A newspaper aims to inform and sometimes to celebrate. A commemorative booklet aims to honour. A ledger aims to record transactions for accounting. The ledger was made on the day, according to the station’s own recording procedures, for a purpose unrelated to publicity. Its disagreement about the time and the crowd deserves attention rather than dismissal. Perhaps the newspaper counted everyone on the platform, including those without tickets, and rounded generously. Perhaps the first train was delayed. The discrepancy is a question, not a verdict.\n\nGive small groups three cards reproducing the newspaper excerpt, the booklet excerpt and the ledger excerpt, each labelled with date, author role and purpose. Ask students to draw a diagram with arrows showing who could have read whom. Then ask them to write one sentence beginning 'I trust the ledger more about the time because...' and one beginning 'The newspaper and booklet agree, but...'. Collect the sentences on the board. The spread of responses shows you which students are still counting and which are checking independence.\n\nSuppose the ledger itself was reconstructed years later from memory by a retired clerk. Then its independence from the newspaper weakens, and its authority as a same-day record falls away. Independence is a property to be argued, not assumed from a document's title.\n\nA group can report the discrepancy without inventing an attendance interval from incompatible numbers. People on the platform may never have bought tickets, and a punched ticket might have been recorded on a later train. Before choosing between the two departure times, ask whether the newspaper announced a schedule and whether the ledger recorded the ceremonial train or the first regular service. Identify which additional record could resolve one of those questions.",
+    "coreIdeas": [
+      "Teach students to trace possible copying between sources before treating agreement as confirmation.",
+      "Ask students to identify each source's genre, purpose and date, since these shape what a record was made to do.",
+      "Treat disagreements between sources as questions to investigate rather than errors to discard."
+    ],
+    "educationConnection": "In a history lesson, groups annotate three labelled source cards, draw arrows showing possible copying, and write one trust sentence and one doubt sentence for a class board display.",
+    "relatedConcepts": [
+      "sourcing",
+      "primary source analysis",
+      "historical thinking"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Digital Inquiry Group — Historical Thinking Chart",
+        "url": "https://www.inquirygroup.org/history-lessons/historical-thinking-chart"
+      },
+      {
+        "label": "Library of Congress — Teacher’s Guides and Primary Source Analysis Tool",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/"
+      }
+    ],
+    "createdAt": "2026-11-24T08:00:00.000Z"
+  },
+  {
+    "id": "academy-261",
+    "listingIdentifier": "AI Knowledge 131",
+    "slug": "hyperparameter-search-under-a-fixed-budget",
+    "title": "Hyperparameter Search Under a Fixed Budget",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "hyperparameter search",
+      "fixed trial budget",
+      "validation design"
+    ],
+    "image": "/images/academy/covers/academy-261-hyperparameter-search-under-a-fixed-budget.png",
+    "imageAlt": "A learner places a card on a two-axis trial chart while an instructor holds two alternatives across the table.",
+    "summaryAudio": "/audio/academy/academy-261-hyperparameter-search-under-a-fixed-budget-summary.m4a",
+    "summaryAudioTitle": "Listen to Hyperparameter Search Under a Fixed Budget",
+    "shortSummary": "A fixed trial budget forces a choice between grid search and random search. Worked counts show how each spends fits, how validation multiplies cost, and why scale and distribution shape matter more than any guarantee.",
+    "fullSummary": "A hyperparameter is a setting chosen before training, such as a regularization strength or a kernel width. Hyperparameter search means training many candidate configurations and keeping the one that validates best. Under a fixed budget, the question is not which search method is best in general but how to spend a limited number of fits.\n\nSuppose the budget covers 24 candidate configurations. A grid over two parameters with four values each gives 16 configurations, using 16 of those slots or forcing a redesign. Random search instead samples 24 configurations, each drawn from a stated distribution. A common rule is to set the number of draws to the budget and sample continuous parameters from distributions such as log-uniform, so the interval from 0.001 to 0.01 has the same chance as the interval from 0.01 to 0.1. In scikit-learn terms, GridSearchCV evaluates every combination while RandomizedSearchCV samples a fixed number of candidates, and that number can be chosen independently of how many parameters you list.\n\nValidation multiplies the count. With 24 configurations and 5-fold cross-validation, you fit 24 × 5 = 120 models. If you also refit the winner on the full training set, add 1 more fit, giving 121 fits. The held-out test set stays untouched until one final configuration is chosen, then evaluated once. Protecting the test set keeps its estimate honest, because repeated peeking turns it into another validation set. If the hard limit is 24 individual fits, four fivefold candidates and one final refit use 21. A fifth candidate would already require 25 validation fits.\n\nConsider a case with two parameters. Parameter A ranges over 0.001 to 1.0 on a log scale, and parameter B is a discrete switch with three settings. A grid of 4 values of A times 3 values of B is 12 configurations. With a budget of 12 trials, random search would draw 12 points, but each draw must include a B setting, so four per setting is the expectation if the switch is sampled uniformly. The actual counts may differ. A grid guarantees coverage of all 12 cells, which helps when you suspect interactions. Random search helps when only one parameter matters, because the draws can test many distinct values of A even while B varies.\n\nNeither method guarantees finding the best configuration. A grid can miss a narrow good region between its grid points, and random sampling can cluster by chance. A useful classroom task makes this visible. Give pairs a 3 × 4 grid drawn on paper and 12 tokens. Ask them to place tokens as a grid, then as random draws from a hat, and mark which cells receive attention. Have each pair write one sentence explaining where a narrow good region might be missed. Compare the sheets aloud. Compare the two reports. \"Our grid never tested 0.03, so we cannot say it was bad.\" \"Our random draws skipped one row entirely.\" This keeps reasoning public and shows that allocation choices, not slogans, shape what you learn.",
+    "coreIdeas": [
+      "Set the number of candidate configurations from the trial budget first, then decide whether those trials form a grid or random draws.",
+      "Multiply configurations by cross-validation folds to estimate total fits, and evaluate the protected test set once at the end.",
+      "Choose sampling distributions deliberately, using log-uniform scales for parameters that span orders of magnitude."
+    ],
+    "educationConnection": "In pairs, students place 12 tokens on a 3-by-4 parameter grid, once as a full grid and once as random draws, then write one sentence about which region each plan might miss.",
+    "relatedConcepts": [
+      "cross-validation",
+      "log-uniform sampling",
+      "search space design"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Tuning the hyper-parameters of an estimator",
+        "url": "https://scikit-learn.org/stable/modules/grid_search.html"
+      },
+      {
+        "label": "scikit-learn — Comparing randomized search and grid search for hyperparameter estimation",
+        "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_randomized_search.html"
+      }
+    ],
+    "createdAt": "2026-11-25T08:00:00.000Z"
+  },
+  {
+    "id": "academy-262",
+    "listingIdentifier": "Educational Theory 131",
+    "slug": "lateral-reading-to-evaluate-online-sources",
+    "title": "Lateral Reading to Evaluate Online Sources",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "lateral reading",
+      "source evaluation",
+      "media literacy"
+    ],
+    "image": "/images/academy/covers/academy-262-lateral-reading-to-evaluate-online-sources.png",
+    "imageAlt": "A student points to a wildlife photograph on one of two open webpages while a teacher listens and a second report is visible alongside.",
+    "summaryAudio": "/audio/academy/academy-262-lateral-reading-to-evaluate-online-sources-summary.m4a",
+    "summaryAudioTitle": "Listen to Lateral Reading to Evaluate Online Sources",
+    "shortSummary": "Lateral reading means leaving a website to check what independent sources say about it. A fictional conservation claim shows how funding, original evidence, and search position matter more than a polished page.",
+    "fullSummary": "A student finds a polished website from the fictional Meridian Institute for Wildlife Conservation. It claims that a common garden herbicide is \"the leading cause of songbird decline\" and urges readers to sign a petition. The page looks professional, lists references, and appears near the top of search results. Staying on the page, reading carefully, and noting its confident tone would be vertical reading. Lateral reading asks the student to open new tabs and investigate the source from the outside.\n\nThe first lateral move is to learn who runs Meridian. A search combining the institute's name with \"funding\" or \"about\" may surface a trade association, a charity register, or a news profile. Suppose the student finds that Meridian receives most of its support from a manufacturer of alternative herbicides. That fact does not make the claim false, but it identifies an interest that readers should weigh. Independence is a spectrum, and a funding link is a prompt for caution rather than a verdict.\n\nThe second move is to trace the original evidence. Meridian's page cites \"a 2019 field study\" without a title or author. The student searches for the study's key phrase and finds the actual paper. Perhaps it reports reduced insect abundance on sprayed plots but does not measure songbird populations at all. The underlying study may be real and useful, yet the website's headline claim reaches beyond what the evidence shows. What the researchers measured gives the student a specific reason to qualify the headline. A generally reputable organization can still misstate a single finding, and an organization with a commercial interest can occasionally report a claim accurately.\n\nSearch position is another weak signal. A result appearing first often reflects popularity, search optimization, or repeated syndication rather than reliability. If the same press release appears on twenty gardening blogs, the student has found one claim copied many times, not twenty independent confirmations. Counting repetitions inflates confidence without adding evidence.\n\nImagine a small, underfunded research group whose website looks plain and ranks poorly, yet whose report matches a peer-reviewed article and is described favorably by independent conservation scientists. Lateral reading would support that claim despite weak presentation. The method tests the source and the evidence, not the design budget.\n\nIn class, give pairs a claim card and ask them to record every tab they open, what they searched, and what they concluded. The chart has three columns for the claim, the outside source consulted and what that source showed. Pairs then compare charts and explain one decision where outside information changed their judgment. Ask one pair to explain which independent check was decisive and which search added nothing beyond a reprinted claim. Students leave knowing how to ask who is behind a claim, where the evidence originated, and whether independent voices agree.",
+    "coreIdeas": [
+      "Students should leave a website and open new tabs to learn who publishes it and who funds it before judging its claims.",
+      "Tracing a cited study to its original text reveals whether the website's claim matches the evidence it invokes.",
+      "Search rank and repeated appearances of a claim do not establish the independence or quality of its evidence."
+    ],
+    "educationConnection": "Pairs evaluate a claim card using a three-column chart recording the claim, each outside source checked, and what it showed, then compare charts to explain one judgment that changed.",
+    "relatedConcepts": [
+      "Vertical reading",
+      "Source independence",
+      "Claim versus publisher credibility"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Digital Inquiry Group — Teaching Lateral Reading",
+        "url": "https://cor.inquirygroup.org/curriculum/collections/teaching-lateral-reading/"
+      },
+      {
+        "label": "Digital Inquiry Group — Our Research",
+        "url": "https://cor.inquirygroup.org/research/"
+      }
+    ],
+    "createdAt": "2026-11-25T08:00:00.000Z"
+  },
+  {
+    "id": "academy-263",
+    "listingIdentifier": "AI Knowledge 132",
+    "slug": "learning-curves-for-training-set-size",
+    "title": "Learning Curves for Training-Set Size",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "learning-curves",
+      "validation-scores",
+      "training-size"
+    ],
+    "image": "/images/academy/covers/academy-263-learning-curves-for-training-set-size.png",
+    "imageAlt": "An instructor and a learner compare the endpoints of two score curves on a graph board in a computer classroom.",
+    "summaryAudio": "/audio/academy/academy-263-learning-curves-for-training-set-size-summary.m4a",
+    "summaryAudioTitle": "Listen to Learning Curves for Training-Set Size",
+    "shortSummary": "A learning curve plots training and validation scores as training-set size grows, revealing whether more data would help. High training scores with rising validation scores suggest room to improve, while two low plateaus suggest data alone will not fix the model.",
+    "fullSummary": "A learning curve plots training-set size on the horizontal axis and a performance score on the vertical axis, with two lines. One line shows how well the model scores on the examples it was trained on. The other shows how well it scores on held-out cases it never saw during training. Both lines use the same evaluation design, such as identical cross-validation folds, so the comparison stays fair. The shape of the two lines tells you whether collecting more examples is likely to help.\n\nStart with a classifier tested on a modest image set of 1,000 pictures. At 50 training examples, the training score is 0.98 and the validation score is 0.62. At 200 examples, training is 0.96 and validation is 0.74. At 800 examples, training is 0.94 and validation is 0.85. The training line stays high and dips slightly as memorization gets harder, while the validation line climbs steadily toward it. The wide gap at small sizes is the signature of a model that fits a little data well but generalizes poorly. The closing gap suggests more examples would likely lift validation accuracy further.\n\nNow picture a second model on the same 1,000 pictures. At 50 examples, training sits near 0.72 and validation near 0.68. At 200, training is 0.73 and validation is 0.70. At 800, training is 0.74 and validation is 0.71. Both lines stay flat and close together at every size. This low plateau suggests the model is too simple for the pattern, so extra data mostly repeats what it already cannot capture. The first shape invites more data, the second invites a richer model or better features.\n\nThese shapes suggest experiments rather than prove causes. A rising validation line could also reflect easier examples arriving later, or a lucky split. To reduce that risk, keep the evaluation design fixed, shuffle examples consistently, and repeat the split several times. Report the spread across folds, not just the average. A curve is evidence to guide the next test, not a guarantee of improvement.\n\nIn a classroom, give pairs a deck of picture cards labeled cat or dog. Students train a simple rule on 4 cards, then test on 8 held-out cards, recording training and test scores. Repeat with 8, 16, and all training cards, plotting both scores on a shared chart with sample size on the horizontal axis. Ask each pair to write one sentence predicting whether 10 more cards would help and why.\n\nClose by comparing pairs. Some charts will show a high training line with a rising validation line. Others will show two low, flat lines. Ask the class which chart suggests collecting more cards and which suggests changing the rule. Students can defend their choice with their plotted points, and the teacher can note that the pattern guides the next experiment rather than settling the question.",
+    "coreIdeas": [
+      "Plot training and validation scores against training-set size using one fixed evaluation design so the two lines are comparable.",
+      "A high training score with a validation score that climbs and narrows the gap suggests more data may improve generalization.",
+      "Two low, flat, close lines suggest the model is too simple, so adding data alone is unlikely to raise the score."
+    ],
+    "educationConnection": "Students use a labeled card deck to train a simple rule at 4, 8, 16, and all cards, test on held-out cards, plot both scores, and write a prediction about whether ten more cards would help.",
+    "relatedConcepts": [
+      "validation set",
+      "generalization gap",
+      "bias and variance"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Learning curve",
+        "url": "https://scikit-learn.org/stable/modules/learning_curve.html#learning-curve"
+      },
+      {
+        "label": "scikit-learn — Plotting Learning Curves and Checking Models’ Scalability",
+        "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_learning_curve.html"
+      }
+    ],
+    "createdAt": "2026-11-26T08:00:00.000Z"
+  },
+  {
+    "id": "academy-264",
+    "listingIdentifier": "Educational Theory 132",
+    "slug": "deliberating-about-a-public-question",
+    "title": "Deliberating About a Public Question",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "civil dialogue",
+      "evidence evaluation",
+      "public reasoning"
+    ],
+    "image": "/images/academy/covers/academy-264-deliberating-about-a-public-question.png",
+    "imageAlt": "Two students indicate coloured paths on a raised neighbourhood map with a bridge while their civics teacher listens.",
+    "summaryAudio": "/audio/academy/academy-264-deliberating-about-a-public-question-summary.m4a",
+    "summaryAudioTitle": "Listen to Deliberating About a Public Question",
+    "shortSummary": "A lesson on deliberating a community accessibility route choice, showing how to separate factual claims from values, restate a rival option fairly, and keep disagreement open.",
+    "fullSummary": "The old footbridge at the riverside district has a steep approach, and the town must choose how to make the district reachable for everyone. Option A adds a gently sloped ramp and widens the path to the existing bridge. Option B builds a longer boardwalk that bypasses the bridge entirely. Both aim at the same goal, and both carry real costs. Deliberation is the disciplined work of weighing such options together, not the race to win an argument. It asks a group to restate each option fairly, sort factual claims from value claims, check evidence, and leave room for people to revise their views.\n\nEngineers estimate the ramp route costs about 400,000 dollars and could open in roughly six months. The boardwalk costs about 650,000 dollars and takes about ten months. A survey suggests the ramp path is steeper than ideal for some wheelchair users during wet weather, while the boardwalk stays level. A supporter of Option A can describe the case for Option B in these terms. \"The boardwalk costs more and opens later, but it gives a level route that does not depend on bridge repairs.\" Notice this sentence names the rival's strongest point rather than a weak one. That is the test of fair restatement.\n\nNext, separate claims. \"The ramp exceeds a 1-in-12 slope for part of its length\" is factual and can be checked against measurements. \"A level route matters more than a faster opening\" is a value judgment about priorities. Deliberation goes wrong when a value preference is dressed as a measurement. If the bridge is scheduled for replacement in two years, the ramp's savings may shrink, so the cost gap deserves a second look. Evidence can shift a decision without settling the underlying values.\n\nParticipation needs safeguards. Set ground rules that protect quieter voices and allow anyone to pass. Keep personal medical details out of discussion. Use hypothetical users rather than asking students to speak for real disabled classmates. A facilitator can summarize both sides before opening the floor, and can note where consensus is not required.\n\nDivide students into two planning teams and one review panel. Each team writes its case on a shared sheet with two columns, one for checkable facts and one for values. Teams then swap sheets and must restate the other side in one sentence the other team accepts as fair. The panel marks which claims need evidence. A closing round asks each student to name one point that could change their mind and one point of remaining disagreement. The teacher records these on the board without scoring them.\n\nThe lesson ends where deliberation should, with a clearer map of agreement and honest difference. Students leave knowing which facts to verify, which values are in tension, and what a fair rival sounds like.",
+    "coreIdeas": [
+      "Teach students to restate an opposing option in a sentence its supporters would accept as fair before evaluating it.",
+      "Have students sort each claim into checkable facts or value priorities so preferences are not disguised as measurements.",
+      "Close deliberation by asking what evidence could change a mind and where disagreement honestly remains."
+    ],
+    "educationConnection": "In a civics or science class, run a two-team planning exercise on a hypothetical accessible route, with a review panel flagging claims that need evidence and a closing round naming points of remaining disagreement.",
+    "relatedConcepts": [
+      "civil dialogue",
+      "tradeoff analysis",
+      "evidence versus values"
+    ],
+    "sourceUrls": [
+      {
+        "label": "National Constitution Center — Civil Dialogue Primer",
+        "url": "https://constitutioncenter.org/education/classroom-resources-by-topic/civil-dialogue-primer"
+      },
+      {
+        "label": "National Constitution Center — Constitutional Conversations and Civil Dialogue Toolkit",
+        "url": "https://constitutioncenter.org/media/files/Toolkit_Final_%28RBI%29.pdf"
+      }
+    ],
+    "createdAt": "2026-11-26T08:00:00.000Z"
+  },
+  {
+    "id": "academy-265",
+    "listingIdentifier": "AI Knowledge 133",
+    "slug": "evaluating-ranked-results-with-discounted-gain",
+    "title": "Evaluating Ranked Results With Discounted Gain",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "discounted cumulative gain",
+      "ranked relevance",
+      "NDCG"
+    ],
+    "image": "/images/academy/covers/academy-265-evaluating-ranked-results-with-discounted-gain.png",
+    "imageAlt": "A learner places an illustrated book card at the top of a ranked list while a librarian points to the next position.",
+    "summaryAudio": "/audio/academy/academy-265-evaluating-ranked-results-with-discounted-gain-summary.m4a",
+    "summaryAudioTitle": "Listen to Evaluating Ranked Results With Discounted Gain",
+    "shortSummary": "Discounted cumulative gain scores a ranked list by adding graded relevance scores and shrinking each one with a logarithmic discount by position. Normalizing against the ideal ordering at the same cutoff turns the total into a comparable number between zero and one.",
+    "fullSummary": "A search box returns a list, and the list has an order. Some results matter a lot, some a little, some not at all. Discounted Cumulative Gain, usually shortened to DCG, turns that situation into a number. Each item carries a graded relevance score, a judgment such as 3 for excellent, 2 for useful, 1 for marginal and 0 for irrelevant. The score is divided by a discount that grows with position, commonly the base-two logarithm of the sum of the position and one. Position 1 divides by log2(2), which is 1, so the top item keeps its full value. Position 2 divides by log2(3), about 1.585. Position 3 divides by 2. Later items contribute less even when their judgments are high.\n\nSuppose three documents have relevance scores 3, 1 and 2. In the order 3, 1, 2 the contributions are 3/1, 1/1.585 and 2/2, giving 3 plus 0.63 plus 1, a DCG of about 4.63 at cutoff 3. Now move the score of 2 to the front, keeping the same three items. The order 2, 3, 1 gives 2 plus 3/1.585 plus 1/2, which is 2 plus 1.89 plus 0.50, about 4.39. Here the original order wins. Reverse the test and put the best item first. The order 3, 2, 1 gives 3 plus 2/1.585 plus 1/2, about 4.76. Promoting the strongest item upward improves the total, which is the behavior the metric is designed to reward.\n\nRaw DCG depends on the judgments and on the cutoff, so comparing two queries is awkward. Normalization fixes this. Sort the same items into their best possible order at the same cutoff, compute that ideal DCG, and divide. In the first ordering above, the ideal is the 3, 2, 1 arrangement at about 4.76, so the normalized score is 4.63 divided by 4.76, roughly 0.97. With nonnegative judgments and a positive ideal DCG, the result lies between zero and one. When every judgment is zero, the ideal DCG is zero, and dividing by zero is undefined. A common convention reports 0 in that situation, since the ranking has no relevant material to reward. Teams should state this rule explicitly rather than let it vary silently between tools.\n\nStudents can work in pairs with four cards labeled with relevance scores. They arrange the cards, compute DCG at cutoff 3, then rearrange and recompute. Each pair writes the two sums on the board and explains which move helped and why. The visible arithmetic shows whether students understand that the discount, not just the labels, drives the total. A teacher might ask what happens if the top card is a zero and the second card is a three. The pair computes 0 plus 3 divided by 1.585, about 1.89, and sees that a three in second place contributes slightly less than a two in first place, yet more than a one in first place.\n\nDCG rewards putting strong judgments early and tolerates weaker ones later. Normalizing makes lists of different lengths and judgment scales easier to compare, provided the cutoff and the zero-gain convention are stated.",
+    "coreIdeas": [
+      "At rank r, divide the relevance score by log₂(r + 1). Sum these gains through the chosen cutoff.",
+      "For nonnegative gains, dividing DCG by a positive ideal DCG at the same cutoff produces a normalized score between zero and one.",
+      "State the convention that a zero ideal DCG yields a normalized score of 0, because division by zero is undefined and the list has no relevant material."
+    ],
+    "educationConnection": "Students arrange four relevance-score cards, compute DCG at cutoff 3 for two orderings, and write both sums on the board to explain which rearrangement raised the total and why the discount mattered.",
+    "relatedConcepts": [
+      "precision at k",
+      "mean reciprocal rank",
+      "graded relevance judgments"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — dcg_score",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.dcg_score.html"
+      },
+      {
+        "label": "scikit-learn — ndcg_score",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ndcg_score.html"
+      }
+    ],
+    "createdAt": "2026-11-27T08:00:00.000Z"
+  },
+  {
+    "id": "academy-266",
+    "listingIdentifier": "Educational Theory 133",
+    "slug": "oral-history-as-situated-evidence",
+    "title": "Oral History as Situated Evidence",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "oral history",
+      "evidence literacy",
+      "situated knowledge"
+    ],
+    "image": "/images/academy/covers/academy-266-oral-history-as-situated-evidence.png",
+    "imageAlt": "An instructor holds an archival dock photograph while a learner points to a mark on a timeline beside a small speaker.",
+    "summaryAudio": "/audio/academy/academy-266-oral-history-as-situated-evidence-summary.m4a",
+    "summaryAudioTitle": "Listen to Oral History as Situated Evidence",
+    "shortSummary": "This lesson shows how a narrator's memory of an experience differs from a dated record, using a hypothetical dock-closing interview to teach consent, access, and interpretive caution.",
+    "fullSummary": "A narrator's memory and a dated record answer different questions. Oral history captures how someone experienced and now recalls an event, filtered through time and later context. A record such as a port authority minute or a newspaper notice documents a date. Neither replaces the other, and a careful reader keeps them separate before asking how they might connect.\n\nTake a hypothetical case. A retired dockworker recalls the harbour closing \"in the spring, just after my daughter started school.\" The interview is recorded and transcribed. The researcher then finds a port authority notice dated 14 October 1981 announcing the closure. The memory places the event in spring. The document dates an announcement. It leaves the last working day open. Read each account for the question it can answer. the recollection is evidence of how the closure is remembered and felt, and the notice is evidence of an administrative date. Perhaps the family moved that spring, or the school term anchored the memory. The interviewer can ask, \"You mentioned spring. What else was happening around then?\" The answer may clarify the timeline or deepen our understanding of why the season matters.\n\nIf a narrator says \"I signed the closure order on 14 October,\" that is a claim about a specific act, and the dated notice becomes directly relevant. Memory can offer evidence about events, but its reliability varies with the kind of claim. The distinction is not memory versus fact. It is a question of what kind of evidence each source provides.\n\nEthics shape what can be done with the recording. Consent should cover the interview's purposes, the recording process, any review of the transcript, plans for preservation, and potential uses. Narrators should know who may access the material and for what. If an archive later proposes a public exhibition, check the permissions and agreements for this interview. Discuss a new use with the narrator where appropriate. Explain who will hold the files, how access conditions will be recorded and what choices remain open before the recording is shared.\n\nSet an invented interview beside a dated announcement. Give pairs a short invented transcript and a dated notice that conflict. Ask students to write two columns, \"What this source tells us\" and \"What it cannot tell us,\" then draft one follow-up question. Post the columns and compare. The visible columns show whether students are treating each source as evidence for a particular claim or collapsing them into a single verdict. Discussion can then address who holds the recording, who may listen and which uses the narrator intended.\n\nSituated evidence asks readers to locate each source in its purpose and limits. A date and a recollection can sit side by side, each answering a different question, until a better question brings them into conversation.",
+    "coreIdeas": [
+      "Separate what a source can establish from what it cannot, and match each claim to the right kind of evidence.",
+      "Design follow-up questions that explore context rather than treating a timeline mismatch as a simple error.",
+      "Explain consent, intended uses, and access clearly before recording, and revisit them when materials are shared or archived."
+    ],
+    "educationConnection": "Students compare an invented oral history excerpt with a dated notice, fill two columns on what each source can and cannot show, then write one follow-up question for the narrator.",
+    "relatedConcepts": [
+      "triangulation",
+      "informed consent",
+      "provenance"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Oral History Association — Oral History Best Practices",
+        "url": "https://oralhistory.org/best-practices/"
+      },
+      {
+        "label": "Oral History Association — OHA Core Principles",
+        "url": "https://oralhistory.org/oha-core-principles/"
+      }
+    ],
+    "createdAt": "2026-11-27T08:00:00.000Z"
+  },
+  {
+    "id": "academy-267",
+    "listingIdentifier": "AI Knowledge 134",
+    "slug": "forecast-evaluation-with-time-ordered-splits",
+    "title": "Forecast Evaluation With Time-Ordered Splits",
+    "track": "ai-knowledge",
+    "level": "core",
+    "tags": [
+      "walk-forward validation",
+      "time series forecasting",
+      "baseline comparison"
+    ],
+    "image": "/images/academy/covers/academy-267-forecast-evaluation-with-time-ordered-splits.png",
+    "imageAlt": "A librarian traces the earlier section of a folded time-series chart while a learner positions a clear window before its dotted forecast.",
+    "summaryAudio": "/audio/academy/academy-267-forecast-evaluation-with-time-ordered-splits-summary.m4a",
+    "summaryAudioTitle": "Listen to Forecast Evaluation With Time-Ordered Splits",
+    "shortSummary": "Walk-forward evaluation trains on past weeks only and tests on the weeks that follow, mirroring real forecasting. A baseline and honest predictor availability keep the comparison fair.",
+    "fullSummary": "A library counts visitors every week. Suppose the director wants a forecast for week 41 using the 40 weekly counts already recorded. A random shuffle would scatter future weeks into the training set, so the model could learn from data it would never have had at decision time. Walk-forward evaluation avoids this. Train on weeks 1 to 20 and forecast week 21, then train on weeks 1 to 21 and forecast week 22, and continue to the end. Each training window expands and always ends before the week being predicted.\n\nPredictor availability matters as much as the split. Imagine the model uses the number of events advertised that week. If the events calendar is published two weeks ahead, a forecast made for week 30 can use the calendar for weeks 30 and 31 but not the attendance figure from week 30 itself, which arrives after the forecast is issued. Write down the publication date of each predictor and compare it with the forecast date. A predictor that fails this check belongs in the model only if you can obtain it earlier in practice.\n\nA gap parameter creates a buffer. If visitor counts are reported with a one-week delay, you might leave a one-week gap between training data and the test week so the model never sees a value that was unavailable when the forecast was issued. For a two-week gap with test week 30, training ends at week 27, leaving weeks 28 and 29 excluded. If training ends at week 28 and test week 30, only week 29 lies between them. The gap costs data, so keep it as small as the reporting delay allows and state the delay you assumed.\n\nOne-step and multi-step forecasts differ. A one-step forecast predicts week 21 from weeks 1 to 20. A three-step forecast predicts weeks 21, 22 and 23 from the same window, and the later predictions rest on weaker information. Across folds, one-step errors and three-step errors should be reported separately because they answer different questions. Averaging them hides which horizon is hard, and a model that is strong at one step may lose its advantage at three.\n\nInclude a baseline. A simple baseline predicts next week equals this week, or equals the average of the last four weeks. If a model cannot beat that baseline on the same walk-forward folds, its extra complexity has not earned its place. Walk-forward evaluation assumes the future resembles the past. If a holiday week falls in the test period, error may rise for reasons no split can fix, and you should say so rather than tune the split until numbers look tidy.\n\nFor a classroom task, give students 12 weekly counts on cards and ask pairs to build three folds by hand. They write the training weeks and test week on a grid, then mark which predictors were truly available on the forecast date. Each pair presents one fold and explains a choice. The visible grid makes their reasoning inspectable, and a quick vote on whether the baseline or the model wins prompts useful argument.",
+    "coreIdeas": [
+      "Train only on weeks that precede the forecast week, expanding the window as time moves forward.",
+      "Check that every predictor would have been published before the forecast date, adding a gap when reporting delays exist.",
+      "Report one-step and multi-step errors separately and compare both against a simple baseline."
+    ],
+    "educationConnection": "Students lay out 12 weekly visitor counts as cards, build three walk-forward folds on a grid, and mark which predictors were available on each forecast date before comparing a model with a last-week baseline.",
+    "relatedConcepts": [
+      "Expanding window",
+      "Data leakage",
+      "Forecast horizon"
+    ],
+    "sourceUrls": [
+      {
+        "label": "scikit-learn — Cross-validation: evaluating estimator performance",
+        "url": "https://scikit-learn.org/stable/modules/cross_validation.html#time-series-split"
+      },
+      {
+        "label": "scikit-learn — TimeSeriesSplit",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+      }
+    ],
+    "createdAt": "2026-11-28T08:00:00.000Z"
+  },
+  {
+    "id": "academy-268",
+    "listingIdentifier": "Educational Theory 134",
+    "slug": "contextualizing-historical-evidence",
+    "title": "Contextualizing Historical Evidence",
+    "track": "educational-theory",
+    "level": "core",
+    "tags": [
+      "historical thinking",
+      "contextualization",
+      "primary sources"
+    ],
+    "image": "/images/academy/covers/academy-268-contextualizing-historical-evidence.png",
+    "imageAlt": "In a railway museum, a student traces a route on an old map while holding a letter and an educator checks a timetable.",
+    "summaryAudio": "/audio/academy/academy-268-contextualizing-historical-evidence-summary.m4a",
+    "summaryAudioTitle": "Listen to Contextualizing Historical Evidence",
+    "shortSummary": "A worked example of a traveller's letter and period timetables shows how careful contextualization, not hindsight, clarifies what words like 'late' and 'near' meant in their own time.",
+    "fullSummary": "A letter from a traveller who missed a train can look like a simple record of carelessness. Contextualizing historical evidence means placing that letter in its own circumstances before judging the writer. Sourcing, close reading and corroboration work together. We identify who wrote, when and why, then read words closely, then compare with other evidence from the same period. Knowing the train left can lead us to assume the writer should have known too.\n\nTake an ordinary travel scenario from 1850. A merchant writes that he reached the station \"near eight\" and found the train gone. A period timetable shows the departure at 7:45 and a printed note that clocks along the line were not yet uniform. A route map shows his inn was a mile from the station on an unlit road. \"Near eight\" may have meant a quarter to, by his own town's clock. \"Late\" is his verdict on himself, not a measurement. The timetable and the letter are evidence of different kinds, and the map supplies distance and terrain.\n\nInterpretation follows carefully. The merchant may have left in good time by local standards and still missed a train running on railway time. That is a reasonable inference, not a certainty. Historical circumstance explains possibilities but does not excuse every choice. If a second letter from the same week shows he lingered at breakfast, circumstance alone cannot carry the explanation. Context widens the range of plausible readings without deciding among them for us.\n\nA further guard is date discipline. A timetable from 1852 and a map from 1840 cannot be blended silently with an 1850 letter. Each item answers a question about its own moment. When dates differ, say so and treat the mismatch as part of the puzzle rather than smoothing it away. Ask what changed between the dates, such as a new station or a revised schedule, and let that change become a question rather than an assumption.\n\nIn class, give pairs the letter, a timetable and a map, then ask them to annotate every time and distance word with a question. Students might write \"near eight by whose clock?\" beside the phrase. Collect these annotations on a shared board and sort them into observations, inferences and open questions. The visible record lets you hear reasoning and correct leaps, and it shows students that good history often ends in a sharper question rather than a verdict.\n\nReturning to the merchant, the lesson is not that he was punctual or careless. It is that \"late\" and \"near\" are claims about a world of clocks, roads and schedules we must reconstruct. Contextualizing evidence means rebuilding that world from dated sources, holding explanations loosely, and letting the document speak before our hindsight does.",
+    "coreIdeas": [
+      "Ask students to annotate every time and distance word in a document with a question about whose measurement or clock it assumes.",
+      "Keep each source tied to its own date and name mismatches openly instead of blending evidence from different years.",
+      "Treat circumstance as widening plausible explanations while still requiring evidence for any specific choice a person made."
+    ],
+    "educationConnection": "Pairs annotate a hypothetical 1850 letter, timetable and route map, then sort their notes into observations, inferences and open questions on a shared board so the teacher can see and respond to their reasoning.",
+    "relatedConcepts": [
+      "Sourcing",
+      "Corroboration",
+      "Anachronism"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Digital Inquiry Group — Historical Thinking Chart",
+        "url": "https://www.inquirygroup.org/history-lessons/historical-thinking-chart"
+      },
+      {
+        "label": "Library of Congress — Teacher’s Guides and Primary Source Analysis Tool",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/guides/"
+      }
+    ],
+    "createdAt": "2026-11-28T08:00:00.000Z"
   }
 ];

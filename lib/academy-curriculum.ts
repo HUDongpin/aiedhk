@@ -139,6 +139,15 @@ const aiTopics = [
   ["histogram-based-gradient-boosting", "Histogram-Based Gradient Boosting"],
   ["anomaly-detection-with-isolation-forests", "Anomaly Detection With Isolation Forests"],
   ["mixture-models-and-soft-cluster-membership", "Mixture Models and Soft Cluster Membership"],
+  ["hierarchical-clustering-and-dendrograms", "Hierarchical Clustering and Dendrograms"],
+  ["density-based-clustering-with-dbscan", "Density-Based Clustering With DBSCAN"],
+  ["nonnegative-matrix-factorization", "Nonnegative Matrix Factorization"],
+  ["using-sparse-matrices-for-text", "Using Sparse Matrices for Text"],
+  ["incremental-learning-from-mini-batches", "Incremental Learning From Mini-Batches"],
+  ["hyperparameter-search-under-a-fixed-budget", "Hyperparameter Search Under a Fixed Budget"],
+  ["learning-curves-for-training-set-size", "Learning Curves for Training-Set Size"],
+  ["evaluating-ranked-results-with-discounted-gain", "Evaluating Ranked Results With Discounted Gain"],
+  ["forecast-evaluation-with-time-ordered-splits", "Forecast Evaluation With Time-Ordered Splits"],
 ] as const;
 
 const theoryTopics = [
@@ -267,6 +276,15 @@ const theoryTopics = [
   ["scientific-models-as-revisable-explanations", "Scientific Models as Revisable Explanations"],
   ["designing-fair-comparisons-in-science", "Designing Fair Comparisons in Science"],
   ["mechanistic-explanations-in-science", "Mechanistic Explanations in Science"],
+  ["systems-thinking-with-stocks-and-flows", "Systems Thinking With Stocks and Flows"],
+  ["reasoning-across-scales-in-science", "Reasoning Across Scales in Science"],
+  ["engineering-design-under-competing-criteria", "Engineering Design Under Competing Criteria"],
+  ["sourcing-historical-documents", "Sourcing Historical Documents"],
+  ["corroborating-historical-accounts", "Corroborating Historical Accounts"],
+  ["lateral-reading-to-evaluate-online-sources", "Lateral Reading to Evaluate Online Sources"],
+  ["deliberating-about-a-public-question", "Deliberating About a Public Question"],
+  ["oral-history-as-situated-evidence", "Oral History as Situated Evidence"],
+  ["contextualizing-historical-evidence", "Contextualizing Historical Evidence"],
 ] as const;
 
 const explicitLaunchLevels: Record<string, AcademyLevel> = {

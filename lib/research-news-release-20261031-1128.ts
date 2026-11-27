@@ -1714,5 +1714,786 @@ export const researchNewsAutumn2026: ResearchPaper[] = [
     "summaryAudio": "/audio/research/aied-290-autumn-summary.m4a",
     "summaryAudioTitle": "Listen to the summary",
     "createdAt": "2026-11-19"
+  },
+  {
+    "id": "aied-291",
+    "slug": "research-design-students-use-simulated-interviews-differently-before-and-after-human-interviews",
+    "title": "Preprint: Design students use simulated interviews differently before and after human interviews",
+    "authors": [
+      "Osnat Mokryn",
+      "Oshrat Ayalon",
+      "Noga Dines",
+      "Orit Shaer"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Design students described using a simulated stakeholder differently depending on whether they had already interviewed a person. Teams’ final designs more often represented concerns from human interviews, with some concerns shared across both sources.",
+    "fullSummary": "In a semester-long sociotechnical design course, eight student teams built and interviewed AI-simulated stakeholders (AIS) alongside real human stakeholders. A structured analysis found that 90.7 percent of prominent pain points raised by human interviewees had a corresponding element in the final design, compared with 68.8 percent of prominent AI-raised pain points. These percentages overlap because 12 pain points were raised by both sources, so they do not prove that human input was more influential. Still, concerns from real people were more often traceable into design artifacts.\n\nThe course required every team to construct, peer-review, and evaluate an AIS before assignments were made. Teams were then randomly split: four interviewed their AIS first, and four interviewed a human stakeholder first. The study examined how this formal interview order related to students' expectations, interpretations, and practices, along with how insights from each source showed up in design decisions. The authors emphasize that all findings are exploratory patterns from a small, single-institution sample, not causal effects.\n\nWhen students compared the two sources, they repeatedly said AIS responses felt general, stereotyped, and solution-oriented. For example, one student described the AIS as \"very vanilla,\" while another said it gave answers that matched expectations rather than revealing surprising details. Human interviews, by contrast, were seen as messier, more emotionally charged, and more likely to surface contradictions or hesitations. Students said these messy qualities made human input feel more authentic and more consequential for design.\n\nThe study traced interview-derived pain points into final design artifacts using a coding scheme that distinguished between no correspondence, contextual reference, researcher-inferred feature correspondence, and student-reported foundational influence. Intercoder reliability on a subsample was substantial, with Krippendorff's alpha ranging from 0.746 to 0.850 across categories. This method allowed the team to describe how often a concern was carried forward without assuming one source caused a design change.\n\nSequence mattered in how students described the AIS's role. Teams that interviewed AIS first often treated it as a provisional frame, a way to test interview questions and prepare for the human meeting. Later, they revised or discarded parts of the AIS's broad picture when real people offered more specific or unexpected information. Teams that interviewed a human first more often used the AIS afterward to validate themes they had already heard or to think through possible extensions. In both conditions, students called the AIS an \"anchor,\" but its function changed with its position.\n\nStudents also said they did not fully trust AI answers until a real interview confirmed them. Human stakeholder interviews were treated as immediately credible, even when incomplete or inconsistent. This trust difference may help explain why human-derived concerns appeared more often in final designs, though the study does not measure decision weight directly.\n\nSeveral limitations are acknowledged. The sample included 21 students in eight teams from a single course, and post-course interviews involved only three students, all from AIS-first teams. Teams chose different project domains and stakeholder roles, and they were free to adapt their AIS between interviews. These factors mean the observed patterns cannot be separated from the specific conditions or generalized to other settings. The study also does not examine whether students would retain human participation if it were optional.",
+    "keyTakeaways": [
+      "Prominent human-stakeholder pain points were more often reflected in final design artifacts (39/43) than prominent AIS-derived pain points (22/32), but these overlapping rates do not show causation.",
+      "Students who interviewed AIS first treated it as a provisional frame to be revised later, while those who interviewed a human first used AIS mainly for validation and comparison.",
+      "Students consistently described AIS responses as general, stereotyped, and solution-oriented, whereas human interviews were seen as messier, more emotional, and more credible."
+    ],
+    "whyItMatters": "A course designer can ask students to mark which concerns came from a person, which came from a simulation, and which informed their design.",
+    "tags": [
+      "design education",
+      "AI-simulated stakeholders",
+      "interview sequencing",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.22740v1",
+    "sourceUrls": [
+      {
+        "label": "AI as Anchor: How Interview Sequencing Relates to the Appropriation of Synthetic Stakeholder Voices in Design Education",
+        "url": "https://arxiv.org/abs/2611.22740v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.22740v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-291-autumn.webp",
+    "imageAlt": "A design student compares interview notes and a sketch of a ramp with a tabletop accessibility prototype linked by teal cord.",
+    "summaryImage": "/images/research/summary/aied-291-autumn-summary.webp",
+    "summaryImageAlt": "A design student compares interview notes and a sketch of a ramp with a tabletop accessibility prototype linked by teal cord.",
+    "summaryAudio": "/audio/research/aied-291-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "aied-292",
+    "slug": "news-gemini-notebook-can-build-interactive-sites-from-a-collection-of-sources",
+    "title": "Industry news: Gemini Notebook can build interactive sites from a collection of sources",
+    "authors": [
+      "Google"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Gemini Notebook",
+      "interactive learning tools",
+      "Google Workspace update"
+    ],
+    "shortSummary": "Google announced that Gemini Notebook can turn sources into interactive sites, available globally on the web for users 18 and older. The feature lets users type make me a site and then open or share the result.",
+    "fullSummary": "On November 18, 2026, Google revealed that Gemini Notebook now converts sources into interactive websites. A user enters \"make me a site\" in the Notebook chat, describes the desired build, and then clicks \"Open in a new tab\" to interact or share. The feature is available globally on the web for users 18 and older, with mobile access coming soon. It supports all Google Workspace customers, Workspace Individual subscribers, and personal Google accounts.\n\nAdmins can control who uses Gemini Notebook, but there is no separate admin control for this site-building feature. The rollout is gradual over up to 15 days starting November 16, 2026. The announcement lists three example site types. Visual explainers could include an interactive periodic table or historical timeline for exam preparation. Interactive dashboards could explore data such as quarterly sales performance. Project management trackers could outline tasks and deadlines.\n\nThese examples are presented as possibilities, not confirmed templates or school deployments. The source does not provide evidence of learning outcomes, retention gains, or classroom adoption. Educators should treat the feature as a new authoring surface rather than a proven pedagogical intervention. For teachers, the most immediate use might be turning a set of primary sources into a guided exploration.\n\nA history teacher could upload excerpts from letters, maps, and newspaper articles about a local event. The Notebook could generate a site with clickable regions on the map and linked source cards. Students could then navigate the site to answer questions about perspective and sequence. The teacher would still need to check accuracy, because the generated site reflects the sources provided and the model's interpretation.\n\nA more concrete classroom activity could involve a science teacher building a visual explainer for the water cycle. The teacher might gather diagrams, definitions, and data tables into a Notebook. After typing make me a site with a description of the stages, the tool could produce an interactive diagram where students click each stage to see a definition and an example. The teacher could then share the link through the school's learning management system.\n\nThe announcement does not describe any content moderation, citation behavior, or source verification inside generated sites. Teachers should therefore review generated sites before sharing with students. A school leader might ask teachers to pilot the feature with a small group and document which source types produce the most accurate sites. Because there is no end user setting, any teacher with access to Gemini Notebook can try the feature without additional configuration.\n\nFor teacher educators, this update offers a case study in how generative tools are shifting from text output to interactive artifacts. A professional development session could ask participants to bring three sources on the same topic. They could then generate a site and compare it with a hand-built slide deck. The discussion might focus on what the tool added, what it omitted, and where the teacher needed to intervene.",
+    "keyTakeaways": [
+      "The feature is available globally on the web for users 18 and older, with mobile access coming later.",
+      "Admins can control who uses Gemini Notebook, but there is no separate admin control for the site-building feature.",
+      "The rollout is gradual over up to 15 days starting November 16, 2026."
+    ],
+    "whyItMatters": "An instructor can inspect whether the interactive site preserves the evidence in the source collection before assigning a page to readers.",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html",
+    "sourceUrls": [
+      {
+        "label": "Google announcement, 18 November 2026",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html"
+      }
+    ],
+    "image": "/images/research/covers/aied-292-autumn.webp",
+    "imageAlt": "An instructor places a small barrier across a lit river on a relief model while two students observe at a wetland field station.",
+    "summaryImage": "/images/research/summary/aied-292-autumn-summary.webp",
+    "summaryImageAlt": "An instructor places a small barrier across a lit river on a relief model while two students observe at a wetland field station.",
+    "summaryAudio": "/audio/research/aied-292-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "aied-293",
+    "slug": "research-computing-students-describe-the-trade-offs-of-making-teaching-videos-and-chatbots",
+    "title": "Conference paper: Computing students describe the trade-offs of making teaching videos and chatbots",
+    "authors": [
+      "Lucas G. Zangari",
+      "Olufisayo Omojokun",
+      "Pedro Guillermo Feijóo-García"
+    ],
+    "venue": "2025 IEEE Frontiers in Education Conference (FIE), author manuscript on arXiv",
+    "year": 2025,
+    "type": "conference",
+    "shortSummary": "Nineteen computing students rated their perceived learning highly after designing instructional videos and conversational AI agents in two summer courses. The AI agent task was seen as novel and practical, though some found tools like Dialogflow ES complex.",
+    "fullSummary": "Students in two undergraduate computing courses reported high perceived learning after creating instructional videos and conversational AI agents as part of their final assessments. On a 7-point scale, video creation averaged 5.43 (SD 1.56) and AI agent creation averaged 5.59 (SD 1.25). A majority of students, 57.9% (11 of 19), gave scores of six or seven when asked if creating a conversational agent helped them learn course content.\n\nThe study, presented as a work-in-progress at the 2025 IEEE Frontiers in Education conference, explored how student-created artifacts might foster active learning in a large undergraduate Software Design and Engineering course. The researchers designed a take-home activity asking students to help a peer learn by producing multimedia explanations. The intervention ran in two summer 2024 courses at Georgia Tech: an introductory software design course and a cross-listed senior-level course on user interface software design. Nineteen of 43 enrolled students voluntarily shared their perceptions.\n\nStudents in the software design course completed four tasks. They made a video explaining a mind map of software design topics, recorded a voice-over PowerPoint explaining three design patterns, followed a tutorial to learn Google Dialogflow ES, and then worked in teams to build a conversational AI agent that explained three other design patterns. The interface software course had a parallel structure with three tasks: a mind-map video, a recorded presentation connecting accessibility and visual design readings, and a team-based AI agent summarizing an academic paper. Researchers then surveyed students with six Likert-scale items about applying content, learning, connecting ideas, participating, developing confidence, and gaining professional skills.\n\nOpen-ended responses showed students valued both artifact types but for different reasons. Videos were appreciated for their interactivity and real-world relevance, though some students found the process time-consuming and preferred live presentations. One student wrote that the experience felt more interactive than other final exams and gave them a real-world skill. AI agents were seen as novel and practical. One student said they learned something completely new, while another felt the task got them thinking like a researcher. However, some struggled with the complexity of Dialogflow ES, especially debugging and training the agent. One student noted that the tool was unfamiliar and debugging was sometimes a pain. Another cautioned that conversational agents can go in circles and give inaccurate answers.\n\nThe authors frame the findings as early evidence that designing AI agents may shift students from passive users to active designers. They suggest human-centered AI could be integrated into computing education to encourage creativity and critical thinking. However, the paper describes perceived learning only. No objective learning gains were measured. The study lacked a control group and used overlapping interventions, so it cannot isolate the effect of one artifact type over the other. The sample was small and drawn from voluntary summer courses, limiting generalizability to larger fall or spring semesters. The paper also cannot distinguish whether positive responses came from the authentic nature of the tasks or simply their novelty. Future work will include comparison conditions, larger classes, and links to factual learning outcomes. This work-in-progress offers a concrete starting point for instructors who want to test artifact-based assessments, but it leaves open whether such activities improve measured understanding or long-term skills.",
+    "keyTakeaways": [
+      "Nineteen students reported high perceived learning after creating videos (mean 5.43) and AI agents (mean 5.59) on a 7-point scale, though no objective learning gains were measured.",
+      "Students found the AI agent task novel and engaging but reported challenges with the complexity of Google Dialogflow ES, including debugging and training.",
+      "Because the study lacked a control group, had overlapping interventions, and used a small voluntary summer sample, its comparisons and generalizability are limited."
+    ],
+    "whyItMatters": "This work offers an early, concrete example of how having computing students design conversational AI agents as explanatory artifacts might be used to increase engagement, though instructors should note that the evidence covers perceived learning only and tool complexity may require added support.",
+    "tags": [
+      "student-created artifacts",
+      "AI agents",
+      "computing education",
+      "conference paper"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.23058v1",
+    "sourceUrls": [
+      {
+        "label": "WIP: Exploring Student-Created AI Agents and Instructional Videos to Foster Engagement in Computing Education",
+        "url": "https://arxiv.org/abs/2611.23058v1"
+      },
+      {
+        "label": "Read the full conference paper",
+        "url": "https://arxiv.org/pdf/2611.23058v1"
+      },
+      {
+        "label": "IEEE conference publication record",
+        "url": "https://doi.org/10.1109/FIE63693.2025.11328665"
+      }
+    ],
+    "image": "/images/research/covers/aied-293-autumn.webp",
+    "imageAlt": "A student explains a three-step chatbot diagram on a monitor while a classmate films the demonstration and another listens.",
+    "summaryImage": "/images/research/summary/aied-293-autumn-summary.webp",
+    "summaryImageAlt": "A student explains a three-step chatbot diagram on a monitor while a classmate films the demonstration and another listens.",
+    "summaryAudio": "/audio/research/aied-293-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-21"
+  },
+  {
+    "id": "aied-294",
+    "slug": "news-google-vids-lets-creators-reuse-their-media-across-generated-clips",
+    "title": "Industry news: Google Vids lets creators reuse their media across generated clips",
+    "authors": [
+      "Google"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Google Vids",
+      "AI video generation",
+      "educational technology"
+    ],
+    "shortSummary": "Google Vids adds an Assets section for reusing media within a video project. Google gave separate rollout dates for rapid and scheduled release domains. A media class could use the same photograph to compare alternative sequences.",
+    "fullSummary": "On November 20, 2026, Google revealed that Gemini Omni's video creation in Google Vids now saves user media in a separate Assets area. Creators can pull those images, videos, and audio clips back into later generations within the same project. The tool appears right inside the AI video workflow for immediate retrieval. Neither administrators nor individual users can switch this on or off. It arrives turned on by default for numerous Workspace editions and personal accounts.\n\nThe rollout began gradually for Rapid Release domains on November 17, 2026, with visibility taking up to 15 days. Scheduled Release domains will see a full rollout over one to three days starting December 2, 2026. Availability spans Business Starter, Standard, and Plus, Enterprise editions, Education Standard, Fundamentals, and Plus, and consumer accounts including Google AI Pro and Ultra. Other editions such as Essentials, Frontline, Nonprofits, and Individual are also included. Add-ons like Google AI Pro for Education and AI Expanded Access apply.\n\nFor educators, this update changes how media can be managed inside a video project. A teacher building a lesson video could upload a diagram, a short clip of a science demonstration, and a voiceover, then ask Gemini Omni to generate a draft using those exact assets. Later in the same project, the teacher could reuse the same diagram for a different scene without re-uploading. The Assets section acts as a project-level library, reducing repeated file handling during iterative video creation.\n\nA media arts instructor working with a student on a storyboard might use this in a concrete way. The student could import a photograph of a ceramic bowl they made in class. Using Gemini Omni, they could generate a short sequence where the bowl appears in different lighting or camera angles, all sourced from that one stored asset. The instructor could then ask the student to compare the generated clips and choose one that best matches the intended mood for a portfolio piece.\n\nBecause the feature is on by default with no admin or user controls, schools should plan for how students and staff encounter it. It does not require any configuration, but teachers may want to set norms around asset organization. A project with many reused clips and images could become cluttered, so naming files clearly before uploading might help. The Help Center offers guidance on storing and reusing media files, which could support a short professional development session.\n\nOne practical classroom activity could involve a history teacher preparing a video on local landmarks. The teacher might store three photographs of the same building taken at different times of day. Using Gemini Omni, they could generate a short transition between the photos, then reuse those stored images to create a second clip with a different narration. Students could evaluate which generated transition feels more natural and explain why, practicing visual literacy and media critique.\n\nGeneration caps stay unchanged and appear in separate documentation. Those holding AI Expanded Access add-ons receive higher Omni limits in Vids. Educators need to review their edition and add-on situation to know their available generation count. Because the rollout happens gradually, the Assets section might take up to two weeks after November 17 to appear for some. Google's announcement makes no claims about learning or efficiency effects.",
+    "keyTakeaways": [
+      "Google Vids adds an Assets section to store and reuse media for Gemini Omni video generation within a project.",
+      "The feature is available by default with no admin or end user setting, and rollout begins November 17, 2026 for Rapid Release domains.",
+      "Educators should verify feature visibility in their domain before relying on it for graded assignments."
+    ],
+    "whyItMatters": "Teachers and students can reuse the same images, videos, and audio across multiple generated video drafts, reducing repetitive uploads and supporting iterative creative work.",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html",
+    "sourceUrls": [
+      {
+        "label": "Google announcement, 20 November 2026",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/google-vids-now-lets-you-reuse-your-media-in-video-generation.html"
+      }
+    ],
+    "image": "/images/research/covers/aied-294-autumn.webp",
+    "imageAlt": "A media arts instructor and student compare successive crops of a blue ceramic bowl on a tablet with a pencil storyboard.",
+    "summaryImage": "/images/research/summary/aied-294-autumn-summary.webp",
+    "summaryImageAlt": "A media arts instructor and student compare successive crops of a blue ceramic bowl on a tablet with a pencil storyboard.",
+    "summaryAudio": "/audio/research/aied-294-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-21"
+  },
+  {
+    "id": "aied-295",
+    "slug": "research-a-probability-display-can-change-how-accurately-people-judge-their-own-confidence",
+    "title": "Preprint: A probability display can change how accurately people judge their own confidence",
+    "authors": [
+      "Phillip C. Hegeman",
+      "Eeshan Hasan",
+      "Eungik Lee",
+      "Andrew Caplin",
+      "Jennifer S. Trueblood"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "In a preregistered online experiment, exposure to an AI probability display that was conservative and poorly calibrated for the model's own accuracy improved novices' probability calibration, while a well-calibrated display did not. The improvement stemmed from a global reduction in over-extremity, not learning to discriminate between stimuli.",
+    "fullSummary": "Observing a conservative artificial intelligence probability display improved novices' ability to express calibrated probabilities, even though that display was poorly calibrated for the model's own accuracy. In a preregistered experiment with 300 online participants, those who saw the original model probabilities lowered their calibration error (reliability) from .063 to .041 after AI exposure and testing, while participants who saw recalibrated probabilities or categorical predictions showed almost no change. The improvement came almost entirely from reduced over-extremity, meaning participants became less willing to assign probabilities near 0 or 1.\n\nThe study tested whether AI probability outputs could teach calibration, a decision skill that has resisted conventional training. Calibration matters because people who express certainty that matches their accuracy use AI assistance more appropriately. Existing calibration training often requires expert instruction, many sessions, or hundreds of trials to estimate individual bias, whereas an AI probability offers a cheap trial-by-trial signal. However, a highly accurate AI must be very certain to be well calibrated, which could reinforce novices' tendency toward overconfidence.\n\nThe authors randomly assigned participants to one of three displays of the same 94% accurate convolutional neural network that classified white blood cell images as blast or non-blast: the original conservative probabilities, a recalibrated version with more extreme values, or categorical predictions. Participants completed 100 training trials with ground-truth feedback, then 100 practice trials with the AI prediction shown after each judgment, and finally 120 test trials with no feedback or AI. The original display had a calibration error of .036, while the recalibrated display had an error of .005.\n\nAfter exposure, only the original condition showed credible improvement in reliability, with a difference-in-differences of -0.021 compared to categorical and -0.026 compared to recalibrated. Both comparison conditions had changes near zero. Resolution, which measures discrimination between blast and non-blast cells, improved slightly in all conditions with no credible differences between them. Binarized accuracy also rose similarly across all three conditions. This pattern suggests participants adopted the AI's general level of certainty rather than learning which specific cells were harder.\n\nA linear-in-log-odds model decomposed the calibration change. All conditions began over-extreme, with a slope parameter around 0.28, where 1.0 indicates no extremity bias. The original condition's slope rose by 0.260 to 0.547, far more than the categorical condition's 0.045 increase. Under-prediction bias largely disappeared in all conditions. A Blackwell informativeness analysis confirmed that Phase 3 judgments were at most slightly more informative than Phase 1 judgments, with no condition differences, implying no stimulus-level learning.\n\nThe result suggests a tension for AI-assisted decision education: the probability display best aligned with the model's own accuracy may not be the one that best supports a human learner. A conservative, miscalibrated display can correct novices' over-extremity by modeling an appropriate degree of uncertainty, while a highly certain, well-calibrated display offers no corrective example. However, the effect transferred only as a global shift, not as improved discrimination. The authors caution that this does not justify covertly misreporting model uncertainty. Instead, calibrated model output and pedagogical assistance signals should be treated as distinct design objects.\n\nSeveral limitations apply. The study used a single perceptual task with online novices and a single model at one accuracy level, so generalization to other domains, expertise levels, or less accurate models is unknown. Learning was measured immediately after exposure, not after a delay. The training was deliberately passive, with participants observing probabilities without adaptive feedback. Future work could test whether displays tailored to each learner's current bias produce more durable or stimulus-specific gains. The study is reported in an arXiv preprint.",
+    "keyTakeaways": [
+      "Exposure to a conservative, miscalibrated AI probability display improved calibration by reducing over-extremity, while a well-calibrated display did not.",
+      "The calibration gain was a global shift in certainty, with no condition-specific improvement in discrimination or binarized accuracy.",
+      "The probability display that best represents a model's own accuracy may conflict with the display that best supports a human learner's calibration."
+    ],
+    "whyItMatters": "Educators designing AI supports for judgment training should distinguish between a model's calibrated probability and a pedagogical confidence signal, as a well-calibrated but highly certain display may not correct learners' overconfidence.",
+    "tags": [
+      "probability calibration",
+      "AI-assisted decision education",
+      "human-AI interaction",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.23618v1",
+    "sourceUrls": [
+      {
+        "label": "Miscalibrated AI improves human calibration: An alignment problem for AI-assisted Decision education",
+        "url": "https://arxiv.org/abs/2611.23618v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.23618v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-295-autumn.webp",
+    "imageAlt": "A participant moves a physical slider while comparing two dot patterns on a monitor as an observer holds a clipboard.",
+    "summaryImage": "/images/research/summary/aied-295-autumn-summary.webp",
+    "summaryImageAlt": "A participant moves a physical slider while comparing two dot patterns on a monitor as an observer holds a clipboard.",
+    "summaryAudio": "/audio/research/aied-295-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "aied-296",
+    "slug": "news-four-outside-groups-sign-agreements-to-assess-openai-s-internal-safeguards",
+    "title": "Industry news: Four outside groups sign agreements to assess OpenAI’s internal safeguards",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI safety assessment",
+      "third-party evaluation",
+      "model alignment"
+    ],
+    "shortSummary": "OpenAI has signed agreements with Apollo Research, METR, Transluce, and Goodfire for its first phase of embedded assessments, giving independent experts deep access to internal models and systems to evaluate alignment and safeguards.",
+    "fullSummary": "On November 16, 2026, OpenAI revealed agreements with four independent evaluators—Apollo Research, METR, Transluce, and Goodfire—for its initial round of embedded assessments. These arrangements grant outside experts substantial access to a lab's internal models and systems so they can judge model alignment and safeguard effectiveness over time. The firm stated the initiative extends earlier third-party evaluations and helps meet its obligations under the White House Accord on Super Intelligence.\n\nUnlike standard external audits, embedded assessments let evaluators use some of the same internal resources as OpenAI researchers, including model checkpoints, source code, training and evaluation data, monitoring systems, technical documents, and conversations with relevant staff. This access aims to give evaluators the evidence and context needed for independent testing and to spot failures the lab might not expect. The first assessments concentrate on alignment and safeguards for models during training and internal use.\n\nApollo Research will test whether models could secretly act against their developers' goals and whether OpenAI's safeguards would catch such behavior. Using evidence from training, safety testing, and internal use, Apollo will check four claims in two phases: training did not encourage subversion, robust evaluations and red teaming do not trigger subversion, models have not tried subversion during internal use, and the reasoning behind subversion would be detectable.\n\nMETR will perform two assessments centered on model alignment and monitoring. The alignment assessment will look for misaligned behavior in OpenAI's largest reinforcement learning run so far, including failures that current tests and monitors may have overlooked. Within the chosen run and agreed access, METR would independently set assessment priorities and iterate on searches, analyses, and elicitation experiments. The monitor assessment goes beyond a recent three-week stress testing exercise, but its scope is still being mutually agreed.\n\nTransluce will start with an assessment of OpenAI's post-training alignment evaluations, focusing on their quality and coverage. OpenAI will provide access to selected public and unreleased models, post-training alignment evaluations and results, supporting model behavior data, safety case documentation, and researchers. Both groups plan a follow-on assessment of about eight weeks in early 2027, with broader access to additional models and deeper access to alignment evaluations and release decision information.\n\nGoodfire will embed interpretability researchers and use its platform to analyze model internals. The main goal is training run monitoring, debugging, and alignment. The primary audience for Goodfire's assessments is internal OpenAI researchers, who will use findings to make safety improvements. Goodfire will also publish learnings and findings as the collaboration progresses. OpenAI noted that Apollo Research and Goodfire accept financial compensation, while METR and Transluce do not, though the latter may accept API credits or compute.\n\nA teacher education group could use the announcement to design an evaluation of a much smaller claim. Imagine a vendor says its assistant consistently follows a school’s reading-level guidance. One group would write the claim precisely. Another would specify which prompts, examples, output records and exceptions it needed to inspect. Both would decide beforehand who could publish an unfavorable result. The exercise gives future school leaders a way to distinguish a genuinely independent test from an invitation to watch a polished demonstration.",
+    "keyTakeaways": [
+      "Four independent groups will assess OpenAI’s model alignment and safeguards using internal resources over an extended period.",
+      "Assessors receive access to model checkpoints, training data, monitoring systems, and staff discussions depending on their evaluation scope.",
+      "OpenAI retains rights to redact confidential information and may request responsible disclosure delays for security or safety risks."
+    ],
+    "whyItMatters": "This announcement shows how a major AI developer is structuring independent oversight of its safety work, which could inform classroom discussions about accountability and evidence.",
+    "sourceUrl": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 16 November 2026",
+        "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+      }
+    ],
+    "image": "/images/research/covers/aied-296-autumn.webp",
+    "imageAlt": "Two evaluators independently mark paper checklists at desks separated by a partition, with closed case folders beside them.",
+    "summaryImage": "/images/research/summary/aied-296-autumn-summary.webp",
+    "summaryImageAlt": "Two evaluators independently mark paper checklists at desks separated by a partition, with closed case folders beside them.",
+    "summaryAudio": "/audio/research/aied-296-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "aied-297",
+    "slug": "research-educators-report-using-classroom-tools-outside-institutional-approval-processes",
+    "title": "Preprint: Educators report using classroom tools outside institutional approval processes",
+    "authors": [
+      "Easton Kelso",
+      "Ananta Soneji",
+      "Yan Soshitaishvili",
+      "Sazzadur Rahaman",
+      "Rakibul Hasan"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Two surveys asked US educators and school technology administrators about teaching apps acquired outside the formal procurement process. Participants described why a tool can become essential to a lesson even when its data practices remain unclear.",
+    "fullSummary": "A teacher can discover a useful quiz app through a colleague, try it with a class, and gradually build lessons around it. The person responsible for the school’s technology might first learn about the app when someone asks to connect it to a school account. A US study by Easton Kelso and colleagues examined these two sides of software adoption. In a survey of 375 educators, participants named external apps 1,373 times. The researchers counted 494 distinct apps in those responses.\n\nThe authors used the term “shadow IT” for tools educators acquired independently of their institution’s usual procurement process. The label concerns the route by which a tool entered a particular classroom. Two teachers using the same product might have arrived there differently, one through a school contract and the other through a personal account. The distinction matters because the services and data arrangements available to those teachers may also differ.\n\nThe team recruited current or former US educators through Prolific. Each participant could list up to five apps they had acquired themselves and describe how they discovered them, why they used them, and whether the tools connected with institutional systems. A subsequent survey of 21 system administrators explored the same decisions from the institutional side. The authors recruited this smaller group through professional communities and email. These were accounts volunteered by participants, so the figures describe their use and experiences rather than the national prevalence of any product.\n\nTeaching needs and convenience were the most common reasons for choosing an app. Recommendations from colleagues or supervisors also figured in the responses. Concerns about student data could coexist with continued use. Participants described relying on particular tools in established workflows and having few workable alternatives. Among 94 educators who had stopped using an app, only nine reported using a data deletion feature. Ending a subscription, dropping an activity, and removing records are different steps in the life of a classroom tool.\n\nThe administrator responses help explain why the boundary between approved and independently acquired software could be hard to see. Three of the 21 administrators said their institution clearly prohibited independently sourced tools, while 13 described decisions made case by case. Seven reported recommending such tools themselves. Among educator respondents, roughly a third of those in schools and a quarter of those in higher education knew of an institutional policy on this type of software. Of 107 who reported receiving a warning about the risks, 33 said they changed some aspect of their behaviour.\n\nFor a school evaluating an AI writing assistant, one implication is to ask how teachers and students actually access the service. An institutional licence, a teacher’s personal account, and a student registration may involve different arrangements even when the icon on the screen looks the same. This is an illustration of the distinction the study examines. The arXiv preprint covers many kinds of educational software, including AI tools. Its surveys establish what participants reported about their decisions. They do not independently verify data transfers, contractual terms, or legal compliance for individual classrooms.",
+    "keyTakeaways": [
+      "The 375 educators named 494 distinct apps that they reported acquiring themselves for teaching.",
+      "Thirteen of 21 technology administrators described handling independent software use case by case.",
+      "Only nine of 94 educators who stopped using an app reported using a data deletion feature."
+    ],
+    "whyItMatters": "Knowing how a tool entered a classroom helps a school trace how accounts are created, data are handled, and records can be removed when use ends.",
+    "tags": [
+      "shadow IT",
+      "education privacy",
+      "survey",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.28280v1",
+    "sourceUrls": [
+      {
+        "label": "Investigating Shadow IT Use and Adoption in Educational Institutions and their Privacy Implications",
+        "url": "https://arxiv.org/abs/2611.28280v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.28280v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-297-autumn.webp",
+    "imageAlt": "Two school staff members compare tablets marked with school and personal icons beside a diagram showing two paths to the same service.",
+    "summaryImage": "/images/research/summary/aied-297-autumn-summary.webp",
+    "summaryImageAlt": "Two school staff members compare tablets marked with school and personal icons beside a diagram showing two paths to the same service.",
+    "summaryAudio": "/audio/research/aied-297-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": "aied-298",
+    "slug": "news-anthropic-asks-employers-how-ai-is-changing-work-and-professional-learning",
+    "title": "Industry news: Anthropic asks employers how AI is changing work and professional learning",
+    "authors": [
+      "Anthropic"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "workplace learning",
+      "AI adoption",
+      "organizational change"
+    ],
+    "shortSummary": "In 66 interviews across 58 customer companies, Anthropic researchers heard how firms were redesigning work around AI. One law firm changed its review process to give junior lawyers more opportunity to learn alongside senior colleagues.",
+    "fullSummary": "Anthropic published a qualitative study in a report dated November 23, 2026, based on 66 interviews with 58 enterprise customers. The report examines how businesses adopt AI and reorganize human expertise. Researchers Nathan Wilmers, Maxim Massenkoff, and Peter McCrory report that interviewed companies often saw value by increasing output rather than cutting costs. Interviewees described coding agents bringing software capabilities to nontechnical roles. The study is not a random sample, and value assessments rely on interviewee descriptions rather than quantitative tests.\n\nOne law firm automated mailroom document filing with a system built by a senior developer. The process dropped from five minutes per letter to two API calls that name and file documents automatically. Mail clerks were reportedly amazed, but the report notes this efficiency gain risked job displacement. Another law firm struggled with uneven adoption, producing demand letters with excessive em dashes and errors. Attorneys building apps encountered hallucinated menus and buttons that did not exist.\n\nOne law firm began using AI early and reported that staff embraced it quickly. An AI tool for tracking time reduced the manual effort lawyers spent logging billable hours. As AI became more common, the firm saw that junior lawyers no longer had to produce initial drafts of some legal documents. To keep training intact, the firm set up a process where junior lawyers took the AI-generated draft and collaborated with a senior attorney, reviewing and revising the draft together. This approach kept jobs while retaining human skills.\n\nThe report distinguishes three adoption strategies. Top-down automation can create job insecurity and resistance from experts needed to set up workflows. Bottom-up experimentation leads to unequal adoption and single-task implementations. The highest-value uses involved meaningful reorganization, such as broadening employee roles to own whole workflows or redeploying employees to bottleneck tasks AI cannot do. Some companies built infrastructure to support nondeveloper coding and broad internal data access.\n\nInterviewees mentioned bottlenecks such as experts who resisted AI adoption and tasks that AI did not speed up. With coding becoming faster, activities like code review, sales, and strategic planning need to catch up. Some companies said they cut back on contractors, especially those based overseas. The report suggests these reductions might signal upcoming job losses in international business services. Only two companies reported that AI automation completely removed a role and caused someone to be let go.\n\nFor educators and trainers, the law firm pairing workflow offers a concrete model. A clinic could have a junior professional and senior professional edit a printed document together after an AI draft. The junior might mark proposed changes in the margin, while the senior asks questions about legal reasoning and client impact. Criteria could include accuracy of citations, tone for the audience, and identification of unsupported claims. This activity could preserve formative feedback while using AI output as a starting point.\n\nThe report notes that interviews were anonymous and that the companies are Anthropic customers, many of whom also use other AI tools. The results cannot be generalized without further quantitative studies. The study does not assert that AI improves learning or retention. It demonstrates that organizational changes are needed to gain benefits from transformative technologies. Educators and school administrators could use the three adoption strategies as a framework for discussing workplace learning design, but they should view the scenarios as examples rather than confirmed results.",
+    "keyTakeaways": [
+      "Many respondents described producing more work or developing new services as a source of value.",
+      "The report describes 58 customer organizations, so it cannot estimate how often particular outcomes occur across employers.",
+      "A law firm’s paired review of AI drafts offers a case for discussing how junior professionals receive feedback."
+    ],
+    "whyItMatters": "If AI absorbs a first-draft task through which novices used to learn, supervisors can redesign the review so the novice still has to exercise judgment.",
+    "sourceUrl": "https://assets.claude.com/8d16eb1984611b79bd6ad10ad1de9fc5dbc76a7f.pdf",
+    "sourceUrls": [
+      {
+        "label": "Anthropic announcement, 23 November 2026",
+        "url": "https://assets.claude.com/8d16eb1984611b79bd6ad10ad1de9fc5dbc76a7f.pdf"
+      }
+    ],
+    "image": "/images/research/covers/aied-298-autumn.webp",
+    "imageAlt": "Two people at a university legal clinic compare a marked-up paper draft with a highlighted passage on a laptop.",
+    "summaryImage": "/images/research/summary/aied-298-autumn-summary.webp",
+    "summaryImageAlt": "Two people at a university legal clinic compare a marked-up paper draft with a highlighted passage on a laptop.",
+    "summaryAudio": "/audio/research/aied-298-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": "aied-299",
+    "slug": "research-revising-prompts-changes-how-models-label-teaching-tasks-and-estimate-emotion",
+    "title": "Preprint: Revising prompts changes how models label teaching tasks and estimate emotion",
+    "authors": [
+      "Josh Dean",
+      "Karan Patel",
+      "Gaurangi Raul",
+      "Yu-Zheng Lin",
+      "Jesus Pacheco",
+      "Sicong Shao",
+      "Shalaka Satam",
+      "Soheil Salehi",
+      "Pratik Satam"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Researchers used a second model to revise prompts for estimating sentiment and classifying learning objectives. Agreement improved on held-out examples, although the sentiment reference itself came from a model.",
+    "fullSummary": "Prompt refinement driven by task-specific feedback improved a fixed language model's performance on two educational analysis tasks, according to a new arXiv preprint. For estimating sentiment trajectories across instructional dialogues, mean absolute error fell from 0.742 to 0.702 against a deterministic reference model, while generation variability dropped from 0.307 to 0.238. For multi-label Bloom's Taxonomy classification of learning outcomes, micro-F1 rose from 0.687 to 0.893 and exact-match subset accuracy increased from 0.418 to 0.636.\n\nThe study by Dean and colleagues addressed a practical problem in technical education: language models can produce useful analyses of learner affect and cognitive demand, but their outputs are sensitive to how a prompt is worded and can vary across runs. Such instability complicates dependable use in adaptive systems. The authors tested whether a secondary refiner model could revise the executor prompt based on observed discrepancies, without retraining or fine-tuning the executor itself.\n\nTwo separate feedback loops were evaluated. For sentiment trajectory alignment, the refiner received the dialogue, the mean trajectory predicted over repeated executor generations, and a deterministic reference trajectory produced by a separate model. For Bloom's Taxonomy classification, the refiner received examples where the executor's predicted label vector differed from annotated labels. Refinement used four dialogues for affect and 70 learning outcomes for cognitive classification, while held-out sets of 100 conversations and 1,000 outcomes served for evaluation.\n\nThe affective task used Phi-4 as executor and Nemotron-3-Nano-30B-A3B as the deterministic reference. The cognitive task used GPT-OSS-120B as executor. Both refiner models were Trinity-Large-Preview. All prompts were updated by the refiner but the executor parameters stayed fixed. The best prompt during refinement was selected using refinement-set metrics, then applied to the separate test sets.\n\nOn held-out EduTalk dialogues, the optimized prompt lowered mean absolute error and average standard deviation across stochastic decoding runs. The reduction in variability suggests more consistent outputs, though the reference itself is model-generated rather than human-validated. For Bloom classification, the gains in micro-F1 and subset accuracy reflect better multi-label agreement with human annotations. The paper does not report per-iteration performance, so the results are endpoint comparisons rather than evidence of convergence.\n\nThe paper notes that the affective reference is deterministic but not independent human ground truth, and that matching it more closely does not establish improved detection of actual learner emotion. The Bloom labels come from a prior dataset with reported inter-rater reliability, but the specific subset used was not independently re-annotated. No measures of student learning, retention, or instructional decision quality were included. The authors frame the results as evidence for prompt refinement as a candidate approach, while stressing that human validation and supervised learner studies remain necessary before such signals guide real instruction. In a classroom, a teacher might see an automated dialogue monitor label student frustration erratically across runs. A refined prompt could make that estimate steadier, but would not prove the student is actually frustrated or that an intervention would help.",
+    "keyTakeaways": [
+      "Feedback-driven prompt refinement improved model agreement with a reference and reduced generation variability without updating executor parameters.",
+      "Affective trajectory estimation saw a 5.4% relative error reduction and a 22.5% relative drop in output standard deviation on 100 held-out dialogues.",
+      "Bloom's Taxonomy multi-label classification improved substantially on 1,000 held-out outcomes, with micro-F1 rising from 0.687 to 0.893 and subset accuracy from 0.418 to 0.636."
+    ],
+    "whyItMatters": "A more consistent label can help researchers inspect an analysis, while teachers still need independent evidence that it captures what a learner experienced.",
+    "tags": [
+      "prompt refinement",
+      "affective trajectories",
+      "Bloom's Taxonomy",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.28293v1",
+    "sourceUrls": [
+      {
+        "label": "Feedback-Driven Prompt Refinement for Educational AI: Affective Trajectory Estimation and Bloom's Taxonomy Classification",
+        "url": "https://arxiv.org/abs/2611.28293v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.28293v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-299-autumn.webp",
+    "imageAlt": "Two researchers compare colour-coded annotation cards organised under three symbols, with a teal curve on the glass panel behind them.",
+    "summaryImage": "/images/research/summary/aied-299-autumn-summary.webp",
+    "summaryImageAlt": "Two researchers compare colour-coded annotation cards organised under three symbols, with a teal curve on the glass panel behind them.",
+    "summaryAudio": "/audio/research/aied-299-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-24"
+  },
+  {
+    "id": "aied-300",
+    "slug": "news-two-amateur-astronomers-use-ai-to-flag-potential-planets-in-telescope-records",
+    "title": "Industry news: Two amateur astronomers use AI to flag potential planets in telescope records",
+    "authors": [
+      "OpenAI"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "AI in astronomy",
+      "citizen science",
+      "exoplanet search"
+    ],
+    "shortSummary": "Two amateur astronomers used OpenAI's Codex and Astra to search public telescope data, turning up potential exoplanet signals now under professional review.",
+    "fullSummary": "On November 24, 2026, OpenAI revealed that two amateur astronomers separately employed its tools to hunt for exoplanets. Kevin Bond, an engineer at OpenAI, applied Codex to inspect light curves from around 100,000 stars recorded by the Kepler space telescope. Ethan Byrd, who founded the email infrastructure start-up Primitive, used Astra to examine data from about 19 million stars, relying on NASA's TESS mission and other archives.\n\nBoth searches identified potential exoplanet signals that professional astronomers are now assessing. The announcement describes the transit method, where a planet passing in front of its star causes a small, repeating dip in brightness. Bond's program flagged more than 200 signals, including ten previously confirmed planets, which helped validate the approach. Two of his strongest candidates were independently found by an astronomer at the SETI Institute.\n\nByrd sent one candidate to researchers working on the TESS mission, and two more are awaiting submission. The source notes that confirming a planet can take months or years, requiring additional observations and statistical analysis to rule out other explanations. It also highlights citizen science programs like NASA's Exoplanet Watch, which let people without telescopes request data and learn to plot light curves.\n\nThe announcement frames these efforts as part of a long tradition of amateur astronomers contributing to exoplanet discovery. It does not claim that the candidates are confirmed planets, only that they are leads for further investigation. The source provides concrete details about two stars, KIC 5689121 and KIC 6691030, including their brightness dip periods and possible planet sizes.\n\nThis story offers educators a real-world example of how AI tools can support open-ended scientific inquiry. Teachers could use the described workflow to design classroom activities around authentic data analysis. A practical task might involve students examining a simplified light curve to identify a recurring dip and calculate its period. They could then discuss what other evidence would be needed to confirm a planet.\n\nSuch an activity could help learners understand the difference between a candidate signal and a confirmed discovery. The announcement also suggests ways for students to engage with real astronomy data through citizen science platforms. Educators might guide students to request a dataset from Exoplanet Watch and practice plotting brightness over time. This could build skills in data interpretation and scientific reasoning without requiring advanced equipment.\n\nThe story illustrates how AI can lower barriers to participation in scientific research, though it does not claim improved learning outcomes. Teachers should note that the tools described are not necessarily available for classroom use and that the results are preliminary. The announcement's tone is exploratory, emphasizing curiosity and collaboration rather than definitive findings. It provides a useful case study for discussing the role of AI in science and the importance of independent verification.\n\nFor a student presenting a candidate, the most revealing slide could show the observation that would make them change their mind. A brightness dip that tracks an instrument setting tells a different story from one that returns at regular intervals across independent observations. Defending that distinction would make a sound astronomy assignment even if the candidate ultimately turned out to be something else.",
+    "keyTakeaways": [
+      "Amateur astronomers used Codex and Astra to find potential exoplanet signals in public data.",
+      "A SETI Institute astronomer independently identified two of the same signals in the Kepler observations.",
+      "The source stars need further analysis before scientists can attribute the observed changes in brightness to planets."
+    ],
+    "whyItMatters": "Students can distinguish reproducing a signal in public data from confirming that an orbiting planet caused it.",
+    "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+    "sourceUrls": [
+      {
+        "label": "OpenAI announcement, 24 November 2026",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+      }
+    ],
+    "image": "/images/research/covers/aied-300-autumn.webp",
+    "imageAlt": "At a teaching observatory, a student and instructor examine a dip in a bright cyan light curve beside the telescope.",
+    "summaryImage": "/images/research/summary/aied-300-autumn-summary.webp",
+    "summaryImageAlt": "At a teaching observatory, a student and instructor examine a dip in a bright cyan light curve beside the telescope.",
+    "summaryAudio": "/audio/research/aied-300-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-24"
+  },
+  {
+    "id": "aied-301",
+    "slug": "research-a-tutoring-agent-can-give-good-advice-yet-update-the-wrong-learning-record",
+    "title": "Preprint: A tutoring agent can give good advice yet update the wrong learning record",
+    "authors": [
+      "Shengyao Wang",
+      "Siyuan Su",
+      "Siyu Song",
+      "Mengsong Wu",
+      "Yiming Luo",
+      "Wenbo Wu",
+      "Hao Hao",
+      "Aimin Zhou"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "A tutor can answer correctly while changing a learner record it should have left alone. In a simulated benchmark, training that checked both the reply and its consequences raised strict task success from 51.47 to 80.74 percent.",
+    "fullSummary": "A persistent tutoring agent can give a correct explanation of conditional probability and still corrupt the learner's record. In one example described in the paper, the model saved a clear, accurate handout, then logged a learning event that triggered an automatic profile update even though the student had submitted no work. Across 180 baseline trials, 169 passed content assessment, but 77 of those 169 failed strict completion because of unauthorized profile edits, skipped prerequisites, or unintended side effects.\n\nThe problem is a failure mode the authors call content-state decoupling. Tutoring systems that maintain course files, practice records, and learner profiles must decide not only what to teach, but what to change in the workspace. A text-level judge can overlook silent state corruption, and checking each tool call in isolation does not work because whether a write is valid depends on the learner request, the prior state, and the order of events. The same event-logging operation could be required after a new submission, unauthorized during a concept explanation, or a duplicate violation if the attempt was already recorded.\n\nThe proposed solution, State-Verified Reinforcement Learning, grounds training in verifiable workspace transitions. Each training rollout runs in an isolated sandbox restored from the same initial workspace, with 16 native tools and snapshots taken around every tool call. A deterministic verifier checks tool effects and workflow ordering, and replays native auto-sync rules to separate authorized runtime updates from critical violations such as unsupported mastery edits or duplicate attempts. When there is no critical violation, an independent judge scores pedagogical quality directly from saved artifacts and tool returns rather than agent claims. The terminal reward combines graded execution and content scores, but any critical violation zeroes the episode reward.\n\nThe training suite contained 1,000 verifiable instances, and the evaluation benchmark, InnoBench, had 60 independently authored tasks spanning 11 educational categories. After online group-relative policy optimization from the base model Qwen3.8-27B, category-weighted strict success rose from 51.47% to 80.74%, an increase of 29.27 percentage points with a paired 95% confidence interval of 21.80 to 36.64. Required state-check failures dropped from 63 to 1 across 180 trials, and side-effect failures fell from 84 to 18. Content pass rates stayed essentially unchanged, confirming the gain came from better state management rather than better teaching.\n\nCategory-level results showed the largest improvements where state preservation and execution order matter most. Explanation tasks went from 13 of 30 trials to 30 of 30, practice reuse from 3 of 15 to 15 of 15, and clarification and planning from 0 of 21 to 16 of 21. Small write-only categories such as profile update and scheduling dipped slightly from 6 of 6 to 4 of 6, and diagnostic feedback remained flat at 12 of 30. The paper attributes this to the difficulty of learning selective, context-conditioned updates from an episode-level reward that strongly rewards restraint.\n\nThe trained policy also became more concise, with mean per-turn response length falling by 58.3% from 738 to 308 tokens during training. On seven of eight unseen external benchmarks, output tokens dropped by 17% to 39%, with no regression in general reasoning or tool use and a small improvement on one test. The approach outperformed the strongest reference model by more than 20 points on InnoBench.\n\nSeveral limitations temper these findings. The experiments used a single 27-billion-parameter model, and the scripted learners do not capture real student behavior or long-term learning gains. The paper also suggests that tasks requiring selective multi-field profile updates may need finer-grained, turn-level credit assignment rather than one advantage signal per episode. The evidence is from simulated sandboxes with synthetic personas, not classrooms.",
+    "keyTakeaways": [
+      "Content-state decoupling caused 45.6% of content-passing baseline trials to fail strict execution checks.",
+      "State-Verified RL increased category-weighted strict success from 51.47% to 80.74% and cut required state-check failures from 63 to 1 across 180 trials.",
+      "The trained policy reduced output tokens by 17–39% on seven of eight external benchmarks without regressing on general reasoning or tool use."
+    ],
+    "whyItMatters": "For education researchers and developers, this work shows that reliable long-term tutoring requires explicit verification of workspace state changes, not just dialogue quality, and offers a training method that sharply reduces silent record corruption.",
+    "tags": [
+      "reinforcement learning",
+      "educational agents",
+      "state verification",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.30559v1",
+    "sourceUrls": [
+      {
+        "label": "Learning What to Change: State-Verified Reinforcement Learning for Educational Agents",
+        "url": "https://arxiv.org/abs/2611.30559v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.30559v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-301-autumn.webp",
+    "imageAlt": "A teacher checks a proposed change from eight to nine on two displayed records against a pupil’s unanswered addition exercise.",
+    "summaryImage": "/images/research/summary/aied-301-autumn-summary.webp",
+    "summaryImageAlt": "A teacher checks a proposed change from eight to nine on two displayed records against a pupil’s unanswered addition exercise.",
+    "summaryAudio": "/audio/research/aied-301-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-25"
+  },
+  {
+    "id": "aied-302",
+    "slug": "news-anthropic-lets-users-install-claude-artifacts-as-mac-and-windows-apps",
+    "title": "Industry news: Anthropic lets users install Claude artifacts as Mac and Windows apps",
+    "authors": [
+      "Anthropic"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Claude artifacts",
+      "desktop apps",
+      "school technology"
+    ],
+    "shortSummary": "Anthropic's new Install as app beta lets Claude users turn artifacts into standalone Mac and Windows apps with permission controls. The feature is rolling out on all plans except HIPAA-ready and hybrid deployments.",
+    "fullSummary": "Anthropic stated on November 24, 2026 that Claude artifacts can now become standalone desktop applications for Mac and Windows. The beta feature, named Install as app, is available across all plans. Installed apps open in their own window with a dedicated icon rather than within Claude. Users may distribute these apps, and each one must obtain permission before interacting with the computer. HIPAA-ready organizations and hybrid deployments do not receive this update. Opening an installed app requires an internet connection and Claude sign-in.\n\nWhen an artifact becomes a desktop app, it can call on Claude and the user's connectors. Anthropic says the app refreshes automatically whenever the underlying artifact changes, which simplifies building and maintaining tools for knowledge workers and developers. Requests the app sends to Claude count against the user's existing plan usage limits. Some artifacts cannot be installed, including Claude Docs, Slides, and Sheets. To install, users update Claude for Mac or Windows, open an artifact, and choose Install as app from the Share menu.\n\nInstalled apps can send notifications or add items to the menu bar or system tray. Users choose permissions for each app, and Team and Enterprise admins can toggle app permissions and full access for their organization. Anthropic describes three permission levels. Default allows only what a browser could do. App permissions let an app request features like always-on-top windows, global shortcuts, or notifications. Full computer access lets an app run programs and read, change, or delete files without asking each time.\n\nPermission grants cover only the current version of an app. Claude asks again after every update, even when the user edits their own artifact. If part of an app comes from another website, that part can change without Claude asking again. Users can only give full access to apps they made themselves or, on Team and Enterprise plans, apps made by people in their organization. Anthropic does not review apps before installation, so the company advises users to give full access only to apps they trust.\n\nAnthropic employees have built example apps using this feature. Linnet is a layered image editor. Phosphor is a file manager. Sift sets up folder rules and uses Claude to organize files. Tern is a terminal with Claude assistance. Vitals is a menu bar and tray app for viewing computer performance. The announcement links to more demo apps made by an engineer. These examples illustrate the range of possible tools, from creative work to system monitoring.\n\nFor educators, this feature could support small custom tools without separate packaging or API keys. A music teacher might describe a rhythm practice artifact to Claude, try it in the browser, then install it as an app. The app could open beside a wooden metronome during lessons. It might show a tempo slider, a start button, and a visual beat indicator. Students could tap along and compare their timing to the metronome. The teacher could edit the artifact later to add a simple score log, and the installed app would update automatically.\n\nAdmins should review the rollout status carefully. On Team plans, Install as app is on by default with full access off. On Enterprise plans, it is off until an owner turns it on. Admins can control app permissions and full access for their organization. Because Anthropic does not review apps before installation, schools should set clear policies. Teachers could ask students to install only apps they made themselves and to avoid granting full computer access. This keeps the feature useful while limiting risk on shared or managed devices.",
+    "keyTakeaways": [
+      "Installed apps require permission before interacting with the computer and ask again after every update.",
+      "Full computer access is limited to apps made by the user or their organization, and Anthropic does not review apps.",
+      "Team and Enterprise admins can disable app permissions or full access for their organization."
+    ],
+    "whyItMatters": "A teacher sharing a small practice app can check which permissions its learning activity actually needs before asking a class to install it.",
+    "sourceUrl": "https://claude.com/resources/articles/install-as-app",
+    "sourceUrls": [
+      {
+        "label": "Anthropic announcement, 24 November 2026",
+        "url": "https://claude.com/resources/articles/install-as-app"
+      }
+    ],
+    "image": "/images/research/covers/aied-302-autumn.webp",
+    "imageAlt": "A musician keeps time at the piano while a tablet displays a repeating beat trace beside a wooden metronome.",
+    "summaryImage": "/images/research/summary/aied-302-autumn-summary.webp",
+    "summaryImageAlt": "A musician keeps time at the piano while a tablet displays a repeating beat trace beside a wooden metronome.",
+    "summaryAudio": "/audio/research/aied-302-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-25"
+  },
+  {
+    "id": "aied-303",
+    "slug": "research-aressays-tests-text-recognition-on-egyptian-students-handwritten-arabic-essays",
+    "title": "Preprint: ArEssays tests text recognition on Egyptian students’ handwritten Arabic essays",
+    "authors": [
+      "Hamdy Mubarak",
+      "Anas Madkoor",
+      "Ehsaneddin Asgari",
+      "Majd Hawasly"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "A new corpus of 800 authentic handwritten Arabic essays from Egyptian students shows that leading OCR and vision-language models struggle with children's writing. Fine-tuning on classroom data sharply improves recognition accuracy.",
+    "fullSummary": "Standard optical character recognition systems make frequent errors on authentic handwritten Arabic school essays, with exact word error rates above 40 percent for off-the-shelf models. In a benchmark of 34 systems on the new ArEssays corpus, even advanced vision-language models such as Qwen and Gemma performed poorly on the unsteady baselines, inconsistent spacing, and developmental spelling typical of student handwriting.\n\nThe work addresses a practical challenge. Automated reading of handwritten Arabic essays could support grading, learning analytics, and language feedback, but most existing systems are trained on printed text or adult handwriting. Arabic script adds difficulty because letters change shape depending on position within a word, and children introduce further irregularities like erratic diacritics and irregular sizing. Previous datasets for children's Arabic writing were limited to isolated characters under controlled conditions, leaving multi-paragraph essay recognition largely untested.\n\nResearchers constructed ArEssays, a grade-stratified dataset of 800 authentic handwritten essays from students in grades 4 through 12 in Egypt. Teachers recruited students across five governorates, and students wrote on familiar topics without digital assistance. Each essay was transcribed line by line and also linguistically corrected to fix spelling, orthography, and punctuation, creating paired verbatim and corrected ground truth. The corpus metadata includes grade level, gender, and governorate, and images show realistic variation in lighting and resolution because teachers used mobile phone cameras in ordinary classroom and home conditions.\n\nCorpus analysis documents clear developmental trends. Primary school essays averaged about 69 words, while secondary essays averaged 149 words. Vocabulary richness increased with grade, and average word length grew from under four characters in lower grades to over five in secondary stages. Hamza errors and spacing inconsistencies were common in lower grades, and even secondary essays required many corrections. Image quality varied widely in handwriting clarity and visual noise, reflecting real-world conditions.\n\nBenchmark results revealed large gaps between general-purpose models and fine-tuned specialists. The best off-the-shelf systems had exact character error rates well above 0.2, while the top domain-adapted model achieved an exact character error rate near 0.16. Fine-tuning exclusively on child handwriting improved verbatim transcription, but adding adult and printed text in a second regularization stage degraded performance on student writing. This suggests a trade-off between general robustness and specialized accuracy, and the authors describe a two-stage low-rank adaptation recipe that first adapts to child handwriting and then regularizes on adult and printed corpora.\n\nA separate metric, the delta character error rate between verbatim and corrected outputs, showed that some models silently corrected student spelling rather than transcribing what was actually written. For example, Qwen3.6-35B-A3B had a negative gap of about -0.07, meaning it was more accurate against the corrected text than the verbatim text. This distinction matters for educational applications where a system should preserve errors for later feedback or analysis, and the paired annotation approach provides a concrete way to measure this behavior.\n\nThe evidence leaves open how well the findings transfer beyond Egypt or to harsher image conditions. The authors acknowledge the sample is cross-sectional, not longitudinal, and that extremely degraded pages were partly filtered during construction. The authors describe the dataset and benchmarks in an arXiv preprint.",
+    "keyTakeaways": [
+      "The ArEssays dataset provides 800 authentic handwritten Arabic essays from grades 4–12 with paired verbatim and linguistically corrected transcriptions.",
+      "Off-the-shelf OCR and vision-language models show high error rates on children's writing, often exceeding 40 percent word error rate, but fine-tuning on child data reduces exact character error rate to about 0.16.",
+      "A dual ground-truth approach reveals that some models silently correct spelling and grammar, producing lower errors against corrected text than against verbatim text, which could hide student errors in educational tools."
+    ],
+    "whyItMatters": "Educators and developers need to know that standard Arabic OCR systems are not yet reliable for student essays, but fine-tuning on authentic classroom handwriting improves recognition and enables fairer automated feedback.",
+    "tags": [
+      "handwriting recognition",
+      "Arabic NLP",
+      "dataset",
+      "arxiv preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.32211v1",
+    "sourceUrls": [
+      {
+        "label": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
+        "url": "https://arxiv.org/abs/2611.32211v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.32211v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-303-autumn.webp",
+    "imageAlt": "Two researchers compare a handwritten Arabic page under a document camera with the enlarged line shown between teal brackets on a monitor.",
+    "summaryImage": "/images/research/summary/aied-303-autumn-summary.webp",
+    "summaryImageAlt": "Two researchers compare a handwritten Arabic page under a document camera with the enlarged line shown between teal brackets on a monitor.",
+    "summaryAudio": "/audio/research/aied-303-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "id": "aied-304",
+    "slug": "news-gemini-notebook-adds-source-images-timing-and-reminders-to-flashcards",
+    "title": "Industry news: Gemini Notebook adds source images, timing and reminders to flashcards",
+    "authors": [
+      "Google"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Gemini Notebook",
+      "flashcards",
+      "study tools"
+    ],
+    "shortSummary": "Google added images drawn from uploaded materials, a stopwatch and mobile review reminders to Gemini Notebook flashcards. A teacher could compare what students remember about a diagram with how quickly they name a familiar label.",
+    "fullSummary": "Google announced on November 24 that flashcards in Gemini Notebook now include three study enhancements. The update automatically pulls relevant images from uploaded source materials to appear alongside text prompts. A built-in stopwatch lets users track time during review sessions, which Google says can help simulate timed exam conditions. Mobile study reminders allow scheduling notifications to revisit previously generated flashcards. The company framed these as tools for retention, recall speed, and consistent review routines.\n\nThe new features need no administrator intervention. Rapid Release and Scheduled Release domains can access the rollout immediately. It covers every Google Workspace customer, Workspace Individual subscriber, and holder of a personal Google account. Google points admins to Help Center instructions for enabling or disabling Gemini Notebook for users. End users may refer to Help Center articles on creating flashcards or quizzes. The announcement mentions no phased deployment or regional limitations.\n\nThe image feature works only with source materials uploaded by the user. Google states that relevant visuals are incorporated automatically, but does not specify how relevance is determined or whether users can override selections. The stopwatch is optional and must be enabled during a review session. Mobile reminders are tied to the Gemini Notebook mobile app, not the web version. Google does not report any data on effectiveness, adoption, or user testing for these additions.\n\nFor schools and training teams, the announcement suggests the tools could support exam preparation and internal certification study. A biology teacher might ask students to upload a chapter on hand anatomy, then generate flashcards. Learners could enable the stopwatch while sorting cards into piles for bones, muscles, and nerves next to a model hand. They might schedule evening reminders to review only the cards they previously marked difficult.\n\nEducators could design a timed recall activity where students work through image-based flashcards for ten minutes, then write down which prompts took longest. A teacher might compare stopwatch logs across two sessions to discuss pacing strategies. Learners could use reminders to build a spaced review schedule, but the feature does not include adaptive scheduling or performance analytics. Any such classroom use would need to be piloted and evaluated locally.\n\nThe announcement avoids claims about learning outcomes. It does not cite studies on image inclusion, timed practice, or notification frequency. Teachers should treat the stopwatch as a self-report tool, not a diagnostic. The image feature may introduce irrelevant or low-quality visuals if source materials are poorly formatted. Reminders depend on user notification settings and device permissions, which vary across school-managed phones.\n\nA practical starting point could be a vocabulary review for a language class. A teacher uploads a short story with illustrations, then asks students to generate flashcards for ten target words. During class, students enable the stopwatch and aim to answer each card within five seconds. Afterward, they set a reminder for the next morning. The teacher collects only the number of cards attempted and the total time, not accuracy, to keep the activity low-stakes and focused on routine building.",
+    "keyTakeaways": [
+      "Flashcards now automatically include images from uploaded source materials, adding visual context to text prompts.",
+      "A built-in stopwatch lets users track time during flashcard review to simulate timed exam conditions.",
+      "Mobile study reminders can be scheduled in the Gemini Notebook app to prompt review of previously generated flashcards."
+    ],
+    "whyItMatters": "A learner who recalls a label quickly may still need practice explaining what the labeled structure does.",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+    "sourceUrls": [
+      {
+        "label": "Google announcement, 24 November 2026",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html"
+      }
+    ],
+    "image": "/images/research/covers/aied-304-autumn.webp",
+    "imageAlt": "A student sorts illustrated anatomy cards beside a model hand while a tablet shows a sequence of calendar icons.",
+    "summaryImage": "/images/research/summary/aied-304-autumn-summary.webp",
+    "summaryImageAlt": "A student sorts illustrated anatomy cards beside a model hand while a tablet shows a sequence of calendar icons.",
+    "summaryAudio": "/audio/research/aied-304-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "id": "aied-305",
+    "slug": "research-predicting-a-learners-next-activity-can-mean-predicting-the-platforms-routine",
+    "title": "Preprint: Predicting a learner’s next activity can mean predicting the platform’s routine",
+    "authors": [
+      "Youssef Jdidou"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Across eight learning datasets, a predictor using the last activity and typical course sequences often came close to the strongest personalized model. A high next-activity score could therefore reflect the platform’s routines even with little information about the learner.",
+    "fullSummary": "On eight public learning datasets from five platforms, a predictor that knows nothing about the learner except the last activity already achieves between 0.81 and 1.00 of the best next-activity prediction accuracy of any method tested, with a median of 0.95. This structural predictor mostly relies on population transition frequencies—how often one activity follows another across all learners—rather than the formal course order. The finding comes from a preprint by Youssef Jdidou that audits how educational recommenders are evaluated offline.\n\nThe study addresses the common practice of judging recommenders by how well they predict the next activity in logs. In educational logs, that next activity is often determined by teachers, adaptive engines, or course syllabi rather than free learner choice. A simple imitator of this platform sequencing can therefore score well without knowing anything about individual needs, a shortcut in the sense of overfitting to the benchmark.\n\nThe paper compares four structural predictors against ten personalized recommenders and against open-weight large language model rankers from 0.5 to 7 billion parameters. Structural predictors use no learner history beyond the last activity. The personalized methods range from collaborative filtering and session-based nearest neighbours to peer-based and knowledge tracing policies. Evaluation uses leave-last-out and global temporal split protocols, with NDCG@10 and hit rate as metrics.\n\nMost of the structural accuracy comes from typical paths, not the syllabus as written. Without the population transition heuristic, the best of the remaining structural predictors reaches only a median of 0.45 of the best accuracy. The best personalized recommender is significantly better than the best structural predictor on five datasets, with lifts ranging from 0.007 to 0.102 NDCG@10. However, all methods perform much worse on steps along transitions never seen in training, on steps that leave the current container, and on steps initiated by the learner rather than the platform. On the Junyi dataset, learner-chosen exercises are predicted less than half as well as platform-suggested exercises.\n\nThe LLM ranker evaluation reveals a strong effect of candidate selection. With random negative candidates, a model can look competent, but a word-matching baseline does just as well. When negatives are structurally plausible continuations, every method loses accuracy, and the LLMs stay close to random or behind the transition heuristic regardless of model size. On two datasets, no method exceeds a hit rate of 0.120 with structural negatives against a random level of 0.05.\n\nA simulation with known learner needs clarifies what offline accuracy measures. As the share of steps decided by the platform rises, offline accuracy ranks an oracle that recommends exactly what learners need below imitators of the platform. The structural share in the simulation rises from 0.53 when learners choose every step to 0.99 when the platform decides three out of four steps. Weighting test steps by how unlikely the structure makes them restores much of the link with true usefulness and, on the real data, reveals a significant personalization signal on seven of the eight datasets.\n\nThe paper includes a syllabus-aware evaluation checklist and releases a Python package. The checklist recommends reporting structural predictors on the same cases, breaking down results by seen and novel transitions, using structural negatives for LLM evaluation, and not interpreting agreement with logs as pedagogical value. The author notes that the study is observational and does not show which recommendations help learners, only how much measured accuracy is explainable by platform structure alone.",
+    "keyTakeaways": [
+      "Across eight public datasets, structural predictors that ignore the learner except for the last activity capture 0.81 to 1.00 of the best next-activity accuracy, mostly through population transition patterns.",
+      "Personalized recommenders significantly beat the structure on only five datasets, with small lifts, and no method performs well on learner-chosen or off-path steps.",
+      "LLM rankers appear competent only with random negatives. With structurally plausible candidates they stay near random or behind a simple transition heuristic, regardless of model size."
+    ],
+    "whyItMatters": "Evaluators of educational recommenders should report a structural baseline on identical test cases and interpret any lift over that baseline as the only signal of personalization, since raw accuracy mainly reflects platform sequencing.",
+    "tags": [
+      "recommender systems evaluation",
+      "offline metrics",
+      "structural shortcuts",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.33240v1",
+    "sourceUrls": [
+      {
+        "label": "Learning the Platform, Not the Learner: Sequencing Shortcuts in the Offline Evaluation of Educational Recommender Systems and LLM Rankers",
+        "url": "https://arxiv.org/abs/2611.33240v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.33240v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-305-autumn.webp",
+    "imageAlt": "A researcher points along a sequence of lesson cards while a second row and a branching diagram on glass show an alternative route.",
+    "summaryImage": "/images/research/summary/aied-305-autumn-summary.webp",
+    "summaryImageAlt": "A researcher points along a sequence of lesson cards while a second row and a branching diagram on glass show an alternative route.",
+    "summaryAudio": "/audio/research/aied-305-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-27"
+  },
+  {
+    "id": "aied-306",
+    "slug": "news-google-releases-gemini-powered-classification-tools-for-files-in-drive",
+    "title": "Industry news: Google releases Gemini-powered classification tools for files in Drive",
+    "authors": [
+      "Google"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Google Drive",
+      "AI classification",
+      "education data governance"
+    ],
+    "shortSummary": "Google made Gemini-powered data classification in Google Drive generally available on November 17, 2026, adding test and real-time reporting tools for administrators. Rollout is expected to complete by December 15, 2026.",
+    "fullSummary": "On November 17, 2026, Google said its Gemini-driven data classification for Google Drive has exited beta and is now broadly available. The release adds two tools for administrators. In the Admin console, admins can experiment with and adjust natural-language classification prompts before rolling them out. They also gain access to near real-time statistics about files that the AI has tagged. Deployment started November 17 and should finish by December 15, 2026.\n\nAdmins can now roll out classification instructions across many files without training a model by hand. The earlier AI approach demanded finding and manually tagging sample files. Under the new workflow, an admin picks a label, writes instructions for Gemini, and defines which files to assess. Users with edit or owner rights and the proper label permissions can review an auto-applied label and then accept or change it. Audit logs record when files receive labels, including any time a user accepts or edits a label that Gemini suggested.\n\nEach organization may run only one Gemini instruction model at a time, though up to five AI classification models can exist in total, mixing custom-trained ML models with Gemini instruction models. Files need to live in Shared Drives or belong to users with eligible licenses. For reliable results, the Gemini model usually requires at least 50 words and 200 characters of extractable or OCR-readable text. Client-side encrypted files and non-text media without readable text are ignored.\n\nLabels must come from a published single-select options list or badge list field. Gemini classification avoids overwriting labels that users applied manually, accepted, or edited, as well as labels set by data loss prevention rules. Turning on auto-apply triggers a one-time scan of existing and inactive files, which normally begins within one to two weeks. Finishing that scan may take weeks or months, depending on file count and size. Updated instructions affect future uploads and new content only. This release does not support on-demand rescanning of files that were already evaluated.\n\nGemini-based AI classification follows Google Workspace Data Regions rules. Eligible Drive content is handled and kept inside the chosen region, either the US or Europe, according to the file owner or Shared Drive policy. Drive files and prompts stay within the organization and are never used to train Google's global models. The feature is available for Enterprise Plus, Google AI Pro for Education, and Frontline Plus editions. End users have no setting to control this feature.\n\nFor school and university administrators, this release could change how records and sensitive documents are managed. A university records officer might use the new test capability to preview how Gemini would label three example folders containing course syllabi, student advising notes, and research grant proposals. By writing instructions such as label files containing student names and grades as confidential, the officer could refine wording before enabling auto-apply across a Shared Drive.\n\nTeachers and staff who own files in supported domains might see labels appear on documents they did not manually classify. They could receive prompts to accept or modify a Gemini-applied label, depending on label permissions. This could support consistent handling of files like individualized education plans or disciplinary records. However, because Gemini will not overwrite manually applied labels, existing manual classification practices remain important. Administrators should review the real-time reporting metrics to understand user acceptance rates and adjust instructions if labels are frequently modified or rejected.",
+    "keyTakeaways": [
+      "Administrators can test Gemini classification instructions in the Admin console before deploying them.",
+      "Labels that users have applied by hand, accepted, or altered will remain untouched by Gemini.",
+      "The feature is available for Google AI Pro for Education and Enterprise Plus editions."
+    ],
+    "whyItMatters": "A university records team can test a labeling instruction on known examples and inspect misclassifications before applying it to a larger collection.",
+    "sourceUrl": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html",
+    "sourceUrls": [
+      {
+        "label": "Google announcement, 17 November 2026",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-powered-data-classification-in-Google-Drive-is-now-generally-available.html"
+      }
+    ],
+    "image": "/images/research/covers/aied-306-autumn.webp",
+    "imageAlt": "A records worker holds blue, yellow and red folders beside a screen showing three corresponding colour-coded records in an archive.",
+    "summaryImage": "/images/research/summary/aied-306-autumn-summary.webp",
+    "summaryImageAlt": "A records worker holds blue, yellow and red folders beside a screen showing three corresponding colour-coded records in an archive.",
+    "summaryAudio": "/audio/research/aied-306-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-27"
+  },
+  {
+    "id": "aied-307",
+    "slug": "research-five-ways-to-turn-ai-literacy-frameworks-into-teaching-activities",
+    "title": "Preprint: Five ways to turn AI literacy frameworks into teaching activities",
+    "authors": [
+      "Luis Morales-Navarro",
+      "Karl-Emil K. Bilstrup",
+      "Mille Skovhus Lunding",
+      "Luke Connelly",
+      "Ane V. Jensen",
+      "Maja Dybboe",
+      "Yasmin B. Kafai",
+      "Marianne Graves Petersen",
+      "Ole Sejer Iversen"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "type": "tool-dataset",
+    "shortSummary": "Researchers and stakeholders co-created five plain-language entry points to translate AI literacy frameworks into learning tools, media, and activities for primary school children. The entry points are flexible and negotiable, as shown in three design vignettes.",
+    "fullSummary": "A participatory design process produced five entry points that helped media producers, teacher educators, and researchers turn AI literacy frameworks into concrete educational materials for Danish primary school children. The entry points are data is created, AI systems make predictions, anthropomorphism in AI systems, AI as a design material, and intentionality in AI systems. They emerged from the Ultra:Bytes project, which aims to strengthen AI literacy among children in grades K-6.\n\nExisting AI literacy frameworks are often too abstract for designers to know where to begin. Although many frameworks emphasize socio-technical aspects of AI, practical interventions tend to focus on preparing learners to use AI tools. The project adopted a computational empowerment perspective, which goes beyond use to help children understand, question, and shape technology. Researchers initially compared three frameworks—the Five Big Ideas in AI, Long and Magerko's competencies, and the EU's Informatics Reference Framework for School—to identify provisional topic areas.\n\nThese topics were brought to a participatory design workshop with partners from a public-service media company, a teacher education college, and other stakeholders. Rather than simply receiving predefined concepts, participants examined the topics through their own professional practices, asked questions, and revised wording and emphasis. This negotiation produced the first working formulations of the entry points. They were then refined through iterative use in subsequent workshops. The entry points became flexible and common objects recognizable across stakeholders yet adaptable to each practice.\n\nThree vignettes illustrate how the entry points guided design work. In the first, a group of educators designing activities for children aged 10-12 wanted a transparent chatbot tool. Using the entry points \"data is created\" and \"AI systems make predictions,\" they collaborated with researchers to design Chat:Bytes. This chatbot uses a visible dataset of around 100 sentences and classic natural language processing techniques including Markov chains. Students can explore how training data shapes responses and add their own sentences to alter outputs, engaging with \"AI as a design material\" and \"intentionality in AI systems.\"\n\nThe second vignette describes how a managing editor at the Danish Broadcasting Corporation used the entry points, including \"anthropomorphism in AI systems\" and \"data is created,\" to draft messages about AI for a children's TV show called Bablo. Screenwriters then wrote initial storylines, which researchers reviewed for alignment before full scripts were developed. One episode features a child treating a stuffed toy as having feelings, ending with the realization that the toy does not actually feel. Another episode uses a gumball machine filled with one character's favorite games to prompt classroom reflection on how data is created and how designers embed personal preferences.\n\nThe third vignette involved an activity connecting school and home. Educators used \"data is created\" and \"AI systems make predictions\" to design an analogue activity where lower elementary children pick a game from a box containing only games played by their grandparents' generation and then redesign it. This was paired with a web app that recommends food and games based on an initial dataset skewed toward adults' preferences. Children and parents can add, delete, or duplicate data points to influence recommendations, allowing children to intentionally modify the system.\n\nMorales-Navarro and colleagues caution that the entry points are not proven to improve children's AI literacy, nor are they exhaustive or universally applicable. The contribution focuses on the design process, not learning outcomes. The approach is rooted in Scandinavian participatory design traditions and may not transfer directly to other cultural settings. Future work should study how teachers, children, and parents actually use the materials. This arXiv preprint reports on the co-design process and its generative role in creating diverse educational resources.",
+    "keyTakeaways": [
+      "Five entry points—data is created, AI systems make predictions, anthropomorphism in AI systems, AI as a design material, and intentionality in AI systems—served as generative starting points for designing AI literacy materials.",
+      "A participatory design process involving researchers, teacher educators, media producers, and other stakeholders enabled negotiation and adaptation of framework concepts into shared actionable language.",
+      "The entry points focus on the design process rather than validated learning outcomes, and their applicability across cultural contexts remains an open question."
+    ],
+    "whyItMatters": "The study offers a concrete co-designed method for moving from abstract AI literacy frameworks to materials that address the socio-technical nature of AI, helping designers avoid the common pitfall of teaching only how to use AI tools.",
+    "tags": [
+      "AI literacy",
+      "participatory design",
+      "framework translation",
+      "preprint"
+    ],
+    "sourceUrl": "https://arxiv.org/abs/2611.32377v1",
+    "sourceUrls": [
+      {
+        "label": "Found in Translation: Five Entry Points to Translate AI Literacy Frameworks in the Design of Educational Materials",
+        "url": "https://arxiv.org/abs/2611.32377v1"
+      },
+      {
+        "label": "Read the version 1 preprint",
+        "url": "https://arxiv.org/pdf/2611.32377v1"
+      }
+    ],
+    "image": "/images/research/covers/aied-307-autumn.webp",
+    "imageAlt": "Workshop participants arrange picture cards while a projected branching diagram illustrates a recommendation between dog and cat photographs.",
+    "summaryImage": "/images/research/summary/aied-307-autumn-summary.webp",
+    "summaryImageAlt": "Workshop participants arrange picture cards while a projected branching diagram illustrates a recommendation between dog and cat photographs.",
+    "summaryAudio": "/audio/research/aied-307-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-28"
+  },
+  {
+    "id": "aied-308",
+    "slug": "news-anthropic-extends-what-a-connected-server-can-do-inside-claude",
+    "title": "Industry news: Anthropic extends what a connected server can do inside Claude",
+    "authors": [
+      "Anthropic"
+    ],
+    "venue": "AI Product and Learning Report",
+    "year": 2026,
+    "type": "policy-ethics",
+    "tags": [
+      "industry news",
+      "Model Context Protocol",
+      "Claude connectors",
+      "library technology"
+    ],
+    "shortSummary": "On November 24, Anthropic updated MCP so servers can distribute skills, execute long-running tasks, request user input, and accept files. The skills feature is now in public beta, while Tasks and Elicitation have reached general availability, and File Uploads will arrive shortly.",
+    "fullSummary": "Anthropic stated on November 24 that MCP servers may now bundle skills with their tools under a public beta called Skills over MCP. Servers can publish guidance such as best practices, step-by-step workflows, or playbooks tailored to a user's account or organization. Claude loads a skill only when needed, keeping context use low. Skills update with the server, so developers can ship tools and guidance together and users have nothing separate to install.\n\nThe company said Shopify, HubSpot, and Atlassian are using Skills over MCP, while Carta will use it to draft and issue equity from an uploaded document, coming soon. The update also makes Tasks and Elicitation generally available in Claude and Claude Code for Pro, Max, and Ultra plans, rolling out to Team and Enterprise organizations. Tasks let servers run operations that take time or even full agent loops while Claude keeps working and picks up the result when ready.\n\nElicitation lets a server pause to ask the user for input through a form or link, then continue where it left off. Anthropic cited ZoomInfo using Tasks for deeper accounts and contact research, Supabase confirming costs before creating a paid project or running destructive SQL, Railway asking before destructive changes, and GitHub having users enter a repository name before an agent deletes it. File Uploads is rolling out soon in Claude and Claude Code to Pro, Max, Ultra, and eligible Team and Enterprise plans.\n\nThis extension sends PDFs, spreadsheets, and images to a server without passing them through the context window. Anthropic says the changes follow the published protocol and its extensions. Developers implementing those standards can use their servers with other compatible clients. The company reported over 700 million monthly SDK downloads and over 10,000 MCP connectors for Claude, with tool search now loading definitions only when needed, which can cut context use by over 85 percent in multi-server setups.\n\nFor educators, the Skills over MCP mechanism could let a university library developer connect a public catalogue to a teaching prototype. A server might publish a skill that guides Claude through the steps of retrieving an archival object and generating index cards on the desk. The skill could specify how to query the catalogue, what metadata to extract, and how to format the cards. Because the skill updates with the server, the developer could refine the workflow without asking users to install anything new.\n\nA concrete classroom use might involve a teacher asking Claude to prepare a set of index cards for a specific archival item. The server's skill could instruct Claude to first retrieve the item's record, then extract fields such as title, date, creator, and physical description. Claude could then format each field as a separate card with a consistent layout. The teacher could review the cards and ask for revisions, and the skill would guide those revisions. This remains a hypothetical scenario, not a reported implementation.\n\nTasks and Elicitation could also matter for school workflows. A server might run a long catalogue query in the background while a teacher continues drafting a lesson plan. If the query returns a large result set, the server could pause and ask the teacher to confirm before downloading all records. File Uploads could let a teacher pass a scanned finding aid to the server without loading the image into the conversation. These capabilities are described as generally available or rolling out soon, but the announcement does not report any school or university deployments.",
+    "keyTakeaways": [
+      "Skills over MCP lets servers publish workflows that Claude loads only when needed.",
+      "Tasks and Elicitation are generally available for Pro, Max, and Ultra plans.",
+      "File Uploads will send PDFs and images to servers without using the context window."
+    ],
+    "whyItMatters": "A library can decide which catalogue rules belong in a connected service and where the reader must supply additional information.",
+    "sourceUrl": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "sourceUrls": [
+      {
+        "label": "Anthropic announcement, 24 November 2026",
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+      }
+    ],
+    "image": "/images/research/covers/aied-308-autumn.webp",
+    "imageAlt": "Two library workers connect a digital catalogue entry to the photograph of a brass instrument displayed on the worktable beside them.",
+    "summaryImage": "/images/research/summary/aied-308-autumn-summary.webp",
+    "summaryImageAlt": "Two library workers connect a digital catalogue entry to the photograph of a brass instrument displayed on the worktable beside them.",
+    "summaryAudio": "/audio/research/aied-308-autumn-summary.m4a",
+    "summaryAudioTitle": "Listen to the summary",
+    "createdAt": "2026-11-28"
   }
 ];

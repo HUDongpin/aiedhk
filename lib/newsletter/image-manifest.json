@@ -2007,6 +2007,150 @@
       "height": 450,
       "bytes": 73093
     },
+    "academy:academy-251": {
+      "sourcePath": "/images/academy/covers/academy-251-hierarchical-clustering-and-dendrograms.png",
+      "sourceSha256": "0b6342e9f26eb69b95f21ece3aa5e98bb0c67069c061396798cf6aa4b0235417",
+      "path": "/images/newsletter/academy-academy-251-af06808a88c8585f194e051ccfa05c16865922d7f2c658c4d3f4ecbce5444f59.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68939
+    },
+    "academy:academy-252": {
+      "sourcePath": "/images/academy/covers/academy-252-systems-thinking-with-stocks-and-flows.png",
+      "sourceSha256": "21c9d5e4d6ff7105ce1595c8c73fd44da384db2f2a2f7fb2a68d5fa31b085856",
+      "path": "/images/newsletter/academy-academy-252-bceebfe1e78f81946c0dbebb617a64be49c5eadc0754e61fd6efeff638082924.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 65251
+    },
+    "academy:academy-253": {
+      "sourcePath": "/images/academy/covers/academy-253-density-based-clustering-with-dbscan.png",
+      "sourceSha256": "b991ab833368fab6172fa02e3e7bbaec347977826f8a84a95c264073a1a70668",
+      "path": "/images/newsletter/academy-academy-253-ef1544b1d7da4e401835a679bce9c927a278d566efe5275aafac77d9b15b8c33.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 62242
+    },
+    "academy:academy-254": {
+      "sourcePath": "/images/academy/covers/academy-254-reasoning-across-scales-in-science.png",
+      "sourceSha256": "12c41668a3e23fdbedefc098793303b293f472502fb72b5e4091b682381adbf6",
+      "path": "/images/newsletter/academy-academy-254-a827c83a424a105ff951a35e78593ee27784e54e9bc077f442ec278751958c8e.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67379
+    },
+    "academy:academy-255": {
+      "sourcePath": "/images/academy/covers/academy-255-nonnegative-matrix-factorization.png",
+      "sourceSha256": "7bfa6cbd715166eed9d788f921b3dd52752958cff8622d3f2a5e41cb3fc4effd",
+      "path": "/images/newsletter/academy-academy-255-f2d4b440683e33c4e77d2e80b0161c35f120c17e6b0d4178c154f39bbf4492a2.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 74263
+    },
+    "academy:academy-256": {
+      "sourcePath": "/images/academy/covers/academy-256-engineering-design-under-competing-criteria.png",
+      "sourceSha256": "9aff89e1a98c74d1d783b839f6a6afd1b7570f7bec327dc1082f810a9c2304a6",
+      "path": "/images/newsletter/academy-academy-256-d081e9ef9dce97cb80adfdc85554067a5ee18bfb32aa177e51a87c76277a21d6.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 65718
+    },
+    "academy:academy-257": {
+      "sourcePath": "/images/academy/covers/academy-257-using-sparse-matrices-for-text.png",
+      "sourceSha256": "d68e0c7d11298de295c9713eada807795ae74645a9696a9a33aabd5ceb43e3e3",
+      "path": "/images/newsletter/academy-academy-257-40454c32586a3aa3d5bb6b1c95cf026187533b5bd4285e6985ec6901f4a29b84.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 73376
+    },
+    "academy:academy-258": {
+      "sourcePath": "/images/academy/covers/academy-258-sourcing-historical-documents.png",
+      "sourceSha256": "f5aeb8f544e3b013a68036d1e9add6be7242084001f449bfcd980d26d8d7975f",
+      "path": "/images/newsletter/academy-academy-258-6a51e8429d2590fc8208c4966fb4ff732d61d777228f53600da67e6ca2849030.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 65038
+    },
+    "academy:academy-259": {
+      "sourcePath": "/images/academy/covers/academy-259-incremental-learning-from-mini-batches.png",
+      "sourceSha256": "49dddb7f64737cfa8a1e20eac77fa69b701334c626c0f597de1ee167f3e2b32c",
+      "path": "/images/newsletter/academy-academy-259-d3965e83b6b20b55b39039f3223197708b5db87ed7877ceedc0753a1ac3370b6.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 61444
+    },
+    "academy:academy-260": {
+      "sourcePath": "/images/academy/covers/academy-260-corroborating-historical-accounts.png",
+      "sourceSha256": "a7d2af0d585d8d923e7cd12eb727f78a8e201267d3b0132b0cbbc17adc590310",
+      "path": "/images/newsletter/academy-academy-260-9b818699f500fa8ae615a726827170b48a526bee0baf3091b57559e7c96e4a4d.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 56727
+    },
+    "academy:academy-261": {
+      "sourcePath": "/images/academy/covers/academy-261-hyperparameter-search-under-a-fixed-budget.png",
+      "sourceSha256": "dacfcb7d8a04fcfb5d61a3430f71329af9f53fddab626e70cef042d34b95c19b",
+      "path": "/images/newsletter/academy-academy-261-bdbbe1a54dea09382b43a04862dcfeaa716836009a52ff8f82c03a330a93581f.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 70170
+    },
+    "academy:academy-262": {
+      "sourcePath": "/images/academy/covers/academy-262-lateral-reading-to-evaluate-online-sources.png",
+      "sourceSha256": "8fb445165164b6073c7c9aefc54fb430377a9867df656a087979123b31a2bcb9",
+      "path": "/images/newsletter/academy-academy-262-83fb065033f56a48f68fbd4436956d221379d819b233addb141dd5136f584b19.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 63713
+    },
+    "academy:academy-263": {
+      "sourcePath": "/images/academy/covers/academy-263-learning-curves-for-training-set-size.png",
+      "sourceSha256": "2a0cc3c8ba2e8b14b47602400f3f7cc1b10ea28a355c01454bbf7a8cf7d1d842",
+      "path": "/images/newsletter/academy-academy-263-e66083b36f093a8f45d747ef47b38c626d4247b8bfdf33b5caa47d7c748b1807.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67729
+    },
+    "academy:academy-264": {
+      "sourcePath": "/images/academy/covers/academy-264-deliberating-about-a-public-question.png",
+      "sourceSha256": "6bd6df77da9cd577bfb0a954e2fd10346012f211a08d44f4ce9ed79c9272b1aa",
+      "path": "/images/newsletter/academy-academy-264-a02a9c02e4fc5024e71bca9913513338a47e2c757c2d6b0e2d88dc5ebe25756d.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 72449
+    },
+    "academy:academy-265": {
+      "sourcePath": "/images/academy/covers/academy-265-evaluating-ranked-results-with-discounted-gain.png",
+      "sourceSha256": "073ef482f033e754e77aed1cd342f053aee47f07bfb394a4d05c63a49dd1342f",
+      "path": "/images/newsletter/academy-academy-265-84eb1f51ef7e492b290a1c04285810db1707cc2a7b4b396cd314c054d760d6f5.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 61241
+    },
+    "academy:academy-266": {
+      "sourcePath": "/images/academy/covers/academy-266-oral-history-as-situated-evidence.png",
+      "sourceSha256": "da30bf25ec423177c692cff29809b01b58a91b492828d09108ee3523247b06a8",
+      "path": "/images/newsletter/academy-academy-266-17913c66c6c3d46c40cf7882e66e2fb51cebf2ee0eca434242f4fbc2fecefc4b.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68500
+    },
+    "academy:academy-267": {
+      "sourcePath": "/images/academy/covers/academy-267-forecast-evaluation-with-time-ordered-splits.png",
+      "sourceSha256": "55814d2562613df9025edcf71856a0f19e60aade2936542b2892aee9719bbc5d",
+      "path": "/images/newsletter/academy-academy-267-44f7c54a1bb3254c887e6c1159d298a0c165e92a9b1bf53b3b487b920adb71c4.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 62234
+    },
+    "academy:academy-268": {
+      "sourcePath": "/images/academy/covers/academy-268-contextualizing-historical-evidence.png",
+      "sourceSha256": "38394055cfb1cea33ee41c3770415754c80c3408e20258618869a8fe47f77e45",
+      "path": "/images/newsletter/academy-academy-268-c398d6b9c315c2d6940bb8ab71371023dcbec285f9cdf25a37b915c2d145df78.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 77425
+    },
     "news:aied-001": {
       "sourcePath": "/images/research/covers/aied-001-zawacki-richter-2019.png",
       "sourceSha256": "fb5fa9abec1558c57963aa6d2adfbba4dc8378ece65c8eaba81306e4750f4c00",
@@ -4326,6 +4470,150 @@
       "width": 720,
       "height": 450,
       "bytes": 73263
+    },
+    "news:aied-291": {
+      "sourcePath": "/images/research/covers/aied-291-autumn.webp",
+      "sourceSha256": "faad3127eaff92fe333e259fbc54e80783ed6ef1bd524c6d2958945167d00f28",
+      "path": "/images/newsletter/news-aied-291-93956816a2e20d3180dcbe15e8518c2f17a637b6b06513d8aa2ebfc4cdba5f60.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 70236
+    },
+    "news:aied-292": {
+      "sourcePath": "/images/research/covers/aied-292-autumn.webp",
+      "sourceSha256": "7f5f3711d560eae82ec4493465b7c32ca2ef493d6e52a34df53b174de7085eae",
+      "path": "/images/newsletter/news-aied-292-5594ccffc4c34144915f2b7d15078fa07efe3bdc3ef16598a92da07f67d7518e.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 80869
+    },
+    "news:aied-293": {
+      "sourcePath": "/images/research/covers/aied-293-autumn.webp",
+      "sourceSha256": "1a04dc42302bea2b56cedaf48534ffadfd022261737801872d0cf401fa77ebe9",
+      "path": "/images/newsletter/news-aied-293-41c3999912798340a6566ce386c01180f3d9632c57237496928eba53cb468210.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 59347
+    },
+    "news:aied-294": {
+      "sourcePath": "/images/research/covers/aied-294-autumn.webp",
+      "sourceSha256": "36f8ba8430f3c086aa552c28c5178e589574832e5050a9319ddd331cc16b48e8",
+      "path": "/images/newsletter/news-aied-294-41fb56eb773dbd272998558795ad1fc30c85c31f59d84fee5863fd0e406ac727.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68055
+    },
+    "news:aied-295": {
+      "sourcePath": "/images/research/covers/aied-295-autumn.webp",
+      "sourceSha256": "31d9d6028572ec731368c4299a7f306e713dccf09aa95f3d74245cd3ed4c3f3e",
+      "path": "/images/newsletter/news-aied-295-68c84b965ab2f839dd5b33ffcd0da4d1ca0a3a8af3ba86f521218707cd188ddb.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 52789
+    },
+    "news:aied-296": {
+      "sourcePath": "/images/research/covers/aied-296-autumn.webp",
+      "sourceSha256": "10ad7319ab891f8b5200269b13c544c26eff22ed9a0a0106cc8f11d4303ff8ec",
+      "path": "/images/newsletter/news-aied-296-fa69e0af86cc640018b9442b2a279888cf05955f757875146afbf2c238fe73dc.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 71691
+    },
+    "news:aied-297": {
+      "sourcePath": "/images/research/covers/aied-297-autumn.webp",
+      "sourceSha256": "d7a75d613ed6c448d8d36e33c802b1fac5c8597d41a17f142532c77e99933b67",
+      "path": "/images/newsletter/news-aied-297-353ecc620ac82c2f381a86768941f2bd8fa1f6e3c7cd0196e56161ae508dd928.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 75004
+    },
+    "news:aied-298": {
+      "sourcePath": "/images/research/covers/aied-298-autumn.webp",
+      "sourceSha256": "b24def00c649cbb4a277e60a34be3540d24bfc0fb0b0a97f69b4a6451845ecba",
+      "path": "/images/newsletter/news-aied-298-c5bee3f8e104ef786d3f23b28b122c4e9dd25c6be45e9b9adbef9e5d0a491f36.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68916
+    },
+    "news:aied-299": {
+      "sourcePath": "/images/research/covers/aied-299-autumn.webp",
+      "sourceSha256": "c0b556e62e4bcc04f2b10673c2d083d8e0eef0dd1b009b8bcb7e0b9fe653b6bb",
+      "path": "/images/newsletter/news-aied-299-132d29e5dd3ff0a5a4f9051990f18dafc4d6378023891b45801ea541d9756910.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 60009
+    },
+    "news:aied-300": {
+      "sourcePath": "/images/research/covers/aied-300-autumn.webp",
+      "sourceSha256": "7dfc8502a51aceefaebca3ba15c5e9a04f5b363f45564825d778383904380f23",
+      "path": "/images/newsletter/news-aied-300-75db9be84c92eefc2dc00daa522dec5faa266ebd2d563b445897c6469b5840c6.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 56498
+    },
+    "news:aied-301": {
+      "sourcePath": "/images/research/covers/aied-301-autumn.webp",
+      "sourceSha256": "ac358e11157c0ac870ea6e1de32952368f4726a6f9790bcf6783f09476a8e7e8",
+      "path": "/images/newsletter/news-aied-301-3332e0041e3d3f5b1c356d764270c4ff6b5a55248c935d1c70641c5fef912b60.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 64943
+    },
+    "news:aied-302": {
+      "sourcePath": "/images/research/covers/aied-302-autumn.webp",
+      "sourceSha256": "a8a9d485663fcee43e1c9d63f0d63151a940a057776a4792c407d9bb81ff3612",
+      "path": "/images/newsletter/news-aied-302-36ea6d39fd4f39200a94a808aaba1db731a05411bd27f0285c2c587a57ea8758.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 60038
+    },
+    "news:aied-303": {
+      "sourcePath": "/images/research/covers/aied-303-autumn.webp",
+      "sourceSha256": "3835e95eeabdcc01e6795b16ad2bfe4fa42c695b73c20a625dd85806f3dff29a",
+      "path": "/images/newsletter/news-aied-303-89b38f263c3165767f7cb802de813189fc77397161fcc3badf83c0ba29e54d38.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67930
+    },
+    "news:aied-304": {
+      "sourcePath": "/images/research/covers/aied-304-autumn.webp",
+      "sourceSha256": "811a127a1ce040235068b144e66e7cb43031bafd8accc4e1ca984263eb029063",
+      "path": "/images/newsletter/news-aied-304-41227ca92638441fccd06cdc4339735cdfb272286f4aab26c7f085780ce8598f.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 71265
+    },
+    "news:aied-305": {
+      "sourcePath": "/images/research/covers/aied-305-autumn.webp",
+      "sourceSha256": "0e049694022764ca24de73176eb574c95485ea14f4487cfacf2b267ebe81dad8",
+      "path": "/images/newsletter/news-aied-305-5f3c8da7251c43292a3bf27128d9de02f8dfe210a8af9e021cc4347ebacadfb8.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 65695
+    },
+    "news:aied-306": {
+      "sourcePath": "/images/research/covers/aied-306-autumn.webp",
+      "sourceSha256": "8d46bbd37874290ebcb9dc43977f367f77427e0671a5ae31da929306bd645d6a",
+      "path": "/images/newsletter/news-aied-306-ab2f5e85c1c95816c34a457c5d2630cb9b7acbd004590c98abc1043939126718.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 51109
+    },
+    "news:aied-307": {
+      "sourcePath": "/images/research/covers/aied-307-autumn.webp",
+      "sourceSha256": "30a029ecc7092867f207717f2601152c2666cda8f857cba66b70b969c23765c6",
+      "path": "/images/newsletter/news-aied-307-50cac7e4793050ba461b69d25a4370fab2af9ccea829507f5b5edf59d19a6cbf.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 59309
+    },
+    "news:aied-308": {
+      "sourcePath": "/images/research/covers/aied-308-autumn.webp",
+      "sourceSha256": "3ca7ca0af729294004778d00a81088d05b9f449ca6708ee48fc3cc968debeee6",
+      "path": "/images/newsletter/news-aied-308-2c26931bb6f3c55f3ff38cd41825d34a7c3653e3b9566219af66bdb208a93ce0.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68448
     }
   }
 }

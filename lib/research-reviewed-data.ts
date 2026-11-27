@@ -1,3 +1,4 @@
+import { researchNewsAutumn2026 } from "@/lib/research-news-release-20261031-1128";
 import { researchNewsRelease20261027To1030 } from "@/lib/research-news-release-20261027-1030";
 import { researchNewsRelease20261024To1026 } from "@/lib/research-news-release-20261024-1026";
 import { researchNewsHistoricalGaps20261026 } from "@/lib/research-news-historical-gaps-20261026";
@@ -19,6 +20,7 @@ import { researchNewsBackfill20260731To0806 } from "@/lib/research-news-backfill
 import { researchNewsBackfill20260811To0821 } from "@/lib/research-news-backfill-20260811-0821";
 
 const reviewedResearchPaperSource: ResearchPaper[] = [
+  ...researchNewsAutumn2026,
   ...researchNewsRelease20261027To1030,
   ...researchNewsRelease20261024To1026,
   ...researchNewsHistoricalGaps20261026,

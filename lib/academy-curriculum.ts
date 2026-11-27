@@ -119,6 +119,7 @@ const aiTopics = [
   ["evaluating-retrieval-augmented-generation", "Evaluating Retrieval-Augmented Generation"],
   ["test-time-compute-and-reasoning-budgets", "Test-Time Compute and Reasoning Budgets"],
   ["active-learning-and-label-selection", "Active Learning and Label Selection"],
+  ["nearest-neighbors-and-the-choice-of-distance", "Nearest Neighbors and the Choice of Distance"],
 ] as const;
 
 const theoryTopics = [
@@ -227,6 +228,7 @@ const theoryTopics = [
   ["preparation-for-future-learning", "Preparation for Future Learning"],
   ["cognitive-diagnostic-assessment", "Cognitive Diagnostic Assessment"],
   ["cognitive-offloading-and-learning", "Cognitive Offloading and Learning"],
+  ["reciprocal-teaching-for-reading-comprehension", "Reciprocal Teaching for Reading Comprehension"],
 ] as const;
 
 const explicitLaunchLevels: Record<string, AcademyLevel> = {

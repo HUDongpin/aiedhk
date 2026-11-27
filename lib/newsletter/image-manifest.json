@@ -1687,6 +1687,22 @@
       "height": 450,
       "bytes": 87636
     },
+    "academy:academy-211": {
+      "sourcePath": "/images/academy/covers/academy-211-nearest-neighbors-and-the-choice-of-distance.png",
+      "sourceSha256": "db6d8f4144ecb2409955ed5dba4234f8c0d53e2fbd4d384942534f2164a84dc5",
+      "path": "/images/newsletter/academy-academy-211-a66ee4d80354fef4bc1fe7daa46c9264f36704a37ea88d9758d5c800e5f93a98.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 74577
+    },
+    "academy:academy-212": {
+      "sourcePath": "/images/academy/covers/academy-212-reciprocal-teaching-for-reading-comprehension.png",
+      "sourceSha256": "6a7f2bdc57b72d0797f6e23be884768b48a9bac8aeefb5d7e744a8184c9c596a",
+      "path": "/images/newsletter/academy-academy-212-db74f1c6a25095c1f1642c59712c775a317e83a7fa349e79e68d9a8f902ee86a.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68566
+    },
     "news:aied-001": {
       "sourcePath": "/images/research/covers/aied-001-zawacki-richter-2019.png",
       "sourceSha256": "fb5fa9abec1558c57963aa6d2adfbba4dc8378ece65c8eaba81306e4750f4c00",
@@ -3686,6 +3702,22 @@
       "width": 720,
       "height": 450,
       "bytes": 68073
+    },
+    "news:aied-251": {
+      "sourcePath": "/images/research/covers/aied-251-autumn.webp",
+      "sourceSha256": "175146cd340e1bbe68bb5645d6edd676f6d4d86c47debbba93ea35bd4d93350d",
+      "path": "/images/newsletter/news-aied-251-a9514fb37d18f70c38208dcb349da5271313e0579c5229ce52ff4c9a31eeb0d9.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 59484
+    },
+    "news:aied-252": {
+      "sourcePath": "/images/research/covers/aied-252-autumn.webp",
+      "sourceSha256": "cf0d9aca7f6c4cdade8db6facb012660bc42c61e4f37ccfa6d255fda951f70bd",
+      "path": "/images/newsletter/news-aied-252-fdaeb2335f7c7cdc3756aab91803be6a78544c812677a92a4abdc1c43f1db509.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 76894
     }
   }
 }

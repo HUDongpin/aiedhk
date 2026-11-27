@@ -120,6 +120,10 @@ const aiTopics = [
   ["test-time-compute-and-reasoning-budgets", "Test-Time Compute and Reasoning Budgets"],
   ["active-learning-and-label-selection", "Active Learning and Label Selection"],
   ["nearest-neighbors-and-the-choice-of-distance", "Nearest Neighbors and the Choice of Distance"],
+  ["feature-scaling-before-modeling", "Feature Scaling Before Modeling"],
+  ["encoding-categories-for-machine-learning", "Encoding Categories for Machine Learning"],
+  ["missing-values-and-imputation", "Missing Values and Imputation"],
+  ["pipelines-for-consistent-preprocessing", "Pipelines for Consistent Preprocessing"],
 ] as const;
 
 const theoryTopics = [
@@ -229,6 +233,10 @@ const theoryTopics = [
   ["cognitive-diagnostic-assessment", "Cognitive Diagnostic Assessment"],
   ["cognitive-offloading-and-learning", "Cognitive Offloading and Learning"],
   ["reciprocal-teaching-for-reading-comprehension", "Reciprocal Teaching for Reading Comprehension"],
+  ["hearing-and-manipulating-phonemes", "Hearing and Manipulating Phonemes"],
+  ["the-alphabetic-principle-in-early-reading", "The Alphabetic Principle in Early Reading"],
+  ["morphological-awareness-in-word-reading", "Morphological Awareness in Word Reading"],
+  ["oral-reading-fluency-and-phrasing", "Oral Reading Fluency and Phrasing"],
 ] as const;
 
 const explicitLaunchLevels: Record<string, AcademyLevel> = {

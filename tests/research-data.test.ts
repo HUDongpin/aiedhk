@@ -39,11 +39,11 @@ function fileHash(path: string) {
   return createHash("sha256").update(readFileSync(path)).digest("hex");
 }
 
-test("research news fallback contains 252 curated Research News items", () => {
+test("research news fallback contains 260 curated Research News items", () => {
   const papers = getResearchPapers("en");
 
-  assert.equal(papers.length, 252);
-  assert.equal(papers[0]?.slug, "news-openai-outlines-tighter-teen-protections-and-a-timetable-for-public-safety-reports");
+  assert.equal(papers.length, 260);
+  assert.equal(papers[0]?.slug, "news-google-expands-its-ai-training-for-teachers-to-more-countries");
   assert.ok(papers.every((paper) => !paper.sourceUrl.includes("example.com")));
   assert.ok(papers.every((paper) => paper.fullSummary.split(/\s+/).length >= 430));
 });
@@ -51,6 +51,10 @@ test("research news fallback contains 252 curated Research News items", () => {
 test("the reviewed date backlog contains exactly one research paper and one clearly labeled product or industry news item per day", () => {
   const papers = getResearchPapers("en");
   const expectedByDate = new Map([
+    ["2026-11-04", ["aied-259", "aied-260"]],
+    ["2026-11-03", ["aied-257", "aied-258"]],
+    ["2026-11-02", ["aied-255", "aied-256"]],
+    ["2026-11-01", ["aied-253", "aied-254"]],
     ["2026-10-31", ["aied-251", "aied-252"]],
     ["2026-10-30", ["aied-249", "aied-250"]],
     ["2026-10-29", ["aied-247", "aied-248"]],
@@ -487,6 +491,14 @@ test("static summary media assets are available locally", () => {
   assert.deepEqual(
     papersWithAudio.map((paper) => paper.id),
     [
+      "aied-260",
+      "aied-259",
+      "aied-258",
+      "aied-257",
+      "aied-256",
+      "aied-255",
+      "aied-254",
+      "aied-253",
       "aied-252",
       "aied-251",
       "aied-250",
@@ -763,7 +775,7 @@ test("all entries from aied-038 onward have non-empty local M4A audio", () => {
     return id >= 38;
   });
 
-  assert.equal(backlog.length, 215);
+  assert.equal(backlog.length, 223);
   const hashes = new Set<string>();
   for (const paper of backlog) {
     assert.ok(paper.summaryAudio, `${paper.id} should declare summary audio`);
@@ -773,7 +785,7 @@ test("all entries from aied-038 onward have non-empty local M4A audio", () => {
     assert.ok(audioBuffer.byteLength > 100_000, `${paper.summaryAudio} should contain audible narration`);
     hashes.add(createHash("sha256").update(audioBuffer).digest("hex"));
   }
-  assert.equal(hashes.size, 215, "all backlog narrations must have unique SHA-256 hashes");
+  assert.equal(hashes.size, 223, "all backlog narrations must have unique SHA-256 hashes");
 });
 
 test("reviewed papers use human-reviewed translations when present and fall back to English otherwise", () => {

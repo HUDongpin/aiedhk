@@ -148,6 +148,10 @@ const aiTopics = [
   ["learning-curves-for-training-set-size", "Learning Curves for Training-Set Size"],
   ["evaluating-ranked-results-with-discounted-gain", "Evaluating Ranked Results With Discounted Gain"],
   ["forecast-evaluation-with-time-ordered-splits", "Forecast Evaluation With Time-Ordered Splits"],
+  ["forecast-prediction-intervals", "Prediction Intervals for Forecasts"],
+  ["mean-reciprocal-rank", "Finding the First Relevant Result With Reciprocal Rank"],
+  ["topic-modeling-with-latent-dirichlet-allocation", "Topic Modeling With Latent Dirichlet Allocation"],
+  ["feature-hashing-for-streaming-text", "Feature Hashing for Streaming Text"],
 ] as const;
 
 const theoryTopics = [
@@ -285,6 +289,10 @@ const theoryTopics = [
   ["deliberating-about-a-public-question", "Deliberating About a Public Question"],
   ["oral-history-as-situated-evidence", "Oral History as Situated Evidence"],
   ["contextualizing-historical-evidence", "Contextualizing Historical Evidence"],
+  ["interpreting-historical-maps", "Interpreting Historical Maps"],
+  ["civic-inquiry-and-informed-action", "Civic Inquiry and Informed Action"],
+  ["historical-empathy-and-perspective-taking", "Historical Empathy and Perspective Taking"],
+  ["fraction-equivalence-with-area-models", "Fraction Equivalence With Area Models"],
 ] as const;
 
 const explicitLaunchLevels: Record<string, AcademyLevel> = {

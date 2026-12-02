@@ -2151,6 +2151,70 @@
       "height": 450,
       "bytes": 77425
     },
+    "academy:academy-269": {
+      "sourcePath": "/images/academy/covers/academy-269-forecast-prediction-intervals.png",
+      "sourceSha256": "bba1fd63ae41c60edd20b45e531a51d4c0efa2c94ed0431cd32437e524fe9bb5",
+      "path": "/images/newsletter/academy-academy-269-2e92e26ca9a9f4358ebf1b43ca56bab4d9ac9216e8f0b39113ff0950f93e1717.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 66578
+    },
+    "academy:academy-270": {
+      "sourcePath": "/images/academy/covers/academy-270-interpreting-historical-maps.png",
+      "sourceSha256": "1282ed6542ae36fc7fcac17dabef77ea759dfcb6a821040b76b00fa794489751",
+      "path": "/images/newsletter/academy-academy-270-078eccdbf3277b2800492cd9e342a8e2c359d04c15353324a61c3075eb42b17e.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 75370
+    },
+    "academy:academy-271": {
+      "sourcePath": "/images/academy/covers/academy-271-mean-reciprocal-rank.png",
+      "sourceSha256": "5f713ef5151b7018f650d9d845e60ebf8f1a8d74d4d5556727874151d0e8ae41",
+      "path": "/images/newsletter/academy-academy-271-0b8a733c44069ebd0608f29643300102da06516cbc7afb0b08235a48a60c4427.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 64808
+    },
+    "academy:academy-272": {
+      "sourcePath": "/images/academy/covers/academy-272-civic-inquiry-and-informed-action.png",
+      "sourceSha256": "c90b1089aa3ab51e54ea45a96f17596817941787129141a5417cb5f8eb4a8cd8",
+      "path": "/images/newsletter/academy-academy-272-27a3d952c63e9d0a567b1aafc0956f34e4233292140e6bcc0218dcce34f43539.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 75874
+    },
+    "academy:academy-273": {
+      "sourcePath": "/images/academy/covers/academy-273-topic-modeling-with-latent-dirichlet-allocation.png",
+      "sourceSha256": "dc324e31f49a116cacc0a06155af3710479c4e857dc0a7bfe4b0ecd3ed71fba2",
+      "path": "/images/newsletter/academy-academy-273-eb638ae79bc972cf061970b1050b698630456296a95ef5811d863375081d5c35.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 67094
+    },
+    "academy:academy-274": {
+      "sourcePath": "/images/academy/covers/academy-274-historical-empathy-and-perspective-taking.png",
+      "sourceSha256": "f9dd7ac6b51230cf566fd5ec7b35fea9a04f7ac52fb5e52034ffe013d4d35b71",
+      "path": "/images/newsletter/academy-academy-274-a5e0655fbadec5e3ebd4ab14dca3f4a39b5de84469edbdd682c89a98adfdb8fb.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 70163
+    },
+    "academy:academy-275": {
+      "sourcePath": "/images/academy/covers/academy-275-feature-hashing-for-streaming-text.png",
+      "sourceSha256": "3b8fa588eb2b5fc69a2476320e6b2843a30b2aa4d510f08f5d4aabb914b9d287",
+      "path": "/images/newsletter/academy-academy-275-e7e73bdab756c0ff718640139570ad35c31040566f18002e9d74b3d7b303e1f5.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 75847
+    },
+    "academy:academy-276": {
+      "sourcePath": "/images/academy/covers/academy-276-fraction-equivalence-with-area-models.png",
+      "sourceSha256": "e71318dad838f3cb7f0dc46a19219ac1aea2b4d3a950a54871b5b28eeb8bb1d3",
+      "path": "/images/newsletter/academy-academy-276-d06554ef5f2c1bc765778969b5e5303f34b5cbaab2c6111a20fd77f1999db7ee.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 72032
+    },
     "news:aied-001": {
       "sourcePath": "/images/research/covers/aied-001-zawacki-richter-2019.png",
       "sourceSha256": "fb5fa9abec1558c57963aa6d2adfbba4dc8378ece65c8eaba81306e4750f4c00",
@@ -4614,6 +4678,70 @@
       "width": 720,
       "height": 450,
       "bytes": 68448
+    },
+    "news:aied-309": {
+      "sourcePath": "/images/research/covers/aied-309-winter.webp",
+      "sourceSha256": "54dee8c6b69f8ec02c9fcecaee1a5e715c6ffd451021f4ca0ce41686412cc5ef",
+      "path": "/images/newsletter/news-aied-309-3105abf3cd549f40b0a4a78ef639a5f8f0ea503ba38afe972ca79ec927b0716c.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 66849
+    },
+    "news:aied-310": {
+      "sourcePath": "/images/research/covers/aied-310-winter.webp",
+      "sourceSha256": "830b90ed7acd61d53fea0ec0204990176da7893480d36b29ce955065bf7542c2",
+      "path": "/images/newsletter/news-aied-310-a0acff1d94e6805843921e0be01a2b643e3d9107902e4fd1c47501ff83912c11.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 70519
+    },
+    "news:aied-311": {
+      "sourcePath": "/images/research/covers/aied-311-winter.webp",
+      "sourceSha256": "2e857e9dd6689daf4d8025bae727948267d8e79b7b9d226bd7e6daeaff990c59",
+      "path": "/images/newsletter/news-aied-311-39a816ec18333dcee21efa145358d0fad1f846187e1544fa9e8954c3020af94a.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 68344
+    },
+    "news:aied-312": {
+      "sourcePath": "/images/research/covers/aied-312-winter.webp",
+      "sourceSha256": "53db04216d958d6284987d9326d73f2ca262f3b489e529425fecbff606f55438",
+      "path": "/images/newsletter/news-aied-312-bf1c4a3d093d87950f1fa1f1128ffe18fdf15f942476c96365822359224e70da.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 69143
+    },
+    "news:aied-313": {
+      "sourcePath": "/images/research/covers/aied-313-winter.webp",
+      "sourceSha256": "6b98b54d089f20ee7dea756f584b7df364cf5ec6b0954fa5a18108a753a92cff",
+      "path": "/images/newsletter/news-aied-313-9587fdb347ad3880a81ab29548da80125af641752ceeff321dbe8b36b9c4fe6d.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 65486
+    },
+    "news:aied-314": {
+      "sourcePath": "/images/research/covers/aied-314-winter.webp",
+      "sourceSha256": "0dbef92ed6137730a50185a76e82efdd8514e9ad4949e97aa8a18ab7c4d09f16",
+      "path": "/images/newsletter/news-aied-314-e4ac27fa90bf688fad37a1c6d8ac50085bf0fa853c7bfa3e0e0d76bfa262125b.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 81414
+    },
+    "news:aied-315": {
+      "sourcePath": "/images/research/covers/aied-315-winter.webp",
+      "sourceSha256": "4e706307b04f9d39c5ee8b23e2d4caffd65852d5de8275f82dd63d02050803af",
+      "path": "/images/newsletter/news-aied-315-33a890569a13835600ceaf2bc9d744d15b5e90d510f784e148f49136c6f92878.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 58799
+    },
+    "news:aied-316": {
+      "sourcePath": "/images/research/covers/aied-316-winter.webp",
+      "sourceSha256": "28d527bc09a11df3114caa8e5fe3f0f06bc010630ddbb71e6bee9aa9eec60f4e",
+      "path": "/images/newsletter/news-aied-316-165595944399e338945ef3f94ff5aee772beab1745b104c32ddbbb241667b9f2.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 69907
     }
   }
 }

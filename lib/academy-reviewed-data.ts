@@ -1,3 +1,4 @@
+import { academyRelease20261129To20261202 } from "@/lib/academy-release-20261129-20261202";
 import { academyAutumn2026 } from "@/lib/academy-release-20261031-20261128";
 import { academyRelease20261027To20261030 } from "@/lib/academy-release-20261027-20261030";
 import { academyRelease20261024To20261026 } from "@/lib/academy-release-20261024-20261026";
@@ -15,6 +16,7 @@ import { academyBackfill20260811To0815 } from "@/lib/academy-backfill-20260811-0
 import { academyBackfill20260817To0821 } from "@/lib/academy-backfill-20260817-0821";
 
 export const reviewedAcademyLessons: AcademyLesson[] = [
+  ...academyRelease20261129To20261202,
   ...academyAutumn2026,
   ...academyRelease20261027To20261030,
   ...academyRelease20261024To20261026,

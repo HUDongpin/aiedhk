@@ -39,11 +39,11 @@ function fileHash(path: string) {
   return createHash("sha256").update(readFileSync(path)).digest("hex");
 }
 
-test("research news fallback contains 250 curated Research News items", () => {
+test("research news fallback contains 316 curated Research News items", () => {
   const papers = getResearchPapers("en");
 
-  assert.equal(papers.length, 250);
-  assert.equal(papers[0]?.slug, "news-openai-servicenow-campus-workflow-actions");
+  assert.equal(papers.length, 316);
+  assert.equal(papers[0]?.slug, "news-aws-previews-a-model-gateway-with-access-controls-and-smart-routing");
   assert.ok(papers.every((paper) => !paper.sourceUrl.includes("example.com")));
   assert.ok(papers.every((paper) => paper.fullSummary.split(/\s+/).length >= 430));
 });
@@ -51,6 +51,39 @@ test("research news fallback contains 250 curated Research News items", () => {
 test("the reviewed date backlog contains exactly one research paper and one clearly labeled product or industry news item per day", () => {
   const papers = getResearchPapers("en");
   const expectedByDate = new Map([
+    ["2026-12-02", ["aied-315", "aied-316"]],
+    ["2026-12-01", ["aied-313", "aied-314"]],
+    ["2026-11-30", ["aied-311", "aied-312"]],
+    ["2026-11-29", ["aied-309", "aied-310"]],
+    ["2026-11-28", ["aied-307", "aied-308"]],
+    ["2026-11-27", ["aied-305", "aied-306"]],
+    ["2026-11-26", ["aied-303", "aied-304"]],
+    ["2026-11-25", ["aied-301", "aied-302"]],
+    ["2026-11-24", ["aied-299", "aied-300"]],
+    ["2026-11-23", ["aied-297", "aied-298"]],
+    ["2026-11-22", ["aied-295", "aied-296"]],
+    ["2026-11-21", ["aied-293", "aied-294"]],
+    ["2026-11-20", ["aied-291", "aied-292"]],
+    ["2026-11-19", ["aied-289", "aied-290"]],
+    ["2026-11-18", ["aied-287", "aied-288"]],
+    ["2026-11-17", ["aied-285", "aied-286"]],
+    ["2026-11-16", ["aied-283", "aied-284"]],
+    ["2026-11-15", ["aied-281", "aied-282"]],
+    ["2026-11-14", ["aied-279", "aied-280"]],
+    ["2026-11-13", ["aied-277", "aied-278"]],
+    ["2026-11-12", ["aied-275", "aied-276"]],
+    ["2026-11-11", ["aied-273", "aied-274"]],
+    ["2026-11-10", ["aied-271", "aied-272"]],
+    ["2026-11-09", ["aied-269", "aied-270"]],
+    ["2026-11-08", ["aied-267", "aied-268"]],
+    ["2026-11-07", ["aied-265", "aied-266"]],
+    ["2026-11-06", ["aied-263", "aied-264"]],
+    ["2026-11-05", ["aied-261", "aied-262"]],
+    ["2026-11-04", ["aied-259", "aied-260"]],
+    ["2026-11-03", ["aied-257", "aied-258"]],
+    ["2026-11-02", ["aied-255", "aied-256"]],
+    ["2026-11-01", ["aied-253", "aied-254"]],
+    ["2026-10-31", ["aied-251", "aied-252"]],
     ["2026-10-30", ["aied-249", "aied-250"]],
     ["2026-10-29", ["aied-247", "aied-248"]],
     ["2026-10-28", ["aied-245", "aied-246"]],
@@ -486,6 +519,72 @@ test("static summary media assets are available locally", () => {
   assert.deepEqual(
     papersWithAudio.map((paper) => paper.id),
     [
+      "aied-316",
+      "aied-315",
+      "aied-314",
+      "aied-313",
+      "aied-312",
+      "aied-311",
+      "aied-310",
+      "aied-309",
+      "aied-308",
+      "aied-307",
+      "aied-306",
+      "aied-305",
+      "aied-304",
+      "aied-303",
+      "aied-302",
+      "aied-301",
+      "aied-300",
+      "aied-299",
+      "aied-298",
+      "aied-297",
+      "aied-296",
+      "aied-295",
+      "aied-294",
+      "aied-293",
+      "aied-292",
+      "aied-291",
+      "aied-290",
+      "aied-289",
+      "aied-288",
+      "aied-287",
+      "aied-286",
+      "aied-285",
+      "aied-284",
+      "aied-283",
+      "aied-282",
+      "aied-281",
+      "aied-280",
+      "aied-279",
+      "aied-278",
+      "aied-277",
+      "aied-276",
+      "aied-275",
+      "aied-274",
+      "aied-273",
+      "aied-272",
+      "aied-271",
+      "aied-270",
+      "aied-269",
+      "aied-268",
+      "aied-267",
+      "aied-266",
+      "aied-265",
+      "aied-264",
+      "aied-263",
+      "aied-262",
+      "aied-261",
+      "aied-260",
+      "aied-259",
+      "aied-258",
+      "aied-257",
+      "aied-256",
+      "aied-255",
+      "aied-254",
+      "aied-253",
+      "aied-252",
+      "aied-251",
       "aied-250",
       "aied-249",
       "aied-248",
@@ -760,7 +859,7 @@ test("all entries from aied-038 onward have non-empty local M4A audio", () => {
     return id >= 38;
   });
 
-  assert.equal(backlog.length, 213);
+  assert.equal(backlog.length, 279);
   const hashes = new Set<string>();
   for (const paper of backlog) {
     assert.ok(paper.summaryAudio, `${paper.id} should declare summary audio`);
@@ -770,7 +869,7 @@ test("all entries from aied-038 onward have non-empty local M4A audio", () => {
     assert.ok(audioBuffer.byteLength > 100_000, `${paper.summaryAudio} should contain audible narration`);
     hashes.add(createHash("sha256").update(audioBuffer).digest("hex"));
   }
-  assert.equal(hashes.size, 213, "all backlog narrations must have unique SHA-256 hashes");
+  assert.equal(hashes.size, backlog.length, "all backlog narrations must have unique SHA-256 hashes");
 });
 
 test("reviewed papers use human-reviewed translations when present and fall back to English otherwise", () => {

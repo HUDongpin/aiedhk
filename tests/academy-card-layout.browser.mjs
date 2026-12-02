@@ -1,84 +1,95 @@
-// Run against a production build: node tests/academy-card-layout.browser.mjs http://localhost:3991
+// Run against a local site with: node tests/academy-card-layout.browser.mjs http://localhost:3991
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 const base = new URL(process.argv[2] ?? "http://localhost:3991");
-const session = `academy-card-layout-${new Date().toISOString().replace(/[:.]/g, "-")}`;
+const session = `card-layout-${Date.now()}`;
 const output = resolve("output/playwright", session);
 mkdirSync(output, { recursive: true });
-let step = 0;
 const checks = [];
 
 function command(...args) {
-  const result = execFileSync("npx", ["--yes", "--package", "@playwright/cli", "playwright-cli", `--session=${session}`, ...args], {
-    encoding: "utf8", timeout: 45000,
+  return execFileSync("npx", ["--yes", "--package", "@playwright/cli", "playwright-cli", `--session=${session}`, "--raw", ...args], {
+    encoding: "utf8", timeout: 90000,
   });
-  writeFileSync(resolve(output, `${++step}-${args[0]}.log`), result);
-  if (/^### Error/m.test(result)) throw new Error(result);
 }
 
-function snapshot() {
-  const path = resolve(output, `${step + 1}-snapshot.md`);
-  command("snapshot", `--filename=${path}`);
-  return readFileSync(path, "utf8");
-}
-
-const probe = () => {
-  const box = (node) => {
-    const { left, top, right, bottom, width, height } = node.getBoundingClientRect();
-    return { left, top, right, bottom, width, height };
-  };
+function measure() {
   const overlaps = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1 &&
     Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1;
   return Array.from(document.querySelectorAll("main article")).map((card) => {
-    const identifier = card.querySelector('[aria-label^="Lesson identifier "]');
-    const badge = box(identifier);
-    const row = box(identifier.parentElement);
-    const metadata = Array.from(identifier.previousElementSibling.querySelectorAll("span"));
+    const identifiers = card.querySelectorAll('[aria-label^="Lesson identifier "], [aria-label^="Article identifier "]');
+    if (identifiers.length !== 1) return { error: `Expected one identifier, found ${identifiers.length}` };
+    const label = identifiers[0];
+    const bounds = card.getBoundingClientRect();
+    const badge = label.getBoundingClientRect();
     const range = document.createRange();
-    range.selectNodeContents(identifier);
-    const textRects = Array.from(range.getClientRects()).map(({ left, top, right, bottom }) => ({ left, top, right, bottom }));
+    range.selectNodeContents(label);
+    const clipped = [...range.getClientRects()].some(r => r.left < badge.left - 1 ||
+      r.right > badge.right + 1 || r.top < badge.top - 1 || r.bottom > badge.bottom + 1);
+    const overlapsMetadata = [...label.previousElementSibling.querySelectorAll("span")]
+      .some(node => overlaps(node.getBoundingClientRect(), badge));
+    const image = card.querySelector("img");
+    const overlaysPhoto = image && overlaps(image.getBoundingClientRect(), badge);
     return {
-      title: card.querySelector("h3").textContent,
-      identifier: identifier.textContent.trim(),
-      expectedIdentifier: identifier.getAttribute("aria-label").replace("Lesson identifier ", ""),
-      badge, row,
-      overlaps: metadata.filter((node) => overlaps(box(node), badge)).map((node) => node.textContent.trim()),
-      clipped: textRects.some((rect) => rect.left < row.left - 1 || rect.right > row.right + 1 || rect.top < row.top - 1 || rect.bottom > row.bottom + 1),
-      rightAligned: Math.abs(badge.right - row.right) < 1,
-      topAligned: Math.abs(badge.top - row.top) < 1,
-      imageCount: card.querySelectorAll("img").length,
+      label: label.textContent.trim(),
+      accessibleLabel: label.getAttribute("aria-label").replace(/^(Article|Lesson) identifier /, ""),
+      top: badge.top - bounds.top, right: bounds.right - badge.right,
+      visible: badge.width > 0 && badge.height > 0 && getComputedStyle(label).visibility === "visible",
+      clipped, overlapsMetadata, imageCount: card.querySelectorAll("img").length,
+      overlaysPhoto, background: getComputedStyle(label).backgroundColor,
       viewportOverflow: document.documentElement.scrollWidth > innerWidth,
     };
   });
-};
+}
 
 try {
-  command("open", new URL("/en/academy", base).href, "--browser=chrome");
-  for (const [locale, width] of [["en", 390], ["en", 320], ["ar", 390], ["zh-hant", 390], ["en", 1440]]) {
-    command("resize", String(width), "844");
-    command("goto", new URL(`/${locale}/academy`, base).href);
-    command("run-code", "async (page) => { await page.waitForFunction(() => document.querySelectorAll('main article').length === 6, undefined, {timeout: 15000}); await page.evaluate(() => document.fonts.ready); }");
-    const dataPath = resolve(output, `${locale}-${width}.json`);
-    command("eval", probe.toString(), `--filename=${dataPath}`);
-    const cards = JSON.parse(readFileSync(dataPath, "utf8"));
-    const refs = [...snapshot().matchAll(/- article[^\n]*\[ref=([^\]]+)\]/g)].map((match) => match[1]);
-    for (const track of ["AI Knowledge", "Educational Theory"]) {
-      const index = cards.findIndex((card) => card.identifier.startsWith(`${track} `));
-      assert.ok(index >= 0, `${locale}/${width} includes ${track}`);
-      command("screenshot", refs[index], `--filename=${resolve(output, `${locale}-${width}-${track.replaceAll(" ", "-")}.png`)}`);
+  command("open", base.href, "--browser=chrome");
+  for (const channel of ["academy", "news"]) {
+    for (const locale of ["en", "zh-hant", "ar"]) {
+      const url = new URL(`/${locale}/${channel}?page=1`, base).href;
+      const result = command("run-code", `async page => {
+        await page.goto(${JSON.stringify(url)}, {waitUntil: "load"});
+        await page.locator("main article").first().waitFor();
+        await page.evaluate(() => document.fonts.ready);
+        const cases = [];
+        for (const width of [320, 390, 768, 1440]) {
+          await page.setViewportSize({width, height: 844});
+          const cards = await page.evaluate(${measure.toString()});
+          cases.push({width, cards});
+          if (width === 390 && ${JSON.stringify(channel)} === "academy") {
+            for (const track of ["AI Knowledge", "Educational Theory"]) {
+              const card = page.locator("main article").filter({has: page.locator('[aria-label^="Lesson identifier ' + track + ' "]')}).first();
+              await card.scrollIntoViewIfNeeded();
+              const clip = await card.boundingBox();
+              await page.screenshot({path: ${JSON.stringify(output)} + "/" + ${JSON.stringify(locale)} + "-" + track.replaceAll(" ", "-") + ".png", clip});
+            }
+          }
+        }
+        return cases;
+      }`);
+      for (const { width, cards } of JSON.parse(result)) {
+        const shouldOverlay = width < 768 || locale === "ar";
+        const failures = cards.filter(card => card.error || !card.visible || card.label !== card.accessibleLabel ||
+          !/\s\d{2,}$/.test(card.label) || card.overlapsMetadata || card.clipped || card.imageCount !== 1 ||
+          card.viewportOverflow || card.top < 0 || card.top > 40 || card.right < 0 || card.right > 40 ||
+          card.overlaysPhoto !== shouldOverlay || (shouldOverlay && card.background !== "rgb(255, 255, 255)"));
+        checks.push({ channel, locale, width, cardsChecked: cards.length, failures });
+        assert.ok(cards.length > 0, `No cards on ${url}`);
+        if (channel === "academy") {
+          for (const track of ["AI Knowledge", "Educational Theory"]) {
+            assert.ok(cards.some(card => card.label?.startsWith(track + " ")), `Missing ${track} on ${url}`);
+          }
+        }
+        console.log(`${channel} ${locale} ${width}px: ${cards.length} cards, ${failures.length} failures`);
+      }
     }
-    const failures = cards.filter((card) => card.identifier !== card.expectedIdentifier ||
-      !/^(AI Knowledge|Educational Theory) \d{2,}$/.test(card.identifier) ||
-      card.overlaps.length || card.clipped || !card.rightAligned || !card.topAligned || card.imageCount !== 1 || card.viewportOverflow);
-    checks.push({ locale, width, status: failures.length ? "failed" : "passed", cardsChecked: cards.length, failures });
-    console.log(`${checks.at(-1).status}: ${locale} at ${width}px; ${failures.length} of ${cards.length} cards failed`);
   }
 } finally {
-  command("close");
   writeFileSync(resolve(output, "receipt.json"), JSON.stringify({ baseUrl: base.origin, checks }, null, 2) + "\n");
+  command("close");
 }
-console.log(JSON.stringify({ output, checks }, null, 2));
-assert.equal(checks.filter((check) => check.status === "failed").length, 0, "Academy card identifiers must remain complete, top-right aligned, unclipped and separate from metadata");
+console.log(output);
+assert.ok(checks.length === 24 && checks.every(check => !check.failures.length), "Every card identifier must remain visible at the top-right corner of its card");

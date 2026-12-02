@@ -13,8 +13,9 @@ interface AcademyCardProps {
 
 export default function AcademyCard({ lesson, locale, dictionary }: AcademyCardProps) {
   const content = getAcademyLessonPresentation(lesson, locale);
+  const inlineIdentifier = locale === "ar" ? "" : "md:static md:bg-transparent md:p-0 md:shadow-none";
   return (
-    <article className="group overflow-hidden rounded-4xl border border-slate-200 bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
+    <article className="group relative overflow-hidden rounded-4xl border border-slate-200 bg-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft">
       <Link href={`/${locale}/academy/${lesson.slug}`} className="grid h-full md:grid-cols-[minmax(280px,36%)_minmax(0,1fr)] lg:grid-cols-[minmax(340px,38%)_minmax(0,1fr)]">
         <div className="relative aspect-[16/10] overflow-hidden border-b border-slate-200 bg-aied-soft md:aspect-auto md:min-h-[22rem] md:border-b-0 md:border-r" lang={content.contentHtmlLang} dir={content.contentDir}>
           <Image
@@ -32,7 +33,7 @@ export default function AcademyCard({ lesson, locale, dictionary }: AcademyCardP
               <span className="rounded-full border border-slate-200 bg-white px-3 py-1 text-slate-500">{dictionary.academy.levels[lesson.level]}</span>
               <span className="text-slate-400">{formatDate(lesson.createdAt, locale)}</span>
             </div>
-            <span className="order-first shrink-0 self-end text-right text-[0.68rem] leading-5 text-aied-blue lg:order-none lg:self-start" aria-label={`Lesson identifier ${lesson.listingIdentifier}`}>
+            <span className={`absolute right-4 top-4 z-10 order-first max-w-[calc(100%-2rem)] shrink-0 self-end rounded-full bg-white px-3 py-1 text-right text-[0.68rem] leading-5 text-aied-blue shadow-sm lg:order-none lg:self-start ${inlineIdentifier}`} aria-label={`Lesson identifier ${lesson.listingIdentifier}`}>
               {lesson.listingIdentifier}
             </span>
           </div>
